@@ -4,6 +4,10 @@ Snapsejagt er en lille app til dig og vennerne, der går på jagt efter vilde pl
 
 Appen er en installerbar PWA, der virker offline. Den er lavet i almindelig HTML, CSS og JavaScript (ES-moduler) uden byggetrin.
 
+## Ansvarsfraskrivelse
+
+Snapsejagt er lavet for sjov, til venner, og er ikke en officiel bestemmelsesnøgle. Pluk og spis kun planter, du er 100 % sikker på – flere af de vilde planter har giftige forvekslingsmuligheder. Oplysninger om planter, sæson, voksesteder og fund kan være upræcise eller forældede, og fund fra iNaturalist er andres registreringer uden garanti for, at planten stadig står der. Læs altid "Pas på", og spørg en læge, hvis du er gravid, ammer eller tager medicin. Respektér naturen og adgangsreglerne, og pluk kun til eget brug. Nyd snapsen med måde, og kør aldrig efter at have drukket. Brug af appen sker på eget ansvar.
+
 ## 1. Kør den lokalt
 
 ```

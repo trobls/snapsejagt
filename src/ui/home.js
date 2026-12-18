@@ -6,6 +6,7 @@ import { nearestTown, formatDistance, distanceM } from '../core/geo.js';
 import { STATUS_LABEL, MAANED_NAVN } from '../core/season.js';
 import { escapeHtml as esc, mergeOwnFinds } from '../core/myFinds.js';
 import { canMakeNow } from '../core/recipes.js';
+import { ANSVARSFRASKRIVELSE } from './firstRun.js';
 
 const UGEDAGE = ['søndag', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag'];
 const DAG_MS = 24 * 60 * 60 * 1000;
@@ -320,5 +321,9 @@ export function renderHome(state) {
       ${vidsteDu(data.facts, state.factIndeks)}
       ${saetOver(dagensOpskrift(data.recipes, data.plants, raekker, now), data.plants)}
       ${snartSektion(data.plants, now)}
+      <details class="ansvar">
+        <summary>Ansvarsfraskrivelse</summary>
+        <p>${ANSVARSFRASKRIVELSE}</p>
+      </details>
     </main>`;
 }

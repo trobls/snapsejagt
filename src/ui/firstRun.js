@@ -1,5 +1,8 @@
 // Velkomst med sikkerhedsbesked, der vises, indtil brugeren har trykket "Forstået – skål!".
 
+// Fast tekst (ingen data), så den kan sættes direkte ind i HTML.
+export const ANSVARSFRASKRIVELSE = 'Snapsejagt er lavet for sjov, til venner, og er ikke en officiel bestemmelsesnøgle. Pluk og spis kun planter, du er 100 % sikker på – flere af de vilde planter har giftige forvekslingsmuligheder. Oplysninger om planter, sæson, voksesteder og fund kan være upræcise eller forældede, og fund fra iNaturalist er andres registreringer uden garanti for, at planten stadig står der. Læs altid »Pas på«, og spørg en læge, hvis du er gravid, ammer eller tager medicin. Respektér naturen og adgangsreglerne, og pluk kun til eget brug. Nyd snapsen med måde, og kør aldrig efter at have drukket. Brug af appen sker på eget ansvar.';
+
 const NOEGLE = 'snapsejagt.velkommen';
 
 export function harSetVelkomst() {
@@ -25,6 +28,7 @@ export function renderFirstRun() {
         <p class="velkomst-maerke">Snapsejagt</p>
         <h2 id="velkomst-titel" class="velkomst-titel">Før du går på jagt</h2>
         <p class="velkomst-tekst">Pluk kun det, du er 100 % sikker på. Appen er en guide, ikke en garanti.</p>
+        <p class="velkomst-ansvar">${ANSVARSFRASKRIVELSE}</p>
         <button type="button" class="knap knap--fyldt" data-action="velkomst-ok">Forstået – skål!</button>
       </div>
     </div>`;
