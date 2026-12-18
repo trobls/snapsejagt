@@ -124,8 +124,10 @@ function render({ forfra = false } = {}) {
 }
 
 // Velkomsten ligger uden for #app, så den ikke tegnes om (og blinker), når forsiden opdateres.
+let velkomstLukket = false;
+
 function visVelkomst() {
-  if (harSetVelkomst() || document.querySelector('.velkomst')) return;
+  if (harSetVelkomst() || velkomstLukket || document.querySelector('.velkomst')) return;
   document.body.insertAdjacentHTML('beforeend', renderFirstRun());
   document.querySelector('.velkomst [data-action="velkomst-ok"]')?.focus();
 }
@@ -164,7 +166,8 @@ document.addEventListener('click', (e) => {
     begyndPlacering();
   }
   if (knap.dataset.action === 'velkomst-ok') {
-    markerVelkomst();
+    if (document.getElementById('velkomst-vis-ikke')?.checked) markerVelkomst();
+    velkomstLukket = true;
     document.querySelector('.velkomst')?.remove();
     begyndPlacering();
   }
@@ -201,7 +204,7 @@ async function boot() {
   state.factIndeks = Math.floor(Math.random() * (state.data.facts?.length || 1));
   render();
   // Første gang venter placeringen, til velkomsten er læst, så de to ikke dukker op oven i hinanden.
-  if (harSetVelkomst()) begyndPlacering();
+  if (harSetVelkomst() || velkomstLukket) begyndPlacering();
   opdaterFund();
 }
 
