@@ -1,4 +1,4 @@
-// Snapseviser: oversigt, nye viser (til at synge fra) og klassikere (kun link til teksten).
+// Snapseviser: oversigt med klassikerne først (kun link til teksten), derefter vores egne viser (til at synge fra).
 import { escapeHtml as esc } from '../core/myFinds.js';
 import { sikkerUrl } from './home.js';
 
@@ -23,8 +23,8 @@ export function renderSongList(state) {
   return `
     <main class="side viser">
       <h1 class="side-titel">Viser</h1>
-      ${sektion('Nye snapseviser', 'ny')}
       ${sektion('Klassikerne', 'klassiker')}
+      ${sektion('Vores egne viser', 'ny')}
     </main>`;
 }
 
