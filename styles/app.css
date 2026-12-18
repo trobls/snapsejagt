@@ -86,9 +86,16 @@ p { margin: 0; }
 .ikon { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Hovedkort: dagens plante */
+/* Indholdet ligger i normalt flow nederst, så aspect-ratio kun er en mindstehøjde:
+   et langt navn over to linjer gør kortet højere i stedet for at løbe over. Det kræver
+   overflow: clip (hidden ville låse højden); ældre browsere får hidden. */
 .helt {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   overflow: hidden;
+  overflow: clip;
   aspect-ratio: 4 / 4.4;
   margin-bottom: 14px;
   border-radius: 22px;
@@ -125,7 +132,7 @@ p { margin: 0; }
   cursor: pointer;
 }
 .helt-log .ikon { width: 17px; height: 17px; stroke: var(--accent); }
-.helt-indhold { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 20px; }
+.helt-indhold { position: relative; z-index: 1; padding: 72px 20px 20px; }
 .helt .maerke { margin-bottom: 10px; padding: 4px 9px; border: 0; font-size: 11px; letter-spacing: 0.08em; }
 .helt .maerke--sidste { background: var(--accent-2); color: #2b2410; }
 .helt .maerke--nu { background: var(--accent); color: #1d2c22; }
@@ -159,7 +166,16 @@ p { margin: 0; }
 .sektion { margin-top: 30px; }
 .sektion-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
 .sektion-top h2 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
-.sektion-top a { padding: 6px 0; font-size: 13px; color: var(--accent); text-decoration: none; }
+.sektion-top a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: -12px -10px -12px 0;
+  padding: 0 10px;
+  font-size: 13px;
+  color: var(--accent);
+  text-decoration: none;
+}
 
 /* Også i sæson: vandret rulle af fotokort */
 .rulle {
@@ -278,7 +294,7 @@ p { margin: 0; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 40px;
+  min-height: 44px;
   padding: 6px 12px 6px 6px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -473,7 +489,7 @@ p { margin: 0; }
   min-height: 54px;
   padding: 8px 2px 7px;
   border-radius: 18px;
-  color: var(--text-faint);
+  color: var(--text-dim);
   font-size: 11px;
   font-weight: 500;
   text-decoration: none;

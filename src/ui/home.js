@@ -5,7 +5,7 @@ import { nearestFinds } from '../core/finds.js';
 import { nearestTown, formatDistance, distanceM } from '../core/geo.js';
 import { STATUS_LABEL, MAANED_NAVN } from '../core/season.js';
 import { escapeHtml as esc, mergeOwnFinds } from '../core/myFinds.js';
-import { canMakeNow } from './recipes.js';
+import { canMakeNow } from '../core/recipes.js';
 
 const UGEDAGE = ['søndag', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag'];
 const DAG_MS = 24 * 60 * 60 * 1000;

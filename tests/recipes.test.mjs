@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { canMakeNow, renderRecipe } from '../src/ui/recipes.js';
+import { renderRecipe } from '../src/ui/recipes.js';
+import { canMakeNow } from '../src/core/recipes.js';
 import { renderSong } from '../src/ui/songs.js';
 
 const plants = [

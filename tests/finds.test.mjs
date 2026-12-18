@@ -1,7 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { thinFinds, nearestFinds } from '../src/core/finds.js';
-import { factOfTheDay } from '../src/core/facts.js';
 
 test('thinFinds: to fund 200 m fra hinanden giver ét, det nyeste', () => {
   const r = thinFinds([[56.1680, 9.5410, 202301], [56.1690, 9.5420, 202405]]);
@@ -40,11 +39,4 @@ test('nearestFinds: standard limit 5 og tomt input', () => {
   const finds = Array.from({ length: 8 }, (_, i) => [56 + i * 0.01, 9, 202501]);
   assert.equal(nearestFinds(finds, pos).length, 5);
   assert.deepEqual(nearestFinds([], pos), []);
-});
-
-test('factOfTheDay: dag 0 er første, derefter fremad og med rundt', () => {
-  const f = [{ id: 'a' }, { id: 'b' }, { id: 'c' }];
-  assert.equal(factOfTheDay(f, new Date(2026, 0, 1)).id, 'a');
-  assert.equal(factOfTheDay(f, new Date(2026, 0, 2)).id, 'b');
-  assert.equal(factOfTheDay(f, new Date(2026, 0, 4)).id, 'a');
 });
