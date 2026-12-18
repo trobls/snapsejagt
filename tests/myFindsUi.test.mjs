@@ -10,8 +10,9 @@ import { buildShareUrl } from '../src/core/myFinds.js';
 const NOTE = `"><img src=x onerror=alert(1)><script>alert(2)</script>'`;
 const FRA = `"<b onmouseover=alert(3)>Ib`;
 const NAVN = `"><svg onload=alert(4)>`;
-// Ingen af de rå, farlige stumper fra input må stå i HTML'en.
-const RAA = ['"><img', '<img src=x', '<script', '<b onmouseover', '"<b', '"><svg', '<svg'];
+// Ingen af de rå, farlige stumper fra input må stå i HTML'en. (Appens egne ikoner er <svg class="ikon" …>,
+// så for svg ledes der efter den fjendtlige attribut.)
+const RAA = ['"><img', '<img src=x', '<script', '<b onmouseover', '"<b', '"><svg onload', '<svg onload'];
 
 const plant = {
   id: 'slaaen', navn: 'Slåen', latin: 'Prunus spinosa', kunKoebDyrk: false,

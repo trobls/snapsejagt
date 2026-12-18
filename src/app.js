@@ -4,13 +4,12 @@ import { distanceM } from './core/geo.js';
 import { escapeHtml as esc } from './core/myFinds.js';
 import { parseRoute, renderNav } from './ui/nav.js';
 import { startLocation } from './ui/location.js';
-import { renderHome } from './ui/home.js';
+import { renderHome, naesteFact } from './ui/home.js';
 import { renderPlant } from './ui/plant.js';
 import { renderGuide, mountGuide, updateGuide, guideIsMounted, unmountGuide } from './ui/guide.js';
 import { renderMap, mountMap, updateMap, mapIsMounted, unmountMap } from './ui/map.js';
 import { renderRecipeList, renderPlantRecipes, renderRecipe } from './ui/recipes.js';
 import { renderSongList, renderSong } from './ui/songs.js';
-import { renderFacts } from './ui/facts.js';
 import { harSetVelkomst, markerVelkomst, renderFirstRun } from './ui/firstRun.js';
 import {
   hentMineFund, renderMyFinds, mineErVist, updateMyFinds, haandterMineFund, haandterInput, lukArk,
@@ -45,6 +44,8 @@ const state = {
   mine: [],
   navn: '',
   lagerFejl: false,
+  // Den fact, forsiden viser; sættes tilfældigt ved opstart og tælles op af "Ny fact".
+  factIndeks: 0,
 };
 
 const GUIDE_RUTER = new Set(['guide', 'guide-mine', 'guide-delt']);
@@ -55,7 +56,6 @@ const TITLER = {
   opskrift: 'Opskrift',
   viser: 'Viser',
   vise: 'Vise',
-  facts: 'Facts',
 };
 
 function pladsholder(route) {
@@ -83,7 +83,6 @@ function visning() {
   if (route.name === 'opskrift') return renderRecipe(state, route.params.id);
   if (route.name === 'viser') return renderSongList(state);
   if (route.name === 'vise') return renderSong(state, route.params.id);
-  if (route.name === 'facts') return renderFacts(state);
   return pladsholder(route);
 }
 
@@ -113,7 +112,13 @@ function render({ forfra = false } = {}) {
   }
   unmountMap();
   unmountGuide();
+  // Forsiden tegnes om ved nye positioner; den vandrette rulle beholder sin plads.
+  const rulle = route.name === 'forside' ? app.querySelector('.forside .rulle')?.scrollLeft : 0;
   app.innerHTML = visning() + renderNav(route);
+  if (rulle) {
+    const ny = app.querySelector('.forside .rulle');
+    if (ny) ny.scrollLeft = rulle;
+  }
   if (route.name === 'kort') mountMap(state, route.params.id, route.query);
   if (GUIDE_RUTER.has(route.name)) mountGuide(state, route);
 }
@@ -153,6 +158,7 @@ document.addEventListener('click', (e) => {
   const knap = e.target.closest('[data-action]');
   if (!knap) return;
   if (state.data && (haandterMineFund(knap, handlingCtx) || haandterDelt(knap, handlingCtx))) return;
+  if (knap.dataset.action === 'ny-fact' && state.data) naesteFact(state);
   if (knap.dataset.action === 'brug-placering') {
     lukArk();
     begyndPlacering();
@@ -192,6 +198,7 @@ async function boot() {
       </main>`;
     return;
   }
+  state.factIndeks = Math.floor(Math.random() * (state.data.facts?.length || 1));
   render();
   // Første gang venter placeringen, til velkomsten er læst, så de to ikke dukker op oven i hinanden.
   if (harSetVelkomst()) begyndPlacering();
