@@ -1,0 +1,693 @@
+[
+  {
+    "id": "ramsloeg-snaps", "navn": "Ramsløgsnaps", "plante": "ramsloeg", "del": "blade",
+    "maengde": "15 unge blade (ca. 15 g)", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "1–2 døgn", "sies": true,
+    "fortynding": "Kraftig – fortynd 1:3 med ren snaps, og smag til.",
+    "smag": "Grøn og hvidløgsfrisk med en mild skarphed – lige til sild og rugbrød.",
+    "tip": "Sådan: Skyl bladene, dup dem tørre, klip dem groft, og hæld vodka over i et rent glas. Smag efter et døgn – den bliver hurtigt skarp – og si. Lugt til hvert eneste blad for sig, når du plukker, og vask fingrene ind imellem: liljekonval og høsttidløs er giftige dobbeltgængere, se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "birk-snaps", "navn": "Birkesnaps", "plante": "birk", "del": "blade",
+    "maengde": "1 dl helt unge birkeblade, løst pakket", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "2–3 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Lys, grøn og en anelse bitter – som en forårsdag i skovbrynet.",
+    "tip": "Sådan: Pluk bladene, mens de stadig er klistrede og lysegrønne. Dæk dem med vodka, ryst glasset hver dag, og si, når smagen er tydelig. Ældre blade giver mere bitterhed, så vær tidligt ude.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "gran-skud", "navn": "Granskudsnaps", "plante": "gran", "del": "skud",
+    "maengde": "1 dl lysegrønne granskud", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 1 uge", "sies": true,
+    "fortynding": "Drikkes som den er, eller 1:1 med ren snaps.",
+    "smag": "Frisk og harpiksagtig – juletræet i forårsudgave.",
+    "tip": "Sådan: Pil de brune skæl af skuddene, kom dem i et glas, og dæk med vodka. Smag efter 4–5 dage, og si, når skovduften sidder lige i skabet. Mærk på nålene, før du plukker: gran stikker, taks er blød og meget giftig – se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "gran-honning", "navn": "Granskud med honning", "plante": "gran", "del": "skud",
+    "maengde": "1 dl lysegrønne granskud og 1 spsk flydende honning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 1 uge", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Rund og blød med skovduft – til dem, der synes, gran er lidt for skarp.",
+    "tip": "Sådan: Træk skuddene som i granskudsnapsen, og si. Rør honningen ud i en lille sjat af snapsen, hæld det tilbage på flasken, og ryst den et par dage, til honningen er helt opløst. Kun bløde, lysegrønne granskud – aldrig taks.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "mjoedurt-snaps", "navn": "Mjødurtsnaps", "plante": "mjoedurt", "del": "blomster",
+    "maengde": "1 dl nyudsprungne blomster uden grove stilke", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "1–2 døgn", "sies": true,
+    "fortynding": "1:3 med ren snaps.",
+    "smag": "Sød og honningduftende med en svag bitterhed i halen.",
+    "tip": "Sådan: Ryst småkryb af blomsterne, nip dem fri af stilkene, og dæk med vodka. Si efter et døgn, og smag – den bliver hurtigt bitter. Mjødurt indeholder salicylater, så spring den over, hvis du ikke tåler aspirin – se advarslen.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Mjødurt indeholder salicylater – samme stofgruppe som aspirin. EU's lægemiddelagentur fraråder den ved overfølsomhed over for salicylater, under graviditet og amning og til børn og unge under 18 år.",
+      "kilder": [{ "navn": "EMA – Assessment report on Filipendula ulmaria", "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-filipendula-ulmaria-l-maxim-herba-and-filipendula-ulmaria-l-maxim-flos-first-version_en.pdf" }]
+    }
+  },
+  {
+    "id": "mjoedurt-likoer", "navn": "Mjødurtlikør", "plante": "mjoedurt", "del": "blomster",
+    "maengde": "1 dl blomster og 1 dl sukkerlage (lige dele sukker og vand, kogt op og afkølet)", "alkohol": { "type": "vodka", "procent": 40, "maengde": "50 cl" },
+    "traekketid": "2 døgn plus en uges hvile", "sies": true,
+    "fortynding": "Drikkes ufortyndet og iskold.",
+    "smag": "Sommerlig og sød – mjød på genvej.",
+    "tip": "Sådan: Træk blomsterne i vodkaen i 2 døgn, si, og bland med den kolde sukkerlage. Lad likøren hvile en uge på flaske, før du skænker. Samme forbehold som snapsen: ikke til dem, der er overfølsomme over for salicylater.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Mjødurt indeholder salicylater – samme stofgruppe som aspirin. EU's lægemiddelagentur fraråder den ved overfølsomhed over for salicylater, under graviditet og amning og til børn og unge under 18 år.",
+      "kilder": [{ "navn": "EMA – Assessment report on Filipendula ulmaria", "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-filipendula-ulmaria-l-maxim-herba-and-filipendula-ulmaria-l-maxim-flos-first-version_en.pdf" }]
+    }
+  },
+  {
+    "id": "perikon-knopper", "navn": "Perikonsnaps af knopper", "plante": "perikon", "del": "blomsterknopper",
+    "maengde": "Ca. 2 dl gule knopper – ikke udsprungne blomster", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "2–3 uger, derefter mindst 4 ugers hvile", "sies": true,
+    "fortynding": "Kilden giver intet bud – smag til med ren snaps.",
+    "smag": "Bitter-krydret, og knoppernes farvestof giver en klar, rød snaps.",
+    "tip": "Sådan: Kom knopperne i et glas, hæld snaps over, og stil det mørkt i 2–3 uger. Filtrér, tap på flaske, og giv den mindst en måned mere, før du smager – gerne længere. Ifølge kilden bliver den dog ikke mærkbart bedre af at ligge i årevis.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/perikon-snaps/", "forfatter": "Redaktionen" },
+    "advarsel": {
+      "tekst": "Perikon kan svække virkningen af mange lægemidler, bl.a. p-piller og blodfortyndende medicin (warfarin), og må ikke kombineres med SSRI-antidepressiva. Gravide, ammende og unge under 18 bør lade den være. Tager du fast medicin, så spørg lægen eller apoteket først.",
+      "kilder": [{ "navn": "Lex – Prikbladet perikon (medicinplante)", "url": "https://lex.dk/prikbladet_perikon_-_medicinplante" }]
+    }
+  },
+  {
+    "id": "perikon-toerret", "navn": "Perikon af tørrede blomster", "plante": "perikon", "del": "blomsterknopper",
+    "maengde": "En god håndfuld knopper og nyudsprungne blomster uden grønne dele (kilden angiver ingen mængde)", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "Nok til at dække" },
+    "traekketid": "2–4 døgn", "sies": true,
+    "fortynding": "Fra 1:4 til 1:2 med ren snaps.",
+    "smag": "Kraftig og bitter-krydret – en klassisk perikon med rød glød.",
+    "tip": "Sådan: Pil alt det grønne fra, så kun de gule knopper og blomster er tilbage, og lad dem tørre et par dage i skygge. Hæld snaps over, så de er dækket, si efter 2–4 døgn, og fortynd. Du kan skænke den samme dag – men gemmer du en flaske et par år, bliver den rundere.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": {
+      "tekst": "Perikon kan svække virkningen af mange lægemidler, bl.a. p-piller og blodfortyndende medicin (warfarin), og må ikke kombineres med SSRI-antidepressiva. Gravide, ammende og unge under 18 bør lade den være. Tager du fast medicin, så spørg lægen eller apoteket først.",
+      "kilder": [{ "navn": "Lex – Prikbladet perikon (medicinplante)", "url": "https://lex.dk/prikbladet_perikon_-_medicinplante" }]
+    }
+  },
+  {
+    "id": "hyld-blomst", "navn": "Hyldeblomstsnaps", "plante": "hyld", "del": "blomst",
+    "maengde": "Hyldeblomster til en tredjedel af glasset – resten fyldes med snaps", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "Nok til at fylde glasset" },
+    "traekketid": "1–2 døgn", "sies": true,
+    "fortynding": "Ikke angivet – smag til med ren snaps.",
+    "smag": "Blomstret, frisk og sommersød.",
+    "tip": "Sådan: Pluk skærmene, før blomsterne er helt udsprungne, ryst småkryb af, og fjern de grove stilke. Fyld glasset en tredjedel op, hæld snaps på, og filtrér efter 1–2 døgn. Drik den, mens den er ung. Vil du have likør, så rør lidt sukker- eller honninglage i den færdige snaps.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/snaps-af-hyldeblomst/", "forfatter": "Redaktionen" },
+    "advarsel": null
+  },
+  {
+    "id": "hyld-baer-kogt", "navn": "Hyldebærsnaps", "plante": "hyld", "del": "bær",
+    "maengde": "Hyldebær nok til at fylde et syltetøjsglas – uden stilke", "alkohol": { "type": "snaps eller vodka", "procent": 40, "maengde": "Nok til at dække, plus lidt til at smage til med" },
+    "traekketid": "1–2 måneder", "sies": true,
+    "fortynding": "Smag til med mere snaps eller vodka.",
+    "smag": "Dyb, mørkerød og bærfyldig.",
+    "tip": "Sådan: Pil bærrene af stilkene, skyl dem, og kog dem i 15–20 minutter – det fjerner det giftige stof i rå hyldebær. Hæld vandet fra, fyld glasset med bær og snaps, og stil det mørkt. Smag efter en måned, og si, når den er kraftig nok. Spis aldrig rå hyldebær i større mængder.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Bolius", "url": "https://www.bolius.dk/opskrift-lav-din-egen-hyldebaersnaps-7551", "forfatter": "Malte Abildgaard Christensen og Rikke Berg" },
+    "advarsel": {
+      "tekst": "Rå hyldebær indeholder sambunigrin, der kan give opkast og diarré – også de modne. Kog bærrene i 15–20 minutter, før de kommer i snapsen.",
+      "kilder": [{ "navn": "Lex – Hyld", "url": "https://lex.dk/hyld" }, { "navn": "Bolius – Hyldebærsnaps", "url": "https://www.bolius.dk/opskrift-lav-din-egen-hyldebaersnaps-7551" }]
+    }
+  },
+  {
+    "id": "hyld-baer-vanilje", "navn": "Hyldebær med vanilje", "plante": "hyld", "del": "bær",
+    "maengde": "250 g modne hyldebær uden stilke og ½ vaniljestang", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 2 måneder", "sies": true,
+    "fortynding": "Drikkes ufortyndet eller 1:1 med ren snaps.",
+    "smag": "Mørk og fløjlsblød med et strejf af vanilje – julefrokostens hemmelige våben.",
+    "tip": "Sådan: Pil bærrene af stilkene med en gaffel, og kog dem i 15–20 minutter i lidt vand. Hæld vandet fra, lad bærrene køle af, og kom dem i et glas med den flækkede vaniljestang. Dæk med vodka, og si gennem kaffefilter. Kogningen må ikke springes over – rå hyldebær kan give kvalme og diarré.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Rå hyldebær indeholder sambunigrin, der kan give opkast og diarré – også de modne. Kog bærrene i 15–20 minutter, før de kommer i snapsen.",
+      "kilder": [{ "navn": "Lex – Hyld", "url": "https://lex.dk/hyld" }]
+    }
+  },
+  {
+    "id": "porse-rakler", "navn": "Porsesnaps af rakler", "plante": "porse", "del": "rakler",
+    "maengde": "Ca. 2 dl rakler", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "2–7 døgn", "sies": true,
+    "fortynding": "Det er en essens – fortynd med ren snaps efter smag.",
+    "smag": "Bitter, krydret og mosefrisk – en klassiker fra hede og mose.",
+    "tip": "Sådan: Pluk raklerne lige før de springer ud, kom dem i et syltetøjsglas, og fyld op med snaps. Lad kvistene blive i naturen, hvis du vil have en mildere snaps. Nyudsprungne blade kan bruges på samme måde. Essensen bliver bedre af at ligge et år eller to.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/lav-din-egen-porsesnaps/", "forfatter": "Redaktionen" },
+    "advarsel": null
+  },
+  {
+    "id": "porse-hurtig", "navn": "Hurtig porsesnaps", "plante": "porse", "del": "blade",
+    "maengde": "Ca. 100 porseblade", "alkohol": { "type": "snaps", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "1 døgn et lunt sted", "sies": true,
+    "fortynding": "Ikke nødvendigt.",
+    "smag": "Frisk og krydret – porse med ekspreslevering.",
+    "tip": "Sådan: Kom bladene i flasken, og stil den lunt, fx i solen, i et døgn. Si, og skænk. Til en almindelig, langsommere porse bruges ca. 1 dl blade til en flaske. Lad bladene tørre et par dage i skygge, hvis du vil have mere kraft. Bladene kan også fryses, så du har porse hele året.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "skovmaerke-snaps", "navn": "Skovmærkesnaps", "plante": "skovmaerke", "del": "blade og skud",
+    "maengde": "Ca. 10 g let visnede skud – en lille håndfuld (mængden er vores, af hensyn til kumarinen)", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "Ca. 50 cl – nok til at dække" },
+    "traekketid": "Blade 1–2 døgn, blomster højst 1 døgn", "sies": true,
+    "fortynding": "1 del essens til 5 dele ren snaps. Serveres iskold.",
+    "smag": "Sødlig og høduftende – maj i et glas.",
+    "tip": "Sådan: Brug bladene før blomstringen eller blomsterne, mens den blomstrer. Lad skuddene visne lidt – det gør smagen sødere. Dæk med snaps, si til tiden, og drik den inden for få uger, før den får en hø-smag.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": {
+      "tekst": "Skovmærke indeholder kumarin, der i store mængder over længere tid kan belaste leveren. Den østrigske fødevaremyndighed sætter grænsen ved højst 3 g friske skovmærke om dagen til en voksen og anbefaler ca. 2 g om dagen som rettesnor for hjemmelavede drikke – så hold igen med både skud og glas.",
+      "kilder": [{ "navn": "AGES – Coumarin", "url": "https://www.ages.at/en/human/nutrition-food/residues-contaminants-from-a-to-z/coumarin" }]
+    }
+  },
+  {
+    "id": "maelkeboette-snaps", "navn": "Mælkebøttesnaps", "plante": "maelkeboette", "del": "blomster",
+    "maengde": "2 dl gule kronblade, nippet fri af det grønne", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–5 døgn", "sies": true,
+    "fortynding": "1:1 med ren snaps.",
+    "smag": "Solgul og honningblød med en svag bitterhed.",
+    "tip": "Sådan: Pluk blomsterne midt på dagen, når de er helt åbne, og nip de gule kronblade fri af det grønne bæger, som giver bitterhed. Dæk med vodka, ryst glasset dagligt, og si. Pluk væk fra vejkanter og hundeluftning.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "lind-snaps", "navn": "Lindeblomstsnaps", "plante": "lind", "del": "blomster",
+    "maengde": "2 dl blomsterstande med vingeblad", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–4 døgn", "sies": true,
+    "fortynding": "Ufortyndet eller 1:1 med ren snaps.",
+    "smag": "Blød, sødlig og blomstret – en snaps, der summer.",
+    "tip": "Sådan: Pluk de nyudsprungne blomster på en tør dag, og dæk dem med vodka. Ryst glasset hver dag, og si, når duften er tydelig.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "braendenaelde-snaps", "navn": "Brændenældesnaps", "plante": "braendenaelde", "del": "unge skud",
+    "maengde": "1 dl skudspidser (de øverste 10–15 cm)", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–5 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Grøn, urteagtig og lidt jordet – foråret med kant.",
+    "tip": "Sådan: Pluk med handsker. Skyl skuddene, dup dem tørre, og dæk med vodka. Smag til undervejs, og si, når den grønne smag er tydelig.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "roellike-snaps", "navn": "Røllikesnaps", "plante": "roellike", "del": "blomster",
+    "maengde": "1 dl blomster i knop eller lige udsprungne", "alkohol": { "type": "snaps", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "1–3 døgn, derefter nogle måneders modning", "sies": true,
+    "fortynding": "Ca. 1:20 med ren snaps.",
+    "smag": "Bitter og aromatisk – en ægte krydderbitter.",
+    "tip": "Sådan: Klip blomsterne med så lidt stilk som muligt, skyl dem let, og lad dem tørre et par dage. Dæk med snaps, si, og lad essensen modne nogle måneder, før du fortynder. Hvide og lyserøde blomster giver det samme. Kig efter de små kurve, når du plukker – se Pas på.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "timian-karamel", "navn": "Vild timiansnaps med karamel", "plante": "timian", "del": "blomstrende skud",
+    "maengde": "2 blomstrende timiankviste, 2 spsk rørsukker, 2 allehånde og 1 g salt", "alkohol": { "type": "snaps", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Mindst 6 uger", "sies": true,
+    "fortynding": "Ikke nødvendigt.",
+    "smag": "Karamel, krydderi og blomstrende timian – den kan også give en sauce et løft.",
+    "tip": "Sådan: Rist kvistene let på en varm pande uden at brænde dem, kom sukkeret på, og lad det karamellisere. Hæld massen ud på bagepapir, og lad den stivne helt. Knus karamellen og timianen så fint som muligt, og kom det i et syltetøjsglas sammen med snapsen (allehånde og salt står på kildens ingrediensliste). Luk glasset, vent mindst 6 uger, si, og tap på flaske.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Vild Mad", "url": "https://vildmad.dk/dk/opskrifter/vild-timiansnaps", "forfatter": "Thorsten Schmidt" },
+    "advarsel": null
+  },
+  {
+    "id": "timian-snaps", "navn": "Timiansnaps", "plante": "timian", "del": "blomstrende skud",
+    "maengde": "1 dl blomstrende skudspidser", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–5 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Krydret og varm – solbagt skrænt i et glas.",
+    "tip": "Sådan: Klip toppene med saks, så planten bliver siddende, og dæk dem med vodka. Si, når duften er kraftig – længere tid giver mere bitterhed.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "merian-snaps", "navn": "Meriansnaps", "plante": "merian", "del": "blomstrende skud",
+    "maengde": "1 dl blade og blomstrende skudspidser", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–5 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Varm, krydret og let peberagtig.",
+    "tip": "Sådan: Klip skudspidserne på en tør dag, lad dem gerne visne et døgn, og dæk med vodka. Smag til, og si, før den bliver for bitter.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "vandmynte-snaps", "navn": "Vandmyntesnaps", "plante": "vandmynte", "del": "blade og skud",
+    "maengde": "1 dl friske blade og skudspidser", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "2–3 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Kølig mynte med en vild, lidt jordet kant.",
+    "tip": "Sådan: Skyl bladene grundigt – vandmynte vokser i vandkanten – og dup dem tørre. Dæk med vodka, og si efter 2–3 døgn, før den bliver bitter.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "vandmynte-honning", "navn": "Mynte og honning", "plante": "vandmynte", "del": "blade og skud",
+    "maengde": "1 dl friske blade og 1 spsk honning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "50 cl" },
+    "traekketid": "2 døgn", "sies": true,
+    "fortynding": "Drikkes ufortyndet og iskold.",
+    "smag": "Frisk og sød – en mojito, der er faret vild i mosen.",
+    "tip": "Sådan: Træk bladene i vodkaen i 2 døgn, og si. Rør honningen ud i en lille sjat af snapsen, hæld det tilbage, og ryst. Server den fra fryseren.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "hvidtjoern-snaps", "navn": "Hvidtjørnsnaps", "plante": "hvidtjoern", "del": "blomster",
+    "maengde": "2 dl nyudsprungne blomsterstande", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–5 døgn", "sies": true,
+    "fortynding": "1:1 med ren snaps.",
+    "smag": "Mild og blomstret med en sødlig duft.",
+    "tip": "Sådan: Pluk blomsterne, når de lige er sprunget ud, ryst småkryb af, og dæk med vodka. Si, og lad snapsen hvile et par uger. Har du hjerteproblemer eller tager du hjertemedicin, så tal med lægen først – se advarslen.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Hvidtjørnens blade og blomster bruges som plantelægemiddel mod lette, nervøst betingede hjertegener – men kun til voksne, og først når lægen har udelukket alvorlig sygdom. Har du hjerteproblemer eller tager du hjertemedicin, så spørg lægen eller apoteket, før du drikker hvidtjørnsnaps.",
+      "kilder": [{ "navn": "EMA – Hvidtjørneblade og -blomster (sammendrag)", "url": "https://www.ema.europa.eu/da/documents/herbal-summary/hawthorn-leaf-and-flower-summary-public_da.pdf" }]
+    }
+  },
+  {
+    "id": "rose-snaps", "navn": "Rosensnaps", "plante": "rose", "del": "kronblade",
+    "maengde": "2 dl friske, duftende kronblade", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "2–3 døgn", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Duftende og elegant – rosenhaven på flaske.",
+    "tip": "Sådan: Pluk kronbladene om formiddagen, når duften er stærkest, og knib den lyse 'fod' af, som kan give bitterhed. Dæk med vodka, og si, når farve og duft er trukket ud.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "rose-likoer", "navn": "Rosenlikør", "plante": "rose", "del": "kronblade",
+    "maengde": "2 dl kronblade og 1 dl sukkerlage (lige dele sukker og vand, kogt op og afkølet)", "alkohol": { "type": "vodka", "procent": 40, "maengde": "50 cl" },
+    "traekketid": "2–3 døgn plus en uges hvile", "sies": true,
+    "fortynding": "Drikkes ufortyndet og kold.",
+    "smag": "Blomstersød og blød – en likør til de lyse nætter.",
+    "tip": "Sådan: Træk kronbladene i vodkaen, si, og bland med den kolde sukkerlage. Lad likøren hvile en uge. Mørkerøde kronblade giver den flotteste farve.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "gulsnerre-snaps", "navn": "Gul snerre-snaps", "plante": "gulsnerre", "del": "blomster",
+    "maengde": "3–5 stængler med uudsprungne blomster", "alkohol": { "type": "vodka eller neutral snaps", "procent": 40, "maengde": "Nok til at dække" },
+    "traekketid": "1–2 døgn – ikke længere", "sies": true,
+    "fortynding": "Ca. 1:3 eller mere med ren snaps.",
+    "smag": "Honningsød og høduftende.",
+    "tip": "Sådan: Dæk stænglerne med snaps, og si senest efter 2 døgn – ellers bliver den bitter. Den skal ikke lagre og holder sig op til et år.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "valnoed-snaps", "navn": "Valnøddesnaps", "plante": "valnoed", "del": "grønne nødder",
+    "maengde": "3–4 grønne valnødder, skåret i kvarte", "alkohol": { "type": "vodka eller neutral snaps", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "Fra juli til november–december", "sies": true,
+    "fortynding": "Det er en essens: bland med 3–4 flasker ren snaps, og smag dig frem.",
+    "smag": "Går fra gul over grøn til næsten sort – og bliver cognac-blød med lagring.",
+    "tip": "Sådan: Pluk nødderne i juli, skær dem i kvarte, og dæk dem med snaps i et glas. Stil det mørkt og ikke for varmt til november eller december. Filtrér gennem kaffefilter eller et klæde, og bland med ren snaps. Brug handsker, når du skærer – den grønne skal farver fingrene sorte i lang tid.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/det-er-snart-tid-at-plukke-valnodder/", "forfatter": "Peter Thisted" },
+    "advarsel": null
+  },
+  {
+    "id": "valnoed-likoer", "navn": "Valnøddelikør", "plante": "valnoed", "del": "grønne nødder",
+    "maengde": "25 grønne valnødder i kvarte, 1 kg sukker, 1 tsk salt og 1 l rødvin", "alkohol": { "type": "finsprit", "procent": 96, "maengde": "1 l" },
+    "traekketid": "Knap et halvt år, køligt", "sies": true,
+    "fortynding": "Drikkes som likør – rødvinen tager toppen af spritten.",
+    "smag": "Sød, mørk og krydret – en likør til kaffen.",
+    "tip": "Sådan: Skær nødderne i kvarte med handsker på, og kom alt i en stor beholder, der kan lukkes. Stil den køligt, gerne i en kælder, i knap et halvt år, og si så likøren fra. Finsprit er meget stærk, så hold den væk fra åben ild og børn.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Kemifokus – Kryddersnaps", "url": "https://www.kemifokus.dk/kryddersnaps", "forfatter": "Jens Folke (opskrift efter Jens S. Holm)" },
+    "advarsel": null
+  },
+  {
+    "id": "gederams-snaps", "navn": "Gederamssnaps", "plante": "gederams", "del": "blomster",
+    "maengde": "Blomster nok til at fylde et glas (mindst 1 liter) halvt op", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "2–3 uger, derefter ca. en måneds hvile", "sies": true,
+    "fortynding": "Ingen – rør evt. lidt honning i.",
+    "smag": "Blomstret med en let bitterhed, som honningen runder af.",
+    "tip": "Sådan: Blomster i, til et glas med skruelåg (mindst 1 liter) er halvfuldt – og en flaske snaps ovenpå. Efter 2–3 uger sier du blomsterne fra og tapper på flaske. Så skal snapsen have cirka en måned i ro, før den er klar. Smager den for bittert, hjælper en skefuld honning. Kig efter de fire flade kronblade – fingerbøl er meget giftig, se Pas på.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/snaps-af-almindelig-gederams/", "forfatter": "Redaktionen" },
+    "advarsel": null
+  },
+  {
+    "id": "slaaen-klassisk", "navn": "Slåensnaps", "plante": "slaaen", "del": "bær",
+    "maengde": "200 g slåenbær, plukket efter frost", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "Nok til at dække bærrene" },
+    "traekketid": "1–2 måneder", "sies": true,
+    "fortynding": "Drikkes som den er.",
+    "smag": "Syrlig, mørk og rund – og bedre, jo længere den ligger.",
+    "tip": "Sådan: Kom bærrene hele i et glas, dæk med snaps, og lad det trække ved stuetemperatur, gerne mørkt. Filtrér gennem kaffefilter, og tap på flaske. Lidt honning giver ekstra sødme. Lad stenene være hele – knuste kerner kan frigive blåsyre.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/slaen-bade-til-fugle-og-til-snaps/", "forfatter": "Peter Thisted" },
+    "advarsel": {
+      "tekst": "Lad stenene være hele. Hele sten og kerner er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre.",
+      "kilder": [{ "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner og kirsebærsteiner", "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/" }]
+    }
+  },
+  {
+    "id": "slaaen-frossen", "navn": "Slåen fra fryseren", "plante": "slaaen", "del": "bær",
+    "maengde": "2 dl helt modne bær eller mere", "alkohol": { "type": "vodka eller snaps", "procent": 40, "maengde": "1 flaske (70 cl)" },
+    "traekketid": "Op til 2 måneder", "sies": true,
+    "fortynding": "Ingen fortynding.",
+    "smag": "Fyldig og frugtig – giv den et års lagring, så bliver den rigtig god.",
+    "tip": "Sådan: Skyl bærrene (fuglene har været der før dig), og frys dem omtrent en uge. Kom dem i en flaske med snaps, og smag undervejs – stop, hvis smagen begynder at gå i mandel. Sortér grundigt: ét umodent bær kan ødelægge hele flasken. Stenene skal blive hele.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": {
+      "tekst": "Lad stenene være hele. Hele sten og kerner er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre.",
+      "kilder": [{ "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner og kirsebærsteiner", "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/" }]
+    }
+  },
+  {
+    "id": "slaaen-honning", "navn": "Slåen med honning", "plante": "slaaen", "del": "bær",
+    "maengde": "250 g frosne slåenbær og 2 spsk honning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 3 måneder", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Blød, blommeagtig og let syrlig – vinterens bedste selskab.",
+    "tip": "Sådan: Prik hvert bær et par gange med en nål, kom dem i et glas med honningen, og dæk med vodka. Vend glasset en gang om ugen, og si gennem kaffefilter. Prik kun i frugtkødet – stenene skal blive hele. Kig på bladene, når du plukker: vrietorn er giftig, se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Lad stenene være hele. Hele sten og kerner er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre.",
+      "kilder": [{ "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner og kirsebærsteiner", "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/" }]
+    }
+  },
+  {
+    "id": "hyben-toerret", "navn": "Hybensnaps af tørrede hyben", "plante": "hyben", "del": "hyben",
+    "maengde": "Tørrede, rensede røde hyben til ca. en tredjedel af glasset – resten snaps", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "Nok til at fylde glasset" },
+    "traekketid": "Ca. 2 måneder", "sies": true,
+    "fortynding": "Ikke angivet – smag til med ren snaps.",
+    "smag": "Rund og frugtig med en tør, let syrlig kant.",
+    "tip": "Sådan: Pluk modne, røde hyben, flæk dem, og skrab kerner og hår ud – gerne med tynde handsker, for hårene klør. Tør de rensede halvdele helt. Fyld glasset cirka en tredjedel op med dem, dæk med snaps, og lad det trække omkring 2 måneder. Si gennem kaffefilter. Netnaturs opskrift er lavet på klitrosens mørke hyben – her er den tilpasset de røde hyben fra rynket rose og hunderose.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur – Klitrosesnaps (tilpasset røde hyben)", "url": "https://netnatur.dk/klitrosesnaps/", "forfatter": "Redaktionen" },
+    "advarsel": null
+  },
+  {
+    "id": "hyben-frisk", "navn": "Frisk hybensnaps", "plante": "hyben", "del": "hyben",
+    "maengde": "250 g friske hyben, flækket og renset for kerner og hår", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "6–8 uger", "sies": true,
+    "fortynding": "Ufortyndet eller 1:1 med ren snaps.",
+    "smag": "Frisk, syrlig og rødglødende.",
+    "tip": "Sådan: Flæk hybenerne, og skrab kerner og hår ud med en teske – gerne med tynde handsker, for hårene klør. Skyl dem, dæk med vodka, og si til sidst gennem kaffefilter, så de sidste hår bliver i filtret.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "enebaer-essens", "navn": "Enebærsnaps", "plante": "enebaer", "del": "bær",
+    "maengde": "Modne, mørkeblå bær – kilden angiver ingen mængde, så lav en lille essens; den skal fortyndes kraftigt", "alkohol": { "type": "snaps", "procent": 40, "maengde": "Nok til at dække" },
+    "traekketid": "10 dage – op til 2 uger for mere kraft", "sies": true,
+    "fortynding": "Ca. 1:20 med ren snaps.",
+    "smag": "Gul, harpiksagtig og gin-krydret.",
+    "tip": "Sådan: Rens og skyl bærrene, lad dem lufttørre i skygge et par dage på et klæde, og knus dem let i en morter. Dæk med snaps, og si gennem en sigte – ikke kaffefilter, der suger olierne. Lad bundfaldet synke, og hæld fra. Olien lægger sig øverst, så ryst flasken før servering. Kun bær fra ene med stikkende nåle tre og tre – se Pas på.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": {
+      "tekst": "EU's lægemiddelagentur fraråder enebær som lægemiddel under graviditet og amning og ved alvorlig nyresygdom, og brugen er ikke afprøvet til børn og unge under 18 år.",
+      "kilder": [{ "navn": "EMA – EU herbal monograph on Juniperus communis, galbulus", "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-juniperus-communis-l-pseudo-fructus-galbulus-revision-1_en.pdf" }]
+    }
+  },
+  {
+    "id": "enebaer-appelsin", "navn": "Enebær og appelsin", "plante": "enebaer", "del": "bær",
+    "maengde": "1 spsk modne enebær, let knust, og skal af ½ økologisk appelsin uden det hvide", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 1 uge", "sies": true,
+    "fortynding": "Ufortyndet eller 1:1 med ren snaps.",
+    "smag": "Krydret og frisk – julestemning i små glas.",
+    "tip": "Sådan: Knus bærrene let, skræl appelsinen tyndt, og træk det hele i vodkaen. Smag efter 4–5 dage – appelsinskal tager hurtigt over. Brug enebær sparsomt, for smagen er kraftig.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "EU's lægemiddelagentur fraråder enebær som lægemiddel under graviditet og amning og ved alvorlig nyresygdom, og brugen er ikke afprøvet til børn og unge under 18 år.",
+      "kilder": [{ "navn": "EMA – EU herbal monograph on Juniperus communis, galbulus", "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-juniperus-communis-l-pseudo-fructus-galbulus-revision-1_en.pdf" }]
+    }
+  },
+  {
+    "id": "havtorn-snaps", "navn": "Havtornsnaps", "plante": "havtorn", "del": "bær",
+    "maengde": "200 g modne havtornbær", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "6–8 uger", "sies": true,
+    "fortynding": "Ufortyndet – rør evt. 1–2 spsk honning i.",
+    "smag": "Syrlig, solorange og næsten tropisk.",
+    "tip": "Sådan: Klip en gren med bær (spørg lodsejeren først), frys den, og bank de frosne bær af. Dæk dem med vodka, ryst glasset en gang imellem, og si gennem kaffefilter. Brug handsker – havtorn stikker.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "havtorn-likoer", "navn": "Havtornlikør", "plante": "havtorn", "del": "bær",
+    "maengde": "200 g havtornbær og 1 dl sukkerlage (lige dele sukker og vand, kogt op og afkølet)", "alkohol": { "type": "vodka", "procent": 40, "maengde": "50 cl" },
+    "traekketid": "Ca. 4 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet og kold.",
+    "smag": "Sødsyrlig og solskinsgul – en dessert i et glas.",
+    "tip": "Sådan: Knus bærrene let, dæk med vodka, og lad det trække. Si gennem kaffefilter, og bland med den kolde sukkerlage. Smag til – havtorn er syrlig, så måske skal der lidt mere sødt til.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "roen-frossen", "navn": "Rønnebærsnaps", "plante": "roen", "del": "bær",
+    "maengde": "Ca. 1 dl helt modne rønnebær", "alkohol": { "type": "snaps eller vodka", "procent": 40, "maengde": "Nok til at dække" },
+    "traekketid": "Mindst 3 uger", "sies": true,
+    "fortynding": "Ca. 1:8 med ren snaps.",
+    "smag": "Bitter-syrlig og rødgylden – vinder meget ved lagring.",
+    "tip": "Sådan: Pluk helt modne bær, gerne efter frost, pil dem af stilkene, og frys dem mindst et døgn. Brug dem direkte fra fryseren, og dæk med snaps. Si til tiden – trækker den for længe, bliver den bitter, men lagring eller lidt honning kan redde den. Spis ikke rå, ufrosne rønnebær i større mængder.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": {
+      "tekst": "Rå rønnebær indeholder parasorbinsyre, som kan give mavepine og i store mængder skade nyrerne. Frys eller varmebehandl bærrene, før du bruger dem.",
+      "kilder": [{ "navn": "Wikipedia – Rønnebær", "url": "https://da.wikipedia.org/wiki/Rønnebær" }, { "navn": "Vild Mad – Røn", "url": "https://vildmad.dk/dk/ravarer/ron" }]
+    }
+  },
+  {
+    "id": "roen-honning", "navn": "Rønnebær med honning", "plante": "roen", "del": "bær",
+    "maengde": "2 dl rønnebær, frosset mindst et døgn, og 1 spsk honning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 4 uger", "sies": true,
+    "fortynding": "1 del til 4–6 dele ren snaps – rønnebær er bitre, så smag dig frem.",
+    "smag": "Bitter og fyldig med en sød, honningblød afrunding.",
+    "tip": "Sådan: Pil bærrene af skærmene, frys dem mindst et døgn, og kom dem frosne i et glas med honningen. Dæk med vodka, vend glasset et par gange om ugen, og si. Bærrene skal frosses eller varmebehandles først – rå rønnebær kan give mavepine.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Rå rønnebær indeholder parasorbinsyre, som kan give mavepine og i store mængder skade nyrerne. Frys eller varmebehandl bærrene, før du bruger dem.",
+      "kilder": [{ "navn": "Wikipedia – Rønnebær", "url": "https://da.wikipedia.org/wiki/Rønnebær" }]
+    }
+  },
+  {
+    "id": "tyttebaer-snaps", "navn": "Tyttebærsnaps", "plante": "tyttebaer", "del": "bær",
+    "maengde": "Ca. 2 dl helt modne bær (vores forslag – Lex angiver ingen mængde)", "alkohol": { "type": "snaps", "procent": 40, "maengde": "Nok til at dække bærrene" },
+    "traekketid": "Nogle måneder – op til et halvt år", "sies": true,
+    "fortynding": "Bærsnaps skal sjældent fortyndes – smag dig frem.",
+    "smag": "Syrlig og skovklar.",
+    "tip": "Efter Lex' generelle metode for bærsnaps. Sådan: Fjern grønne og brune stilke, og rens bærrene helst uden at skylle dem. Kom dem i en flaske med vid hals, og dæk med snaps. Vil du have den blødere, så tilsæt op til 1 spsk honning pr. liter, lidt ad gangen. Drik den inden for overskuelig tid – bærsnaps taber smag ved lang lagring.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps (generel metode for bærsnaps)", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "tyttebaer-honning", "navn": "Tyttebær med honning", "plante": "tyttebaer", "del": "bær",
+    "maengde": "200 g tyttebær og 1 spsk honning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 6 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Syrlig og frisk med en blød, sød bund – vildtsovsens bedste ven.",
+    "tip": "Sådan: Knus halvdelen af bærrene let med en gaffel, så smagen slipper hurtigere, og kom alle bærrene i et glas med honningen. Dæk med vodka, vend glasset en gang om ugen, og si gennem kaffefilter. Vend bladet, når du plukker – se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "humle-snaps", "navn": "Humlesnaps", "plante": "humle", "del": "humlekopper",
+    "maengde": "5–6 humlekopper", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "1–2 døgn", "sies": true,
+    "fortynding": "1:3 med ren snaps.",
+    "smag": "Bitter, blomstret og frisk – en IPA i snapseglas.",
+    "tip": "Sådan: Pluk kun hunplantens lysegrønne, papiragtige kopper. Dæk dem med vodka, og smag efter et døgn – humle bliver hurtigt meget bitter. Si, og fortynd.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "kommen-klassisk", "navn": "Kommensnaps", "plante": "kommen", "del": "frø",
+    "maengde": "1 spsk købte eller hjemmedyrkede kommenfrø", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "1–2 uger", "sies": true,
+    "fortynding": "Ufortyndet eller 1:1 med ren snaps.",
+    "smag": "Den klassiske akvavit-smag – krydret, varm og lidt sødlig.",
+    "tip": "Sådan: Knus frøene let i en morter, så olien slipper, og hæld vodka over. Smag efter en uge, og si. Brug kun købt eller dyrket kommen – vilde skærmplanter kan forveksles med skarntyde, se Pas på.",
+    "koebDyrk": true, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "kommen-citron", "navn": "Kommen med citron og honning", "plante": "kommen", "del": "frø",
+    "maengde": "2 tsk kommenfrø, skal af ½ økologisk citron uden det hvide og 1 tsk honning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 1 uge", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Frisk og krydret med en blød bund – kommen i festtøj.",
+    "tip": "Sådan: Knus frøene let, skræl citronen tyndt, og træk begge dele i vodkaen. Tag citronskallen op efter 3–4 dage, så den ikke bliver bitter. Si, og rør honningen ud. Kun købt eller dyrket kommen.",
+    "koebDyrk": true, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "kvan-snaps", "navn": "Kvansnaps", "plante": "kvan", "del": "unge skud og stængler",
+    "maengde": "2–3 unge stængler af dyrket kvan (ca. 10 cm), skåret i stykker", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 1 uge", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Grøn, sødlig og krydret med et pust af selleri.",
+    "tip": "Sådan: Skær stænglerne i små stykker, og dæk med vodka. Smag efter 4–5 dage, og si. Brug handsker – saften kan give udslæt, hvis huden bagefter får sol. Kun kvan fra haven eller planteskolen: vilde skærmplanter kan være dødeligt giftige, se Pas på.",
+    "koebDyrk": true, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "brombaer-snaps", "navn": "Brombærsnaps", "plante": "brombaer", "del": "bær",
+    "maengde": "Ca. 2 dl helt modne bær (vores forslag – Lex angiver ingen mængde)", "alkohol": { "type": "snaps", "procent": 40, "maengde": "Nok til at dække bærrene" },
+    "traekketid": "Nogle måneder – op til et halvt år", "sies": true,
+    "fortynding": "Bærsnaps skal sjældent fortyndes – smag dig frem.",
+    "smag": "Mørk, saftig og sødmefuld.",
+    "tip": "Efter Lex' generelle metode for bærsnaps. Sådan: Fjern stilke og umodne bær, og rens bærrene helst uden at skylle dem. Dæk dem med snaps i en flaske med vid hals. Op til 1 spsk honning pr. liter, tilsat lidt ad gangen, giver en blødere snaps. Drik den, mens smagen er frisk – lang lagring gør bærsnaps mat.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps (generel metode for bærsnaps)", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "brombaer-vanilje", "navn": "Brombær med vanilje", "plante": "brombaer", "del": "bær",
+    "maengde": "250 g modne brombær og ½ vaniljestang", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 6 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Som brombærtærte med vaniljecreme – bare stærkere.",
+    "tip": "Sådan: Kom bærrene i et glas med den flækkede vaniljestang, og dæk med vodka. Vend glasset en gang om ugen, og si gennem kaffefilter. Pluk i tørvejr – våde bær bliver hurtigt dårlige.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "hindbaer-snaps", "navn": "Hindbærsnaps", "plante": "hindbaer", "del": "bær",
+    "maengde": "Ca. 2 dl helt modne bær (vores forslag – Lex angiver ingen mængde)", "alkohol": { "type": "snaps", "procent": 40, "maengde": "Nok til at dække bærrene" },
+    "traekketid": "Nogle måneder – op til et halvt år", "sies": true,
+    "fortynding": "Bærsnaps skal sjældent fortyndes – smag dig frem.",
+    "smag": "Duftende, syrlig og knaldrød.",
+    "tip": "Efter Lex' generelle metode for bærsnaps. Sådan: Rens bærrene for stilke, helst uden at skylle, og dæk dem med snaps i en flaske med vid hals. Tilsæt evt. op til 1 spsk honning pr. liter, lidt ad gangen. Drik den inden for overskuelig tid – bærsnaps taber smag ved lang lagring.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps (generel metode for bærsnaps)", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "hindbaer-citron", "navn": "Hindbær med citronskal", "plante": "hindbaer", "del": "bær",
+    "maengde": "200 g modne hindbær og skal af ½ økologisk citron uden det hvide", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–4 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet og kold.",
+    "smag": "Frisk, syrlig og sommerlet.",
+    "tip": "Sådan: Kom bær og citronskal i et glas, og dæk med vodka. Tag skallen op efter en uge, så den ikke bliver bitter. Si gennem kaffefilter – hindbær smuldrer, så hav tålmodighed.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "korbaer-snaps", "navn": "Korbærsnaps", "plante": "korbaer", "del": "bær",
+    "maengde": "200 g modne korbær med blålig dug", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "6–8 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Som brombær, bare lidt mere syrlig og vild.",
+    "tip": "Sådan: Kom bærrene i et glas, dæk med vodka, og vend glasset en gang om ugen. Si gennem kaffefilter. Korbær er bløde og saftige, så pluk direkte ned i en flad bøtte.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "hassel-groen", "navn": "Grøn hasselnøddesnaps", "plante": "hassel", "del": "nødder",
+    "maengde": "10–15 umodne hasselnødder fra september, flækket", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 4 uger", "sies": true,
+    "fortynding": "1:1 med ren snaps.",
+    "smag": "Grøn og nøddeagtig med en tør, let bitter kant.",
+    "tip": "Sådan: Fjern hylsteret, flæk nødderne med en kniv eller en hammer, og dæk dem med vodka. Smag undervejs, og si, når nøddesmagen er tydelig.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "hassel-ristet", "navn": "Ristet hasselnøddesnaps", "plante": "hassel", "del": "nødder",
+    "maengde": "100 g modne hasselnødder fra oktober, ristet og groft hakket", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 2 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Ristet og blød – som nougat på flaske.",
+    "tip": "Sådan: Knæk nødderne, og rist kernerne på en tør pande, til skindet løsner. Gnid skindet af i et viskestykke, hak nødderne groft, og dæk med vodka. Si gennem kaffefilter. En teskefuld honning gør den til en lille dessert.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "vildaeble-snaps", "navn": "Vildæblesnaps", "plante": "vildaeble", "del": "æbler",
+    "maengde": "3–4 vildæbler i både – med skræl, uden kernehus", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–4 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Syrlig og sprød – som at bide i et æble fra hegnet.",
+    "tip": "Sådan: Skyl æblerne, skær dem i både, og skær kernehuset væk. Dæk med vodka, og si, når æblesmagen er tydelig. En kanelstang de sidste par dage gør den til en vintersnaps.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "fuglekirsebaer-snaps", "navn": "Fuglekirsebærsnaps", "plante": "fuglekirsebaer", "del": "bær",
+    "maengde": "250 g modne fuglekirsebær – med hele sten", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "6–8 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Mørk, sødsyrlig og kirsebærrund.",
+    "tip": "Sådan: Pil stilkene af, prik hvert bær et par gange med en nål, og dæk med vodka. Vend glasset en gang om ugen, og si. Stenene skal blive hele – knuste kerner kan frigive blåsyre. Laurbærkirsebær og galnebær er giftige, se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Lad stenene være hele. Hele sten og kerner er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre.",
+      "kilder": [{ "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner og kirsebærsteiner", "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/" }]
+    }
+  },
+  {
+    "id": "mirabel-snaps", "navn": "Mirabelsnaps", "plante": "mirabel", "del": "frugter",
+    "maengde": "300 g modne mirabeller – hele, prikket med en gaffel", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "6–8 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Gylden, blommesød og blød.",
+    "tip": "Sådan: Prik frugterne et par gange med en gaffel, kom dem i et glas, og dæk med vodka. Vend glasset en gang om ugen, og si. En spiseskefuld sukker gør den til en blød efterårslikør. Lad stenene være hele.",
+    "koebDyrk": false, "egen": true, "kilde": null,
+    "advarsel": {
+      "tekst": "Lad stenene være hele. Hele sten og kerner er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre.",
+      "kilder": [{ "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner og kirsebærsteiner", "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/" }]
+    }
+  },
+  {
+    "id": "peberrod-snaps", "navn": "Peberrodssnaps", "plante": "peberrod", "del": "rod",
+    "maengde": "15 g skrællet peberrod i tynde skiver", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "1–2 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Skarp, ren og næsebrusende – født til sild og røget fisk.",
+    "tip": "Sådan: Skrub og skræl roden, skær den i tynde skiver, og dæk med vodka. Smag efter et døgn – den bliver hurtigt hidsig – og si. Grav kun, hvor du tydeligt kan se peberrodens store blade: stormhat er livsfarlig, se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "skovfyr-naale", "navn": "Fyrrenålesnaps", "plante": "skovfyr", "del": "nåle",
+    "maengde": "1 dl friske, unge fyrrenåle", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "3–5 døgn", "sies": true,
+    "fortynding": "1:2 med ren snaps.",
+    "smag": "Frisk, harpiksagtig og skovklar.",
+    "tip": "Sådan: Pluk de yngste nåle, skyl dem, klip dem lidt i stykker, og dæk med vodka. Si, når duften er kraftig. Skovfyrs nåle sidder altid to og to – taks er meget giftig, se Pas på.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "skovfyr-blomster", "navn": "Fyrreblomstsnaps", "plante": "skovfyr", "del": "blomsterstande",
+    "maengde": "1 dl små, røde blomsterstande", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 1 uge", "sies": true,
+    "fortynding": "1:1 med ren snaps.",
+    "smag": "Lys og let sødlig harpiks – en forårsudgave af fyrrenålesnapsen.",
+    "tip": "Sådan: Pluk blomsterstandene i skudspidserne, og dæk dem med vodka. Smag efter 5 dage, og si. Tag kun lidt fra hvert træ.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "skovjordbaer-snaps", "navn": "Skovjordbærsnaps", "plante": "skovjordbaer", "del": "bær",
+    "maengde": "2 dl helt røde skovjordbær", "alkohol": { "type": "vodka", "procent": 40, "maengde": "50 cl" },
+    "traekketid": "2–4 uger", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Intens jordbærduft – sommerens mindste luksus.",
+    "tip": "Sådan: Dæk bærrene med vodka, og si gennem kaffefilter, når farven er trukket ud. De små bær tager tid at plukke, så tag en ven med – og del snapsen bagefter.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "hedelyng-snaps", "navn": "Lyngsnaps", "plante": "hedelyng", "del": "blomster",
+    "maengde": "Lyngblomster til ca. en tredjedel af glasset – resten snaps", "alkohol": { "type": "neutral snaps eller vodka", "procent": 40, "maengde": "Nok til at dække" },
+    "traekketid": "3–8 døgn", "sies": true,
+    "fortynding": "Ikke angivet – smag til med ren snaps.",
+    "smag": "Blomstret, tør og let bitter – heden i august.",
+    "tip": "Sådan: Pluk blomsterne, når de har fået farve, men før de er helt udsprungne, og stryg dem af de stive stilke. Dæk med snaps i et glas med låg. Jo længere tid, jo mere bitter. Filtrér. Den kan drikkes med det samme, men bliver bedre med lagring – gerne mørkt. Pas på klokkelyng, se Pas på.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Netnatur", "url": "https://netnatur.dk/lyngsnaps/", "forfatter": "Redaktionen" },
+    "advarsel": null
+  },
+  {
+    "id": "hedelyng-honning", "navn": "Lyng og lynghonning", "plante": "hedelyng", "del": "blomster",
+    "maengde": "1 dl lyngblomster og 1 spsk lynghonning", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "4–5 døgn", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Blomstret og honningblød – heden har aldrig smagt rundere.",
+    "tip": "Sådan: Træk blomsterne i vodkaen, si, og rør honningen ud i en lille sjat af snapsen, før det kommer tilbage på flasken. Ryst et par dage, til honningen er opløst.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  },
+  {
+    "id": "blaabaer-snaps", "navn": "Blåbærsnaps", "plante": "blaabaer", "del": "bær",
+    "maengde": "Ca. 2 dl helt modne bær (vores forslag – Lex angiver ingen mængde)", "alkohol": { "type": "snaps", "procent": 40, "maengde": "Nok til at dække bærrene" },
+    "traekketid": "Nogle måneder – op til et halvt år", "sies": true,
+    "fortynding": "Bærsnaps skal sjældent fortyndes – smag dig frem.",
+    "smag": "Dyb, blålilla og skovsød.",
+    "tip": "Efter Lex' generelle metode for bærsnaps. Sådan: Rens bærrene for stilke og blade, helst uden at skylle, og dæk dem med snaps i en flaske med vid hals. Op til 1 spsk honning pr. liter, tilsat lidt ad gangen, runder den af. Drik den, mens smagen er frisk. Firblad har ét giftigt sort bær – se Pas på.",
+    "koebDyrk": false, "egen": false,
+    "kilde": { "navn": "Lex – Kryddersnaps (generel metode for bærsnaps)", "url": "https://lex.dk/kryddersnaps", "forfatter": "Martin Hvidberg" },
+    "advarsel": null
+  },
+  {
+    "id": "blaabaer-kanel", "navn": "Blåbær med kanel", "plante": "blaabaer", "del": "bær",
+    "maengde": "250 g blåbær og 1 kanelstang", "alkohol": { "type": "vodka", "procent": 40, "maengde": "70 cl" },
+    "traekketid": "Ca. 6 uger (kanelen kun den sidste uge)", "sies": true,
+    "fortynding": "Drikkes ufortyndet.",
+    "smag": "Blåbærtærte i flydende form – med varme fra kanelen.",
+    "tip": "Sådan: Knus bærrene let, dæk med vodka, og vend glasset en gang om ugen. Kom kanelstangen i den sidste uge – ellers tager den over. Si gennem kaffefilter.",
+    "koebDyrk": false, "egen": true, "kilde": null, "advarsel": null
+  }
+]

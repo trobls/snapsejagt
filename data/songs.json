@@ -1,0 +1,167 @@
+[
+  {
+    "id": "slaaenvisen", "type": "ny", "titel": "Slåenvisen", "melodi": "Auld Lang Syne",
+    "melodiNote": "Traditionel skotsk folkemelodi; ingen kendt komponist, standardmelodien blev trykt første gang i 1799 (kilde: https://en.wikipedia.org/wiki/Auld_Lang_Syne)",
+    "vers": [
+      "Når frosten bider hegn og krat\nog rimen gør dem hvid',\nså hænger slåen blå og mat –\nnu er det plukketid!\n\nSå skål for slåen, skål for frost,\nog skål for hegnets bær!\nEn lille én til sild og ost\ner alt, vi drikker her.",
+      "Pas på, for tornen stikker hvast,\nog vrietorn står tæt –\nse bladet godt, før du slår fast,\nat slåen er den ret'.\n\nSå skål for slåen, skål for frost …",
+      "Så bær i glas og snaps derpå,\nog stenen hel' skal bli',\nså flasken mørk og klar kan stå,\nnår høsten er forbi.\n\nSå skål for slåen, skål for frost …"
+    ],
+    "plante": "slaaen", "opskrift": "slaaen-klassisk"
+  },
+  {
+    "id": "granskudsvisen", "type": "ny", "titel": "Granskudsvisen", "melodi": "Kom maj, du søde milde",
+    "melodiNote": "W.A. Mozart: »Sehnsucht nach dem Frühling«, KV 596, komponeret 1791; Mozart døde 5. december 1791 (kilder: https://imslp.org/wiki/Sehnsucht_nach_dem_Frühling,_K.596_(Mozart,_Wolfgang_Amadeus) og https://da.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart)",
+    "vers": [
+      "Ved grenens spids står skuddet\nså lysegrønt og blødt,\nsom var det netop pudset\nog ganske nyligt født.\nPil skæl af skud, og kom dem\ni glas med snaps til top,\nog når der går en uge,\nså si den, sæt en prop.",
+      "Men mærk på nålen, kære –\nfor granen stikker hvast,\nmens taks er blød at røre\nog giftig – det står fast!\nOg stikker det i fingren,\nså har du fat i gran;\nså smager skovens forår\nsom bedst det smage kan."
+    ],
+    "plante": "gran", "opskrift": "gran-skud"
+  },
+  {
+    "id": "porsevisen", "type": "ny", "titel": "Porsevisen", "melodi": "Alle Vögel sind schon da",
+    "melodiNote": "Tysk folkemelodi; komponisten er ukendt, og melodien blev sunget allerede i 1700-tallet (kilde: https://de.wikipedia.org/wiki/Alle_Vögel_sind_schon_da)",
+    "vers": [
+      "Porsen står i mosen nu,\nlav på våde hede,\nraklerne er tætte, små,\nfør de springer, skal vi gå,\nfyld dem i et glas – og så\nsnaps til top med glæde!",
+      "Bitter er den, brun og stærk –\nbland med ren, min kære!\nGem den, til der går et år,\nfor jo længer' den nu står,\njo mer' mosesmag du får –\nskål for hedens ære!"
+    ],
+    "plante": "porse", "opskrift": "porse-rakler"
+  },
+  {
+    "id": "perikonvisen", "type": "ny", "titel": "Perikonvisen", "melodi": "Jeg ved en lærkerede",
+    "melodiNote": "Carl Nielsen, udgivet 1924; Nielsen døde 3. oktober 1931 (kilder: https://da.wikipedia.org/wiki/Jeg_ved_en_lærkerede og https://da.wikipedia.org/wiki/Carl_Nielsen)",
+    "vers": [
+      "Nu gløder vejens kanter\naf gult en sommerdag\nsom tusind små brillanter,\nder lover krydret smag.",
+      "Hold bladet op mod solen,\nså ser du prikker der;\nden bærer prik på kjolen,\nså ved du, hvem det er.",
+      "Kom knopperne i flasken,\nog den får rød kulør;\nmen har du pill'r i tasken,\nså spørg din læge før."
+    ],
+    "plante": "perikon", "opskrift": "perikon-knopper"
+  },
+  {
+    "id": "hyldeblomstvisen", "type": "ny", "titel": "Hyldeblomstvisen", "melodi": "Det var en lørdag aften",
+    "melodiNote": "Dansk folkemelodi; komponisten er ukendt, visen menes at være fra 1400–1500-tallet, og ældste tryk er fra 1837 (kilde: https://da.wikipedia.org/wiki/Det_var_en_lørdag_aften_(folkevise))",
+    "vers": [
+      "Det dufter over hegnet\naf juni og af sol,\nhvor hylden folder skærme\nsom hvide parasol'.",
+      "Ryst biller af og myrer,\nog nip de stilke fra,\nen tredjedel i glasset\nog snaps til toppen – ja!",
+      "Et døgn, så er den færdig,\nså si og smag den så;\nmen bærrene til høsten\nskal koges, ikke rå."
+    ],
+    "plante": "hyld", "opskrift": "hyld-blomst"
+  },
+  {
+    "id": "enebaervisen", "type": "ny", "titel": "Enebærvisen", "melodi": "Bjørnen sover",
+    "melodiNote": "Forenklet udgave af melodien til »Gubben Noak«, som C.M. Bellman udgav i 1792; ophavet er usikkert, og Bellman døde 11. februar 1795 (kilder: https://sv.wikipedia.org/wiki/Björnen_sover og https://sv.wikipedia.org/wiki/Carl_Michael_Bellman)",
+    "vers": [
+      "Ude på den lilla hede\nstår en enebusk:\nnålene, de stikker,\ntre og tre, de prikker,\nnår du nøje kigger –\ndet er det, du husk'!",
+      "Har den skæl og ingen nåle,\nlugter grim og sur?\nSevenbom, min kære,\ngiftig – lad den være!\nDet må alle lære:\nvend og gå en tur!",
+      "Tør de blå bær nogle dage,\nknus dem let, min ven,\nsnaps på, to små uger,\nsi – men filtre suger,\nkun en sigte duger –\ntynd med masser ren!"
+    ],
+    "plante": "enebaer", "opskrift": "enebaer-essens"
+  },
+  {
+    "id": "roennebaerkanon", "type": "ny", "titel": "Rønnebærkanon", "melodi": "Mester Jakob",
+    "melodiNote": "Traditionel fransk melodi (»Frère Jacques«); ældste kendte afskrift er fra omkring 1780, og den kan synges i kanon (kilde: https://en.wikipedia.org/wiki/Frère_Jacques)",
+    "vers": [
+      "Rønnebærret, rønnebærret,\nfrys det først,\nfrys det først!\nMaven kan ej li' det,\nmaven kan ej li' det\nråt og frisk,\nråt og frisk.",
+      "Pil af stilken, pil af stilken,\nén for én,\nén for én,\nså er de til fryser'n,\nså er de til fryser'n\ndøgnet rundt,\ndøgnet rundt.",
+      "Ud af fryser', ud af fryser',\nsnaps på top,\nsnaps på top!\nVent så nogle uger,\nvent så nogle uger –\nskål og tak,\nskål og tak!"
+    ],
+    "plante": "roen", "opskrift": "roen-frossen"
+  },
+  {
+    "id": "hybenvisen", "type": "ny", "titel": "Hybenvisen", "melodi": "Blinke, blinke, lille stjerne",
+    "melodiNote": "Anonym fransk melodi (»Ah! vous dirai-je, maman«) fra omkring 1740, trykt første gang i 1761 (kilde: https://en.wikipedia.org/wiki/Ah!_vous_dirai-je,_maman)",
+    "vers": [
+      "Hyben, hyben, rød og blank\npå en tornet rosenrank',\nindeni er hår, der klør,\nså skrab ud, som man nu bør!\nHyben, hyben, rød og blank,\nskål for dig, min rosenrank'!",
+      "Flæk dem, skrab dem, tør dem så –\ntynde handsker tag dig på!\nFyld et glas en tredjedel,\nsnaps til toppen – det er vel!\nHyben, hyben, rød og blank,\nskål for dig, min rosenrank'!"
+    ],
+    "plante": "hyben", "opskrift": "hyben-toerret"
+  },
+  {
+    "id": "havtornvisen", "type": "ny", "titel": "Havtornvisen", "melodi": "Hänschen klein",
+    "melodiNote": "Tysk folke- og børnemelodi uden kendt komponist; et tidligt belæg er et dansemanuskript fra 1784 (kilde: https://de.wikipedia.org/wiki/Hänschen_klein)",
+    "vers": [
+      "Klit og strand,\nsol og sand,\nhavtornbusken står i brand;\nsølv og guld,\ngrenen fuld,\nbær i tusindfold.\nTorne har den, store, små,\nhandsker skal du have på.\nSpørg om lov,\ningen rov,\nklip – og frys – og sov!",
+      "Frosne bær\nhopper her\nned i glas med vodka – der!\nRyst en gang,\nsyng en sang,\notte uger lang.\nSyrlig, solgul, frisk og klar,\nsom et strejf af sommer var.\nSmag den på –\nhonning? Få:\nen, to skeer – så!"
+    ],
+    "plante": "havtorn", "opskrift": "havtorn-snaps"
+  },
+  {
+    "id": "mjoedurtvisen", "type": "ny", "titel": "Mjødurtvisen", "melodi": "I østen stiger solen op",
+    "melodiNote": "C.E.F. Weyse, 1837; Weyse døde 8. oktober 1842 (kilder: https://da.wikipedia.org/wiki/I_østen_stiger_solen_op og https://da.wikipedia.org/wiki/C.E.F._Weyse)",
+    "vers": [
+      "Hvor engen ligger våd og grøn\nved grøft og bækkens kant,\nder står den søde mjødurt skøn\ni hvidt, så elegant.",
+      "Den dufter sødt, som honning gør,\nden krydred' mjød en dag;\net døgn i snaps – så si den, før\nden får en bitter smag.",
+      "Men tåler du ej aspirin,\nså lad den stå, min ven –\nder gror jo timian og lind\nat plukke – kom igen!"
+    ],
+    "plante": "mjoedurt", "opskrift": "mjoedurt-snaps"
+  },
+  {
+    "id": "kommenvisen", "type": "ny", "titel": "Kommenvisen", "melodi": "O Tannenbaum",
+    "melodiNote": "Traditionel tysk folkemelodi; melodierne blev først skrevet ned i 1700- og 1800-tallet, men en linje med en af dem citeres allerede i 1605 (kilde: https://en.wikipedia.org/wiki/O_Tannenbaum)",
+    "vers": [
+      "Den gode kommen, brun og tør,\nden køb', så får du smagen;\nden gode kommen, brun og tør –\ndet er jo hele sagen!\nOg dyrker du den selv i bed,\nså ved du trygt, hvad du står med,\nog vilde skærme står i fred –\ndet er jo hele sagen!",
+      "Knus frøene en smule let,\nog hæld så snapsen over,\nog sæt et låg på, tæt og net,\nen uge, mens den sover.\nSå si den fra, og smag den til,\nog bland med ren, hvis du det vil –\nså smager den af akvavit,\nden bedste – ja, jeg lover!"
+    ],
+    "plante": "kommen", "opskrift": "kommen-klassisk"
+  },
+  {
+    "id": "saa-haever-vi", "type": "klassiker", "titel": "Så hæver vi, så sænker vi", "melodi": "Oh, Tannenbaum",
+    "historie": "En anonym dansk snapsevise, der står i flere danske snapsevisehæfter. Melodien er den gamle tyske folkemelodi til »O Tannenbaum«, så de fleste kan synge med fra første tone.",
+    "hvornaar": "Når glassene er fyldt – til frokost, julefrokost og fødselsdage.",
+    "tekstLink": { "navn": "Danske snapseviser (Molslinjen, PDF)", "url": "https://cdn.molslinjen.dk/l14czsjl/snapsvisor_dk.pdf" }
+  },
+  {
+    "id": "haps-haps-haps", "type": "klassiker", "titel": "Haps, haps, haps", "melodi": "Sur, sur, sur",
+    "historie": "En kort snapsevise uden kendt forfatter, sunget på melodien til børnesangen »Sur, sur, sur«. Den er lært på et øjeblik og står i mange danske samlinger af snapseviser.",
+    "hvornaar": "Til den første snaps – den er så kort, at alle kan være med.",
+    "tekstLink": { "navn": "Drikkeviser (henney.dk)", "url": "https://henney.dk/snapseviser.htm" }
+  },
+  {
+    "id": "hist-hvor-vejen-slaar-et-sving", "type": "klassiker", "titel": "Hist, hvor vejen slår et sving", "melodi": "Hist, hvor vejen slår en bugt",
+    "historie": "En anonym snapsevise, der låner melodien fra sangen »Hist, hvor vejen slår en bugt« – her er bugten blevet til et sving. Den står både i Molslinjens hæfte og i andre danske samlinger.",
+    "hvornaar": "Ved festbordet, når stemningen er sat, og glassene er fyldt.",
+    "tekstLink": { "navn": "Drikkeviser (henney.dk)", "url": "https://henney.dk/snapseviser.htm" }
+  },
+  {
+    "id": "jeg-fandt-en-snaps-paa-vejen", "type": "klassiker", "titel": "Jeg fandt en snaps på vejen", "melodi": "Det var en lørdag aften",
+    "historie": "En anonym dansk snapsevise på folkevisen »Det var en lørdag aften«, hvis melodi efter alt at dømme er flere hundrede år gammel. Visen står i flere danske snapsevisehæfter.",
+    "hvornaar": "Til frokost og fest – gerne lidt hen ad aftenen.",
+    "tekstLink": { "navn": "Drikkeviser (henney.dk)", "url": "https://henney.dk/snapseviser.htm" }
+  },
+  {
+    "id": "den-lille-mand-med-den-roede-naese", "type": "klassiker", "titel": "Den lille mand med den røde næse", "melodi": "Der bor en bager i Nørregade",
+    "historie": "En munter drikkevise uden kendt forfatter om en lille mand og hans vaner ved bordet. Den synges på børnesangen »Der bor en bager i Nørregade«.",
+    "hvornaar": "Til frokostbordet, når der skal grines.",
+    "tekstLink": { "navn": "Drikkeviser (henney.dk)", "url": "https://henney.dk/snapseviser.htm" }
+  },
+  {
+    "id": "snapsens-elverhoej", "type": "klassiker", "titel": "Snapsens Elverhøj", "melodi": "Menuet fra Elverhøj",
+    "historie": "Melodien er lånt fra Elverhøj – skuespillet med musik af Friedrich Kuhlau, der fik premiere i 1828 i anledning af et kongeligt bryllup. I visen henvender man sig direkte til snapsen, lige før den drikkes.",
+    "hvornaar": "Når selskabet er til lidt finere toner – fx til julefrokosten.",
+    "tekstLink": { "navn": "Drikkeviser (henney.dk)", "url": "https://henney.dk/snapseviser.htm" }
+  },
+  {
+    "id": "en-skaal-for-den-moe", "type": "klassiker", "titel": "En skål for den Mø", "melodi": "Sir Toby Bumper's Skål",
+    "historie": "En skålevise, hvor der skåles på skift for kvinder i alle aldre og roller. Forfatteren er ukendt, og visen har et omkvæd, som hele bordet kan tage.",
+    "hvornaar": "Til fester, hvor der skal skåles for værtinden og alle de andre.",
+    "tekstLink": { "navn": "Drikkeviser (henney.dk)", "url": "https://henney.dk/snapseviser.htm" }
+  },
+  {
+    "id": "jeg-en-sild-mig-spise-vil", "type": "klassiker", "titel": "Jeg en sild mig spise vil", "melodi": "Jeg en gård mig bygge vil",
+    "historie": "En anonym snapsevise på den danske børnesang »Jeg en gård mig bygge vil«. Som titlen afslører, handler den om sild – og om snapsen, der hører til.",
+    "hvornaar": "Når sildefadet kommer på bordet.",
+    "tekstLink": { "navn": "Danske snapseviser (Molslinjen, PDF)", "url": "https://cdn.molslinjen.dk/l14czsjl/snapsvisor_dk.pdf" }
+  },
+  {
+    "id": "en-akvavit-en-akvavit", "type": "klassiker", "titel": "En akvavit, en akvavit", "melodi": "Oh, Tannenbaum",
+    "historie": "Endnu en anonym vise på »O Tannenbaum«-melodien, denne gang en hyldest til akvavitten – den snaps, der ifølge EU's regler skal have sin smag især fra kommen eller dild.",
+    "hvornaar": "Til julefrokosten og påskefrokosten, hvor akvavitten har sin plads.",
+    "tekstLink": { "navn": "Danske snapseviser (Molslinjen, PDF)", "url": "https://cdn.molslinjen.dk/l14czsjl/snapsvisor_dk.pdf" }
+  },
+  {
+    "id": "helan-gaar", "type": "klassiker", "titel": "Helan går", "melodi": "Helan går (traditionel)",
+    "historie": "Sveriges mest kendte snapsevise, nævnt første gang i 1843, men også at finde i danske samlinger af drikkeviser. Helan – »den hele« – er det gamle ord for dagens første lille glas.",
+    "hvornaar": "Til den første snaps – det er det, navnet betyder.",
+    "tekstLink": { "navn": "Wikipedia: Helan går", "url": "https://en.wikipedia.org/wiki/Helan_G%C3%A5r" }
+  }
+]

@@ -1,0 +1,2943 @@
+[
+  {
+    "id": "ramsloeg",
+    "navn": "Ramsløg",
+    "latin": "Allium ursinum",
+    "familie": "Amaryllidaceae",
+    "inatTaxonId": 56152,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blade",
+        "maaneder": [
+          3,
+          4,
+          5
+        ],
+        "brug": "Unge, friske blade – bedst før blomstringen"
+      }
+    ],
+    "levesteder": [
+      "skyggefuld løvskov",
+      "fugtige parker",
+      "under buske og hegn"
+    ],
+    "jordOgLys": "Næringsrig bund i løvskov og parker – både i lysåbne skove og i skyggefulde partier, hvor den ofte danner store, tætte tæpper.",
+    "udbredelse": "Ret almindelig i Østjylland og på øerne og gerne tæt på kysten. Sjælden i Vestjylland.",
+    "kendetegn": "25–40 cm høj. Blanke, elliptiske blade, der hver sidder på sin egen lange stilk direkte fra jorden. I maj–juni en trekantet stængel med en rund samling af hvide, stjerneformede blomster. Hele planten lugter kraftigt af hvidløg.",
+    "kendetegnKort": "blanke blade, der dufter af hvidløg",
+    "jaegertips": "Kig efter et frodigt, grønt tæppe i skovbunden i det tidlige forår – næsen finder den tit før øjnene. Pluk blad for blad, og lad løgene blive i jorden, så der også er ramsløg til næste år.",
+    "pasPaa": {
+      "tekst": "Før blomstringen kan ramsløg forveksles med liljekonval og høsttidløs (og dansk arum), som alle er giftige. Liljekonval kan give opkast, diarré og påvirke hjerterytmen, og høsttidløs kan være livsfarlig. Lugtetesten hjælper, men den kan snyde: hvidløgsduften hænger ved fingrene, så det næste blad også ser ud til at lugte rigtigt. Vask eller tør hænderne, og knus hvert eneste blad for sig – ramsløg lugter tydeligt af hvidløg, det gør dobbeltgængerne ikke. Se også, hvordan bladene sidder: ramsløg skyder op blad for blad, hvert på sin egen tynde stilk. Høsttidløs har ingen bladstilk – bladene vokser i en tæt dusk lige op af jorden. Liljekonval har ofte to blade fra samme stængel med en rødlig skede forneden. Når planterne blomstrer, har ramsløg hvide stjerner, mens liljekonval har hvide klokker. Er du i tvivl, så lad den stå.",
+      "kilder": [
+        {
+          "navn": "Fødevarestyrelsen – Ramsløgens giftige fætter kan være livsfarlig",
+          "url": "https://via.ritzau.dk/pressemeddelelse/13674671/ramslogens-giftige-faetter-kan-vaere-livsfarlig?publisherId=13559597"
+        },
+        {
+          "navn": "Videnskab.dk (DTU Fødevareinstituttet) – Ramsløg kan forveksles med giftige planter",
+          "url": "https://videnskab.dk/naturvidenskab/ramsloeg-kan-forveksles-med-giftige-planter/"
+        },
+        {
+          "navn": "Helsenorge – Forskjell på liljekonvall og ramsløk",
+          "url": "https://www.helsenorge.no/en/poison-information/planter-og-bar-a-a/how-to-avoid-mistaking-lily-of-the-valley-for-wild-garlic"
+        },
+        {
+          "navn": "BfR – Geruchstest mit Tücken (Bärlauch)",
+          "url": "https://www.bfr.bund.de/presseinformation/geruchstest-mit-tuecken-worauf-beim-baerlauch-sammeln-geachtet-werden-sollte/"
+        },
+        {
+          "navn": "AGES – Bärlauch",
+          "url": "https://www.ages.at/mensch/ernaehrung-lebensmittel/lebensmittelinformationen/baerlauch"
+        },
+        {
+          "navn": "Vildmad – Ramsløg",
+          "url": "https://vildmad.dk/dk/ravarer/ramslog"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Et aftryk af ramsløgblade er fundet ved Barkær på Djursland – en af Danmarks ældste bopladser fra stenalderen. Hvidløgsduften har altså været med i dansk mad i rigtig mange år.",
+      "kilde": {
+        "navn": "Wikipedia – Ramsløg",
+        "url": "https://da.wikipedia.org/wiki/Ramsløg"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Ramsløg",
+        "url": "https://lex.dk/ramsløg"
+      },
+      {
+        "navn": "Wikipedia – Ramsløg",
+        "url": "https://da.wikipedia.org/wiki/Ramsløg"
+      },
+      {
+        "navn": "Vildmad – Ramsløg",
+        "url": "https://vildmad.dk/dk/ravarer/ramslog"
+      },
+      {
+        "navn": "Netnatur – Bliv klogere på ramsløg",
+        "url": "https://netnatur.dk/bliv-klogere-paa-ramsloeg/"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/ramsloeg.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Baerlauch-Blaetter.Hainich.jpg",
+      "forfatter": "Membeth",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "birk",
+    "navn": "Birk",
+    "latin": "Betula",
+    "familie": "Betulaceae",
+    "inatTaxonId": 49156,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blade",
+        "maaneder": [
+          4,
+          5
+        ],
+        "brug": "Helt unge, lysegrønne blade lige efter løvspring"
+      }
+    ],
+    "levesteder": [
+      "lyse skove og skovbryn",
+      "hede og mose",
+      "parker og haver"
+    ],
+    "jordOgLys": "Pionertræ, der klarer mager og sur jord. Vortebirk foretrækker tør bund, dunbirk fugtig bund.",
+    "udbredelse": "Vortebirk er almindelig i hele landet, ofte spredt mellem andre træer og i store bestande på våd, mager bund. Dunbirk står på de fugtigere steder.",
+    "kendetegn": "Op til 25–30 m med hvid bark, der skaller af i tynde flager og bliver sort og furet forneden med alderen. Bladene er ægformede til næsten rudeformede med takket kant. Vortebirk har hængende grene med små lyse harpiksvorter; dunbirk har opadrettede grene og dunhårede kviste.",
+    "kendetegnKort": "hvid stamme og små takkede blade",
+    "jaegertips": "Timingen er alt: Pluk de første uger efter løvspring, mens bladene er lysegrønne og bløde. Tag lidt fra mange grene frem for at plyndre én.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Kølen i et af vikingeskibene fra Skuldelev er lavet af birk – træet har altså været med på langfart.",
+      "kilde": {
+        "navn": "Wikipedia – Vortebirk",
+        "url": "https://da.wikipedia.org/wiki/Vorte-Birk"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Vortebirk",
+        "url": "https://da.wikipedia.org/wiki/Vorte-Birk"
+      },
+      {
+        "navn": "Vildmad – Birch",
+        "url": "https://vildmad.dk/en/ingredients/birch"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/birk.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Brzoza_brodawkowata_1393_6470.jpg",
+      "forfatter": "Joanna Boisse",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "gran",
+    "navn": "Gran",
+    "latin": "Picea",
+    "familie": "Pinaceae",
+    "inatTaxonId": 63573,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "skud",
+        "maaneder": [
+          5,
+          6
+        ],
+        "brug": "Lysegrønne, bløde nye skud fra grenspidserne"
+      }
+    ],
+    "levesteder": [
+      "granplantager",
+      "nåleskov",
+      "parker"
+    ],
+    "jordOgLys": "Klarer alle jordtyper, men står stærkest på sur eller let sur jord. Meget hårdfør over for kulde.",
+    "udbredelse": "Rødgran er indført og i dag Danmarks mest almindelige skovtræ. Den er plantet over hele landet, især på mager jord, og har spredt sig vildt mange steder.",
+    "kendetegn": "Kegleformet træ med grenene i kranse rundt om stammen. Nålene er stive, stikkende og firkantede i tværsnit og sidder hele vejen rundt om skuddet. Konglerne hænger ned under grenene, og træet dufter af harpiks. Nye skud er lysegrønne og bløde.",
+    "kendetegnKort": "lysegrønne skud på grenspidserne",
+    "jaegertips": "Se efter de friske, lysegrønne dusker på grenspidserne i maj–juni. Pluk kun, hvor du har lov, og spring juletræsplantagerne over.",
+    "pasPaa": {
+      "tekst": "Forveksl aldrig gran med taks, som er meget giftig – hele planten er giftig, også frøet inde i den røde kappe. Taks har bløde, flade nåle, der er mørkegrønne og blanke på oversiden og lysere og matte på undersiden, og den har ingen hængende kogler – i stedet røde, bærlignende frøkapper. Gran har stive, stikkende nåle, der er firkantede i tværsnit, hængende kogler og en tydelig harpiksduft. Taks er meget almindelig i haver, parker og på kirkegårde. Er nålene bløde, så lad være.",
+      "kilder": [
+        {
+          "navn": "Wikipedia – Almindelig taks",
+          "url": "https://da.wikipedia.org/wiki/Almindelig_taks"
+        },
+        {
+          "navn": "Netnatur – Kend dine vildtplanter: Taks",
+          "url": "https://netnatur.dk/kend-dine-vildtplanter-taks/"
+        },
+        {
+          "navn": "Vildmad – Norway Spruce",
+          "url": "https://vildmad.dk/en/ingredients/norway-spruce"
+        },
+        {
+          "navn": "Wikipedia – Rødgran",
+          "url": "https://da.wikipedia.org/wiki/Rødgran"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Rødgran er Danmarks mest almindelige skovtræ – og i stuen er den kun overgået af nordmannsgran som juletræ.",
+      "kilde": {
+        "navn": "Wikipedia – Rødgran",
+        "url": "https://da.wikipedia.org/wiki/Rødgran"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Rødgran",
+        "url": "https://da.wikipedia.org/wiki/Rødgran"
+      },
+      {
+        "navn": "Vildmad – Norway Spruce",
+        "url": "https://vildmad.dk/en/ingredients/norway-spruce"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/gran.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:2019-04-26_09_45_05_New_needles_in_spring_on_a_Norway_Spruce_along_Tranquility_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "forfatter": "Famartin",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "mjoedurt",
+    "navn": "Mjødurt",
+    "latin": "Filipendula ulmaria",
+    "familie": "Rosaceae",
+    "inatTaxonId": 63134,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          6,
+          7,
+          8
+        ],
+        "brug": "Nyudsprungne, cremehvide blomsterstande"
+      }
+    ],
+    "levesteder": [
+      "fugtige enge",
+      "grøfter og vandløb",
+      "moser"
+    ],
+    "jordOgLys": "Fugtig, næringsrig jord på enge og langs vand. Breder sig hurtigt, når en eng ikke længere bliver græsset.",
+    "udbredelse": "Almindelig i hele landet, men mest talrig i Østdanmark, hvor jorden er bedst.",
+    "kendetegn": "50–150 cm høj med stiv, rødlig stængel. Bladene er fjersnitdelte, mørkegrønne foroven og hvidfiltede på undersiden. Store toppe af små, cremehvide blomster, der dufter sødt og krydret.",
+    "kendetegnKort": "cremehvide, duftende blomsterskyer",
+    "jaegertips": "Kig efter mørkegrønne bestande med hvide, luftige blomsterskyer, der summer af insekter. Klip toppene, mens de er nyudsprungne – en lille mængde rækker langt, for smagen er kraftig.",
+    "pasPaa": {
+      "tekst": "Mjødurt indeholder salicylater – samme stofgruppe som acetylsalicylsyre (fx aspirin). Er du overfølsom over for salicylater, skal du lade den være. EU's lægemiddelagentur fraråder også brug under graviditet og amning og til børn og unge under 18 år. Forvekslingsrisikoen er lille, og Vildmad kender ingen farlige dobbeltgængere. Den nære slægtning knoldet mjødurt kendes på rette, hårede frøkapsler – almindelig mjødurt har snoede, glatte. Ved søer og vandløb kan hvide skærmplanter som den dødeligt giftige gifttyde ligne på afstand, men de har ægte skærme, hvor alle strålerne udgår fra samme punkt. Mjødurt kendes på de hvidfiltede bladundersider, den rødlige stængel og den søde duft.",
+      "kilder": [
+        {
+          "navn": "Vildmad – Meadowsweet",
+          "url": "https://vildmad.dk/en/ingredients/meadowsweet"
+        },
+        {
+          "navn": "Lex – Gifttyde",
+          "url": "https://lex.dk/gifttyde"
+        },
+        {
+          "navn": "Lex – Skærmplantefamilien",
+          "url": "https://lex.dk/skærmplantefamilien"
+        },
+        {
+          "navn": "EMA – Filipendulae ulmariae flos (EU-urtemonografi)",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/filipendulae-ulmariae-flos"
+        },
+        {
+          "navn": "EMA/HMPC – Assessment report on Filipendula ulmaria",
+          "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-filipendula-ulmaria-l-maxim-herba-and-filipendula-ulmaria-l-maxim-flos-first-version_en.pdf"
+        },
+        {
+          "navn": "Statens Naturhistoriske Museum – Almindelig mjødurt",
+          "url": "https://www.naturhistoriskmuseum.dk/viden-forskning/naturlex/planter/mjødurt"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Navnet afslører fortiden: Blomsterne blev brugt til at krydre mjød – og senere også vin og øl.",
+      "kilde": {
+        "navn": "Statens Naturhistoriske Museum – Almindelig mjødurt",
+        "url": "https://www.naturhistoriskmuseum.dk/viden-forskning/naturlex/planter/mjødurt"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Statens Naturhistoriske Museum – Almindelig mjødurt",
+        "url": "https://www.naturhistoriskmuseum.dk/viden-forskning/naturlex/planter/mjødurt"
+      },
+      {
+        "navn": "Wikipedia – Almindelig mjødurt",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_mjødurt"
+      },
+      {
+        "navn": "Vildmad – Meadowsweet",
+        "url": "https://vildmad.dk/en/ingredients/meadowsweet"
+      },
+      {
+        "navn": "Lex – Mjødurt",
+        "url": "https://lex.dk/mjødurt"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/mjoedurt.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140615Filipendula_ulmaria1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "perikon",
+    "navn": "Prikbladet perikon",
+    "latin": "Hypericum perforatum",
+    "familie": "Hypericaceae",
+    "inatTaxonId": 56077,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomsterknopper",
+        "maaneder": [
+          6,
+          7
+        ],
+        "brug": "Gule knopper og nyudsprungne blomster uden grønne dele"
+      }
+    ],
+    "levesteder": [
+      "overdrev",
+      "vejkanter",
+      "lysåbne skrænter",
+      "lyse skove"
+    ],
+    "jordOgLys": "Tør og mager jord på lysåbne steder. Klarer sig fint i konkurrence med græs.",
+    "udbredelse": "Vildtvoksende i hele landet og en af de mest almindelige af Danmarks syv perikon-arter.",
+    "kendetegn": "40–60 cm høj, stiv urt med modsatte, helrandede blade. Holdes et blad op mod lyset, ses små lyse prikker – det er oliekirtler. Smørgule, femtallige blomster i toppen. Knopperne rummer et rødt farvestof.",
+    "kendetegnKort": "gule blomster, lyse prikker i bladene",
+    "jaegertips": "Kom omkring sankthans, når de første knopper er ved at springe ud. Hold et blad op mod himlen: kan du se små lyse prikker, har du fat i den rigtige. Belønningen er en dybrød snaps.",
+    "pasPaa": {
+      "tekst": "Perikon kan svække virkningen af en lang række lægemidler, bl.a. p-piller, blodfortyndende medicin (warfarin), visse hjerte- og hiv-midler og medicin efter organtransplantation – og den må ikke kombineres med SSRI-antidepressiva. Den kan også gøre huden mere følsom over for sollys. Gravide, ammende og unge under 18 år bør undgå den. Tager du fast medicin, så spørg lægen eller apoteket, før du drikker perikonsnaps. Forveksl den ikke med eng-brandbæger, der blomstrer gult på de samme vejkanter og enge og er giftig – alle dele indeholder leverskadelige pyrrolizidinalkaloider. Perikon har blomster med fem kronblade og hele, udelte blade med små prikker, der ses mod lyset. Eng-brandbæger har kurve som en lille gul margerit, hvor mange små blomster sidder samlet i hvert hoved, og fjersnitdelte blade.",
+      "kilder": [
+        {
+          "navn": "Lex – Prikbladet perikon (medicinplante)",
+          "url": "https://lex.dk/prikbladet_perikon_-_medicinplante"
+        },
+        {
+          "navn": "Wikipedia – Prikbladet perikon",
+          "url": "https://da.wikipedia.org/wiki/Prikbladet_perikon"
+        },
+        {
+          "navn": "Wikipedia – Eng-brandbæger",
+          "url": "https://da.wikipedia.org/wiki/Eng-Brandbæger"
+        },
+        {
+          "navn": "Lex – Brandbæger",
+          "url": "https://lex.dk/brandbæger"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Perikon kaldes også johannesurt, fordi den blomstrer omkring sankthans. Oliekirtlerne rummer det røde stof hypericin – derfor bliver perikonsnaps rød.",
+      "kilde": {
+        "navn": "Lex – Prikbladet perikon (medicinplante)",
+        "url": "https://lex.dk/prikbladet_perikon_-_medicinplante"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Perikon",
+        "url": "https://lex.dk/perikon"
+      },
+      {
+        "navn": "Lex – Prikbladet perikon (medicinplante)",
+        "url": "https://lex.dk/prikbladet_perikon_-_medicinplante"
+      },
+      {
+        "navn": "Wikipedia – Prikbladet perikon",
+        "url": "https://da.wikipedia.org/wiki/Prikbladet_perikon"
+      },
+      {
+        "navn": "Netnatur – Lav din egen perikonsnaps",
+        "url": "https://netnatur.dk/perikon-snaps/"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "Store norske leksikon – Prikkperikum",
+        "url": "https://snl.no/prikkperikum"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/perikon.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg",
+      "forfatter": "Didier Descouens",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "hyld",
+    "navn": "Hyld",
+    "latin": "Sambucus nigra",
+    "familie": "Adoxaceae",
+    "inatTaxonId": 765394,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomst",
+        "maaneder": [
+          6,
+          7
+        ],
+        "brug": "Hele blomsterskærme, rystet fri for småkryb og uden grove stilke"
+      },
+      {
+        "del": "bær",
+        "maaneder": [
+          9,
+          10
+        ],
+        "brug": "Helt modne, sorte bær uden stilke – kogt i 15–20 minutter før brug"
+      }
+    ],
+    "levesteder": [
+      "skovbryn",
+      "hegn og krat",
+      "nær huse og haver"
+    ],
+    "jordOgLys": "Næringsrig, gerne fugtig jord. Tåler skygge, frost, vind og salt.",
+    "udbredelse": "Almindelig i det meste af landet og ofte tæt på bebyggelse. Den kom måske til Danmark allerede i forhistorisk tid.",
+    "kendetegn": "Busk eller lille træ på 6–8 m. Grenene har en hvid marv. Bladene er finnede med ovale, savtakkede småblade. I juni–juli flade, runde skærme af cremehvide, sødt duftende blomster, senere små, blanke, sortviolette bær.",
+    "kendetegnKort": "hvide skærme eller sorte bærklaser",
+    "jaegertips": "Pluk blomsterne omkring sankthans, når skærmene lige er sprunget ud, og tjek dem for lus og trips. Bærrene er klar i september–oktober, når de er helt sorte.",
+    "pasPaa": {
+      "tekst": "Rå hyldebær kan give kvalme, opkast og diarré – også de modne. Blade, bark og umodne bær indeholder det blåsyreholdige stof sambunigrin. Fjern stilkene, og kog bærrene i 15–20 minutter, før de kommer på flaske. Forveksl ikke hyld med druehyld, som har røde, giftige bær i ægformede klaser og ikke har hvid marv, eller med sommerhyld, en urt (ikke en busk) med blegrøde blomster og giftige sorte bær. Hyldeblomster er der ikke beskrevet helbredsproblemer med.",
+      "kilder": [
+        {
+          "navn": "Lex – Hyld",
+          "url": "https://lex.dk/hyld"
+        },
+        {
+          "navn": "DTU Fødevareinstituttet – Det naturlige er ikke altid ufarligt (2013)",
+          "url": "https://backend.orbit.dtu.dk/ws/files/84063057/Det_naturlige_er_ikke_altid_ufarligt_Naturlige_giftstoffer_i_dyrkede_og_indsamlede_vilde_planter.pdf"
+        },
+        {
+          "navn": "Vildmad – Elderberry",
+          "url": "https://vildmad.dk/en/ingredients/elderberry"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Ifølge gammel folketro boede Hyldemor – egentlig gudinden Freja – i hyldebusken. Fældede man en hyld ved huset uden at plante en ny, kunne det bringe ulykke.",
+      "kilde": {
+        "navn": "Wikipedia – Almindelig hyld",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_hyld"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Hyld",
+        "url": "https://lex.dk/hyld"
+      },
+      {
+        "navn": "Wikipedia – Almindelig hyld",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_hyld"
+      },
+      {
+        "navn": "Vildmad – Elderflower",
+        "url": "https://vildmad.dk/en/ingredients/elderflower"
+      },
+      {
+        "navn": "Vildmad – Elderberry",
+        "url": "https://vildmad.dk/en/ingredients/elderberry"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/hyld.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Elder_Flowers_(Sambucus_nigra)_-_geograph.org.uk_-_199374.jpg",
+      "forfatter": "Anne Burgess",
+      "licens": "CC BY-SA 2.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "id": "porse",
+    "navn": "Pors",
+    "latin": "Myrica gale",
+    "familie": "Myricaceae",
+    "inatTaxonId": 82203,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "rakler",
+        "maaneder": [
+          4,
+          5
+        ],
+        "brug": "Rakler lige før de springer ud"
+      },
+      {
+        "del": "blade",
+        "maaneder": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "brug": "Blade og bladrige skudspidser – de nyudsprungne er bedst"
+      }
+    ],
+    "levesteder": [
+      "hedemoser",
+      "fugtig hede",
+      "klitheder"
+    ],
+    "jordOgLys": "Konstant våd, næringsfattig og sur jord i fuld sol.",
+    "udbredelse": "Almindelig i Vest-, Midt- og Nordjylland, især i moser, rigkær og på fugtig hede. Kun få steder på øerne.",
+    "kendetegn": "Lav, tæt busk på 1–1,5 m. Smalle, omvendt ægformede blade med grove tænder på den yderste del og grågrøn overside. Hele planten dufter krydret. Hanplanterne bærer tykke, rødbrune rakler før løvspring.",
+    "kendetegnKort": "lav, krydret duftende busk i mosen",
+    "jaegertips": "Gnid et blad mellem fingrene – duften afslører den med det samme. Brug rakler eller blade, men lad kvistene blive på busken: de gør snapsen stram.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Pors er fundet i Egtvedpigens grav fra bronzealderen, i en drik der var en blanding af øl og mjød. Pors har altså krydret drikke siden bronzealderen.",
+      "kilde": {
+        "navn": "Wikipedia – Mosepors",
+        "url": "https://da.wikipedia.org/wiki/Mose-Pors"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Mosepors",
+        "url": "https://da.wikipedia.org/wiki/Mose-Pors"
+      },
+      {
+        "navn": "Lex – Pors",
+        "url": "https://lex.dk/pors"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "Netnatur – Lav din egen porse-snaps",
+        "url": "https://netnatur.dk/lav-din-egen-porsesnaps/"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/porse.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Myrica-gale-young-shoot.jpg",
+      "forfatter": "Sten Porse",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "skovmaerke",
+    "navn": "Skovmærke",
+    "latin": "Galium odoratum",
+    "familie": "Rubiaceae",
+    "inatTaxonId": 56065,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blade og skud",
+        "maaneder": [
+          4,
+          5,
+          6
+        ],
+        "brug": "Skud fra før og under blomstringen, let visnede før brug"
+      }
+    ],
+    "levesteder": [
+      "bøgeskov",
+      "løvskov med muld",
+      "skyggefulde krat"
+    ],
+    "jordOgLys": "Fugtig, muldrig jord i skygge under løvtræer.",
+    "udbredelse": "Almindelig i Østjylland og på øerne, hvor den danner tætte bestande i løvskov.",
+    "kendetegn": "10–30 cm høj med firkantet stængel. De lancetformede blade sidder i kranse af 6–8 rundt om stænglen. I maj–juni små, hvide, firtallige blomster i toppen. Dufter af hø, når den tørrer.",
+    "kendetegnKort": "bladkranse som små grønne stjerner",
+    "jaegertips": "Skovmærke breder sig som et grønt tæppe mellem bøgestammerne. Klip skuddene med en saks, og lad dem visne lidt – så vågner høduften, og du kan nøjes med en lille mængde.",
+    "pasPaa": {
+      "tekst": "Skovmærke indeholder kumarin, som i store mængder over længere tid kan belaste leveren. Brug kun lidt: den østrigske fødevaremyndighed anbefaler højst ca. 3 g friske blade om dagen til en voksen. Lad skuddene visne lidt før brug – så frigives duften, og du behøver mindre. Lad den kun trække kort (1–2 døgn), og opbevar tørret skovmærke tørt.",
+      "kilder": [
+        {
+          "navn": "AGES (Østrigs fødevaremyndighed) – Coumarin",
+          "url": "https://www.ages.at/en/human/nutrition-food/residues-contaminants-from-a-to-z/coumarin"
+        },
+        {
+          "navn": "Lex – Kryddersnaps",
+          "url": "https://lex.dk/kryddersnaps"
+        },
+        {
+          "navn": "Vildmad – Sweet woodruff",
+          "url": "https://vildmad.dk/en/ingredients/sweet-woodruff"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Når skovmærke tørrer, frigiver den kumarin og dufter af nyslået hø. Den er brugt til at krydre majdrik med hvidvin og sukker.",
+      "kilde": {
+        "navn": "Lex – Skovmærke",
+        "url": "https://lex.dk/skovmærke"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Skovmærke",
+        "url": "https://lex.dk/skovmærke"
+      },
+      {
+        "navn": "Wikipedia – Skovmærke",
+        "url": "https://da.wikipedia.org/wiki/Skovmærke"
+      },
+      {
+        "navn": "Vildmad – Sweet woodruff",
+        "url": "https://vildmad.dk/en/ingredients/sweet-woodruff"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/skovmaerke.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Galium_odoratum_002.jpg",
+      "forfatter": "Llez",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "maelkeboette",
+    "navn": "Mælkebøtte",
+    "latin": "Taraxacum",
+    "familie": "Asteraceae",
+    "inatTaxonId": 47603,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          4,
+          5
+        ],
+        "brug": "Nyudsprungne, gule blomsterhoveder"
+      }
+    ],
+    "levesteder": [
+      "græsplæner",
+      "vejkanter",
+      "enge og marker"
+    ],
+    "jordOgLys": "Gror i næsten alle jordtyper på åben, solrig bund. Planter i let skygge er mindre bitre.",
+    "udbredelse": "Ekstremt almindelig i hele landet. Over 250 småarter er beskrevet i Danmark.",
+    "kendetegn": "Roset af takkede blade tæt ved jorden og gule blomsterhoveder, der kun består af tungeformede blomster. Planten har hvid mælkesaft og en dyb pælerod.",
+    "kendetegnKort": "gule blomster over takkede blade",
+    "jaegertips": "Det er svært at gå forkert i april og maj. Gå efter planter i let skygge – solbadede mælkebøtter er mere bitre.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Der er beskrevet over 250 småarter af mælkebøtte i Danmark – men at skelne dem fra hinanden overlades til specialisterne.",
+      "kilde": {
+        "navn": "Lex – Mælkebøtte",
+        "url": "https://lex.dk/mælkebøtte"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Mælkebøtte",
+        "url": "https://lex.dk/mælkebøtte"
+      },
+      {
+        "navn": "Vildmad – Mælkebøtte",
+        "url": "https://vildmad.dk/dk/ravarer/maelkebotte"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/maelkeboette.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Mniszek_pospolity_2735_8285.jpg",
+      "forfatter": "Joanna Boisse",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "lind",
+    "navn": "Lind",
+    "latin": "Tilia",
+    "familie": "Malvaceae",
+    "inatTaxonId": 54856,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          6,
+          7
+        ],
+        "brug": "Blomsterstande sammen med det lyse vingeblad"
+      }
+    ],
+    "levesteder": [
+      "alléer",
+      "parker",
+      "lyse løvskove"
+    ],
+    "jordOgLys": "Varm, mineralrig og fugtig, men veldrænet jord. Kan stå i både sol og halvskygge.",
+    "udbredelse": "Småbladet og storbladet lind er hjemmehørende, men i dag sjældne i skovene. Parklind er plantet i parker og langs veje over hele landet.",
+    "kendetegn": "Stort træ med skævt hjerteformede, fint savtakkede blade. Små, gulhvide, stærkt duftende blomster sidder i små kvaste, hvis stilk er vokset sammen med et langt, lyst, vingeformet blad.",
+    "kendetegnKort": "duftende blomster med lyst vingeblad",
+    "jaegertips": "Lindetræet afslører sig selv i blomstringstiden: følg duften og summen af bier. Pluk blomsterne lige efter de er sprunget ud, sammen med vingebladet.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Honningkirtlerne i lindens blomster laver store mængder duftende nektar – og den giver glimrende honning.",
+      "kilde": {
+        "navn": "Lex – Lind",
+        "url": "https://lex.dk/lind"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Lind",
+        "url": "https://lex.dk/lind"
+      },
+      {
+        "navn": "Wikipedia – Småbladet lind",
+        "url": "https://da.wikipedia.org/wiki/Småbladet_lind"
+      },
+      {
+        "navn": "Vildmad – Linden",
+        "url": "https://vildmad.dk/en/ingredients/linden"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/lind.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140605Tilia_cordata2.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "braendenaelde",
+    "navn": "Brændenælde",
+    "latin": "Urtica dioica",
+    "familie": "Urticaceae",
+    "inatTaxonId": 51884,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "unge skud",
+        "maaneder": [
+          3,
+          4,
+          5
+        ],
+        "brug": "De øverste 10–15 cm af unge skud"
+      }
+    ],
+    "levesteder": [
+      "hegn og krat",
+      "skovbryn",
+      "vejkanter",
+      "langs vandløb"
+    ],
+    "jordOgLys": "Kræver næringsrig, gerne gødet jord. Breder sig med lange underjordiske udløbere.",
+    "udbredelse": "Almindelig i hele landet.",
+    "kendetegn": "Op til ca. 80 cm. Modsatte, savtakkede blade, og hele planten er dækket af brændehår. Han- og hunblomster sidder på hver sin plante. Frøene sidder i aflange klaser om efteråret.",
+    "kendetegnKort": "takkede blade med brændehår",
+    "jaegertips": "Tag handsker og saks med! Pluk tidligt på foråret, mens skuddene er spæde. Senere på året tager du kun toppen med 4–6 bladpar.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Brændenælde er ikke kun mad: Fibrene i stænglen er brugt til at væve stof, det såkaldte netteldug.",
+      "kilde": {
+        "navn": "Lex – Nælde",
+        "url": "https://lex.dk/nælde"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Nælde",
+        "url": "https://lex.dk/nælde"
+      },
+      {
+        "navn": "Vildmad – Common nettle",
+        "url": "https://vildmad.dk/en/ingredients/common-nettle"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/braendenaelde.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Braendenaelde.jpg",
+      "forfatter": "Glenn at da.wikipedia",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "roellike",
+    "navn": "Røllike",
+    "latin": "Achillea millefolium",
+    "familie": "Asteraceae",
+    "inatTaxonId": 52821,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "brug": "Blomsterstande i knop eller lige udsprungne, med mindst mulig stilk"
+      }
+    ],
+    "levesteder": [
+      "vejkanter",
+      "græsplæner",
+      "overdrev og enge"
+    ],
+    "jordOgLys": "Lysåben bund. Klarer både tør og fugtig, næringsrig sand- eller muldjord.",
+    "udbredelse": "Meget almindelig i hele landet.",
+    "kendetegn": "15–50 cm høj med sej stængel. Bladene er 2–3 gange fjersnitdelte og ligner små fjer. Mange små kurve på 3–4 mm, hver med 4–5 hvide (sjældnere lyserøde) randblomster, samlet i en flad top.",
+    "kendetegnKort": "små hvide kurve i flad top, fjerblade",
+    "jaegertips": "Røllike vokser næsten overalt, hvor der er lys – selv langs cykelstien. Klip toppene, lige når de springer ud, og lad dem tørre et par dage, før de kommer på flaske.",
+    "pasPaa": {
+      "tekst": "Røllike er ikke giftig, men nogle får hudreaktioner eller allergi af den, og gravide bør undgå den. Den hvide top kan minde om giftige skærmplanter som skarntyde, så kig på, hvordan blomsterne er bygget. Røllikens top er mange små kurve, hver kun 3–4 mm og med 4–5 hvide randblomster – som bittesmå margeritter. Hos skærmplanterne udgår alle skærmstrålerne fra samme punkt som stængerne i en paraply, og hos skarntyde bærer hver stråle en ny lille skærm. Skarntyde har desuden rødplettet stængel og fintfligede blade, og den er stærkt giftig. Kan du ikke se de små kurve, så lad den stå.",
+      "kilder": [
+        {
+          "navn": "Wikipedia – Almindelig røllike",
+          "url": "https://da.wikipedia.org/wiki/Almindelig_røllike"
+        },
+        {
+          "navn": "Vildmad – Yarrow",
+          "url": "https://vildmad.dk/en/ingredients/yarrow"
+        },
+        {
+          "navn": "Lex – Skærmplantefamilien",
+          "url": "https://lex.dk/skærmplantefamilien"
+        },
+        {
+          "navn": "Lex – Skarntyde",
+          "url": "https://lex.dk/skarntyde"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Slægtsnavnet Achillea kommer fra helten Achilleus, der ifølge sagnet lærte plantens kræfter at kende af kentauren Chiron. På dansk har den også heddet soldaterurt.",
+      "kilde": {
+        "navn": "Wikipedia – Almindelig røllike",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_røllike"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Røllike",
+        "url": "https://lex.dk/røllike"
+      },
+      {
+        "navn": "Wikipedia – Almindelig røllike",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_røllike"
+      },
+      {
+        "navn": "Vildmad – Yarrow",
+        "url": "https://vildmad.dk/en/ingredients/yarrow"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/roellike.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20160818Achillea_millefolium1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "timian",
+    "navn": "Smalbladet timian",
+    "latin": "Thymus serpyllum",
+    "familie": "Lamiaceae",
+    "inatTaxonId": 322051,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomstrende skud",
+        "maaneder": [
+          6,
+          7,
+          8
+        ],
+        "brug": "Toppen af blomstrende skud, klippet med saks"
+      }
+    ],
+    "levesteder": [
+      "heder",
+      "klitter",
+      "tørre, sandede skrænter"
+    ],
+    "jordOgLys": "Mager, varm og tør, gerne sandet jord i fuld sol.",
+    "udbredelse": "Almindelig i det meste af Jylland, i Nordsjælland og på Bornholm.",
+    "kendetegn": "Lav, krybende dværgbusk på 5–25 cm, der danner måtter. Små, smalle blade med indrullet kant. Runde hoveder af rødviolette læbeblomster. Stænglen er rund eller kun svagt firkantet – det adskiller den fra bredbladet timian.",
+    "kendetegnKort": "lave lilla puder på sandet jord",
+    "jaegertips": "Kig efter lilla puder på solvarme, sandede skrænter. Klip kun toppen af skuddene, så planten kan vokse videre.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Smalbladet timian indeholder det bakteriehæmmende stof thymol, og så er den foderplante for larverne af sortplettet blåfugl.",
+      "kilde": {
+        "navn": "Wikipedia – Smalbladet timian",
+        "url": "https://da.wikipedia.org/wiki/Smalbladet_timian"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Smalbladet timian",
+        "url": "https://da.wikipedia.org/wiki/Smalbladet_timian"
+      },
+      {
+        "navn": "Vildmad – Wild thyme",
+        "url": "https://vildmad.dk/en/ingredients/wild-thyme"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/timian.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140723Thymus_serpyllum3.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "merian",
+    "navn": "Merian",
+    "latin": "Origanum vulgare",
+    "familie": "Lamiaceae",
+    "inatTaxonId": 61396,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomstrende skud",
+        "maaneder": [
+          7,
+          8,
+          9
+        ],
+        "brug": "Blade og blomstrende skudspidser"
+      }
+    ],
+    "levesteder": [
+      "solrige skrænter",
+      "overdrev",
+      "kystskrænter"
+    ],
+    "jordOgLys": "Veldrænet, ofte kalkrig jord på lysåbne steder.",
+    "udbredelse": "Almindelig på øerne, i Øst- og Sydøstjylland, på Djursland og i Thy. Sjældnere i resten af Jylland.",
+    "kendetegn": "Busket urt på ca. 50 cm med rødlig, firkantet stængel. Modsatte, groft tandede blade med tydelige prikker på undersiden. Halvskærme af små lyserøde eller hvide blomster. Hele planten dufter stærkt aromatisk.",
+    "kendetegnKort": "rødlige stængler med lyserøde toppe",
+    "jaegertips": "Søg mod solrige skrænter og kystoverdrev i højsommeren – bier, humlebier og sommerfugle viser vej.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Tørret bliver vild merian til oregano på pizzaen. Krydderiet \"merian\" kommer derimod fra den nært beslægtede havemerian.",
+      "kilde": {
+        "navn": "Wikipedia – Almindelig merian",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_merian"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Merian",
+        "url": "https://lex.dk/merian"
+      },
+      {
+        "navn": "Wikipedia – Almindelig merian",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_merian"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/merian.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20130721Origanum_vulgare1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "vandmynte",
+    "navn": "Vandmynte",
+    "latin": "Mentha aquatica",
+    "familie": "Lamiaceae",
+    "inatTaxonId": 77990,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blade og skud",
+        "maaneder": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "brug": "Friske blade og skudspidser"
+      }
+    ],
+    "levesteder": [
+      "å- og søbredder",
+      "moser og kær",
+      "grøfter"
+    ],
+    "jordOgLys": "Våd, næringsrig jord med neutral til let sur reaktion på lysåbne steder.",
+    "udbredelse": "Almindelig overalt i Danmark.",
+    "kendetegn": "10–80 cm med firkantet, ofte rødlig stængel. Modsatte, ægformede til elliptiske, savtakkede blade, der er hårede. Lyslilla blomster i kugleformede hoveder i toppen og i kranse lige under. Dufter kraftigt af mentol, når man rører ved den.",
+    "kendetegnKort": "lilla blomsterkugler og mentolduft",
+    "jaegertips": "Gå langs åen eller søbredden, og stryg hånden hen over planterne – mentolduften afslører den med det samme.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Vilde mynter krydser så villigt med hinanden, at de kan være svære at holde ude fra hinanden. Heldigvis er de alle spiselige.",
+      "kilde": {
+        "navn": "Vildmad – Water mint",
+        "url": "https://vildmad.dk/en/ingredients/water-mint"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Vandmynte",
+        "url": "https://da.wikipedia.org/wiki/Vandmynte"
+      },
+      {
+        "navn": "Vildmad – Water mint",
+        "url": "https://vildmad.dk/en/ingredients/water-mint"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/vandmynte.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Mentha_aquatica21.JPG",
+      "forfatter": "Daniel Feliciano",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "hvidtjoern",
+    "navn": "Hvidtjørn",
+    "latin": "Crataegus",
+    "familie": "Rosaceae",
+    "inatTaxonId": 51148,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          5,
+          6
+        ],
+        "brug": "Nyudsprungne, hvide blomsterstande"
+      }
+    ],
+    "levesteder": [
+      "hegn og læhegn",
+      "skovbryn",
+      "krat og overdrev"
+    ],
+    "jordOgLys": "Nøjsom og hårdfør. Gror på næsten alle jordtyper og tåler både vind og en del skygge.",
+    "udbredelse": "Tre arter vokser i Danmark. Engriflet hvidtjørn er den største og findes udbredt, bl.a. i læhegn, hække og naturplantninger.",
+    "kendetegn": "Tæt, tornet busk eller lille træ. Bladene er dybt 5–7-lappede, blanke og mørkegrønne foroven. I maj–juni dækkes busken af flade toppe af hvide, stærkt duftende blomster. Om efteråret røde bær.",
+    "kendetegnKort": "tornet busk med hvide blomstertoppe",
+    "jaegertips": "Pluk blomsterne lige efter de er sprunget ud, og pas på tornene. Duften er markant – og den lokker fluer til.",
+    "pasPaa": {
+      "tekst": "Hvidtjørnens blade og blomster er godkendt som plantelægemiddel mod lette, nervøst betingede hjertegener – men kun til voksne, og først når lægen har udelukket alvorlig sygdom. Har du hjerteproblemer eller tager du hjertemedicin, så tal med din læge, før du drikker hvidtjørnsnaps.",
+      "kilder": [
+        {
+          "navn": "EMA – Hvidtjørneblade og -blomster (sammendrag)",
+          "url": "https://www.ema.europa.eu/da/documents/herbal-summary/hawthorn-leaf-and-flower-summary-public_da.pdf"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Hvidtjørn tåler så hård beskæring, at den i generationer har været en klassisk hækplante – og fuglene elsker de røde bær.",
+      "kilde": {
+        "navn": "Lex – Hvidtjørn",
+        "url": "https://lex.dk/hvidtjørn"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Hvidtjørn",
+        "url": "https://lex.dk/hvidtjørn"
+      },
+      {
+        "navn": "Wikipedia – Engriflet hvidtjørn",
+        "url": "https://da.wikipedia.org/wiki/Engriflet_hvidtjørn"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/hvidtjoern.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:(MHNT)_Crataegus_monogyna_-_flowers_and_buds.jpg",
+      "forfatter": "Didier Descouens",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "rose",
+    "navn": "Vild rose",
+    "latin": "Rosa",
+    "familie": "Rosaceae",
+    "inatTaxonId": 53438,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "kronblade",
+        "maaneder": [
+          6,
+          7
+        ],
+        "brug": "Friske, duftende kronblade"
+      }
+    ],
+    "levesteder": [
+      "klitter og strandoverdrev",
+      "skovbryn",
+      "langs veje og hegn"
+    ],
+    "jordOgLys": "Lyskrævende. Rynket rose klarer salt, tørke og blæst; hunderose trives på middeltør lerjord og kalkholdig sandjord.",
+    "udbredelse": "Hunderose er meget almindelig som vildtvoksende. Rynket rose er invasiv og har bredt sig fra sommerhusområderne ud i kystnaturen.",
+    "kendetegn": "Tornede buske. Rynket rose har rynkede, mørkegrønne blade og store rosa til pink blomster med stærk rosenduft. Hunderose bliver 1,5–3 m, har kraftige, seglkrumme torne og lyserøde blomster.",
+    "kendetegnKort": "tornet busk med duftende rosa blomster",
+    "jaegertips": "Gå efter de mest duftende blomster, og pluk kun kronbladene – så kan der stadig komme hyben. Plukker du af rynket rose, gør du samtidig naturen en tjeneste.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Rynket rose står på myndighedernes liste over invasive planter, der skal bekæmpes – så her er snapsejagt nærmest naturpleje.",
+      "kilde": {
+        "navn": "Vildmad – Rynket rose",
+        "url": "https://vildmad.dk/dk/ravarer/rynket-rose"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Rynket rose",
+        "url": "https://vildmad.dk/dk/ravarer/rynket-rose"
+      },
+      {
+        "navn": "Wikipedia – Hunderose",
+        "url": "https://da.wikipedia.org/wiki/Hunde-Rose"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/rose.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140426Rosa_rugosa1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "gulsnerre",
+    "navn": "Gul snerre",
+    "latin": "Galium verum",
+    "familie": "Rubiaceae",
+    "inatTaxonId": 84328,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          6,
+          7
+        ],
+        "brug": "Blomsterstande lige før knopperne springer ud"
+      }
+    ],
+    "levesteder": [
+      "overdrev",
+      "vejkanter og skrænter",
+      "klitter og strandenge"
+    ],
+    "jordOgLys": "Mager jord, hvor græs og andre kraftige planter holdes nede af græsning, slåning eller tramp.",
+    "udbredelse": "Almindelig på overdrev, skrænter, vejkanter, sandede strandenge og i klitter.",
+    "kendetegn": "10–60 cm, krybende til opstigende. Nåleagtige blade med tilbagerullet kant sidder i kranse af otte. Tætte toppe af små, gule, firtallige blomster, der dufter sødt og krydret.",
+    "kendetegnKort": "gule blomsterduske, nålefine blade",
+    "jaegertips": "Kom i juni–juli, når toppene er fulde af knopper, der lige skal til at springe ud. Lad den kun trække et døgn eller to – ellers bliver den bitter.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Gul snerre kaldes også Jomfru Marias sengehalm – og roden kan farve garn kraprødt.",
+      "kilde": {
+        "navn": "Wikipedia – Gul snerre",
+        "url": "https://da.wikipedia.org/wiki/Gul_snerre"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Gul snerre",
+        "url": "https://da.wikipedia.org/wiki/Gul_snerre"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/gulsnerre.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140704Galium_verum.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "valnoed",
+    "navn": "Valnød",
+    "latin": "Juglans regia",
+    "familie": "Juglandaceae",
+    "inatTaxonId": 63935,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "grønne nødder",
+        "maaneder": [
+          6,
+          7
+        ],
+        "brug": "Umodne, grønne nødder, før skallen er blevet træagtig – skåret i kvarte"
+      }
+    ],
+    "levesteder": [
+      "haver",
+      "parker",
+      "skovbryn"
+    ],
+    "jordOgLys": "Kræver meget lys og står derfor sjældent i tæt skov.",
+    "udbredelse": "Dyrkes i haver og parker og står i skovbryn, men dyrkes ikke i større stil i Danmark.",
+    "kendetegn": "Stort træ på 20–30 m med bred krone og olivengrøn bark, der bliver sølvgrå med alderen. Finnede blade, hvor endesmåbladet er størst. De umodne nødder er ægformede, grågrønne og stærkt aromatiske.",
+    "kendetegnKort": "grønne, aromatiske nødder",
+    "jaegertips": "Pluk fra sankthans og ind i juli, mens den træagtige skal endnu ikke er dannet. Tag handsker på – saften farver hænderne mørke. Træerne står mest i haver, så spørg ejeren først.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "I det gamle Rom kastede man valnødder efter brudeparret – nødderne stod for frugtbarhed.",
+      "kilde": {
+        "navn": "Lex – Valnød",
+        "url": "https://lex.dk/valnød"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Valnød",
+        "url": "https://lex.dk/valnød"
+      },
+      {
+        "navn": "Vildmad – Walnut",
+        "url": "https://vildmad.dk/en/ingredients/walnut"
+      },
+      {
+        "navn": "Netnatur – Det er tid at plukke valnødder til snaps",
+        "url": "https://netnatur.dk/det-er-snart-tid-at-plukke-valnodder/"
+      },
+      {
+        "navn": "Ökologisch-Botanischer Garten, Uni Bayreuth – Likör aus grünen Walnüssen",
+        "url": "https://www.obg.uni-bayreuth.de/pool/PDFs-u-Dokumente/Aktuelles/2024-10-06-Likoer-gruene-Walnuesse-F_Haun.pdf"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/valnoed.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140615Juglans_regia.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "gederams",
+    "navn": "Gederams",
+    "latin": "Chamaenerion angustifolium",
+    "familie": "Onagraceae",
+    "inatTaxonId": 564969,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          7,
+          8
+        ],
+        "brug": "Rødviolette blomster"
+      }
+    ],
+    "levesteder": [
+      "skovrydninger",
+      "enge og markhjørner",
+      "klitheder"
+    ],
+    "jordOgLys": "Lysåbne steder med let fugtig, sur men næringsrig jord.",
+    "udbredelse": "Meget almindelig i hele landet.",
+    "kendetegn": "40–150 cm høj med ugrenet stængel og smalle, lancetformede blade. Lange, endestillede klaser af rosa til rødviolette blomster med fire kronblade. Frøene har lange frøhår.",
+    "kendetegnKort": "fire flade rosa kronblade, smalle blade",
+    "jaegertips": "Se efter store, lyserøde bestande i skovrydninger og stormfald. Mangler mange planter toppen, har rådyrene været forbi før dig.",
+    "pasPaa": {
+      "tekst": "Forveksl ikke gederams med fingerbøl. Den blomstrer samtidig, vokser også på lysåbne steder og har lignende rosa-røde blomster i lange klaser – men den er meget giftig og påvirker hjertet, og den kan være dødelig. Forskellen: gederams har flade, åbne blomster med fire rosa kronblade og smalle, lancetformede blade. Fingerbøl har store, skævt klokkeformede blomster med mørke pletter i svælget, samlet i en ensidig klase, og brede, rynkede blade, der er gråhårede på undersiden. Er du i tvivl, så lad den stå.",
+      "kilder": [
+        {
+          "navn": "Lex – Fingerbøl (plante)",
+          "url": "https://lex.dk/fingerbøl_-_plante"
+        },
+        {
+          "navn": "Wikipedia – Almindelig fingerbøl",
+          "url": "https://da.wikipedia.org/wiki/Almindelig_fingerbøl"
+        },
+        {
+          "navn": "Wikipedia – Gederams",
+          "url": "https://da.wikipedia.org/wiki/Gederams"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Gederamsens frø kan ligge i dvale i jorden i op til 100 år og spire, så snart skoven bliver fældet eller vælter i en storm.",
+      "kilde": {
+        "navn": "Netnatur – Snaps af almindelig gederams",
+        "url": "https://netnatur.dk/snaps-af-almindelig-gederams/"
+      }
+    },
+    "kilder": [
+      {
+        "navn": "Wikipedia – Gederams",
+        "url": "https://da.wikipedia.org/wiki/Gederams"
+      },
+      {
+        "navn": "Netnatur – Snaps af almindelig gederams",
+        "url": "https://netnatur.dk/snaps-af-almindelig-gederams/"
+      }
+    ],
+    "foto": {
+      "fil": "img/planter/gederams.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Chamerion_angustifolium_RF.jpg",
+      "forfatter": "Robert Flogaus-Faust",
+      "licens": "CC BY 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "slaaen",
+    "navn": "Slåen",
+    "latin": "Prunus spinosa",
+    "familie": "Rosaceae",
+    "inatTaxonId": 55811,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          10,
+          11,
+          12
+        ],
+        "brug": "Helt modne bær efter frost – eller plukket og lagt nogle dage i fryseren"
+      }
+    ],
+    "levesteder": [
+      "skovbryn",
+      "krat og hegn",
+      "kystskrænter og klitter"
+    ],
+    "jordOgLys": "Lyskrævende og tåler vind. Danner krat på fugtig, næringsrig og kalkrig jord.",
+    "udbredelse": "Almindelig i det meste af landet, især på de kalkrige jorder i øst. Mere spredt på de sandede jorder i vest.",
+    "kendetegn": "Tæt, stærkt tornet busk på 1–3 m med lange grentorne. Små hvide blomster i april før løvspring. Bladene er elliptiske og savtakkede og sidder spredt på grenene. Bærrene er 10–15 mm, kuglerunde og blåsorte med en hvidlig dug.",
+    "kendetegnKort": "blåsorte bær med hvid dug, lange torne",
+    "jaegertips": "Hold øje med buskene, mens de blomstrer hvidt i april – så ved du, hvor bærrene hænger til efteråret. Efter den første frostnat er det et kapløb med fuglene, så plukker du før, så giv bærrene en tur i fryseren.",
+    "pasPaa": {
+      "tekst": "Forveksl ikke slåen med vrietorn, der vokser de samme steder i hegn og skovbryn og også har grentorne og sorte, cirka 1 cm store stenfrugter. Hele vrietornen er giftig. Se på bladene: vrietorn har ovale, rundtakkede blade med tydeligt buede nerver, og de sidder delvis modsat hinanden. Slåen har elliptiske, savtakkede blade, der sidder spredt, og bærrene er blåsorte med hvidlig dug. Lad stenene være hele: Knuste kerner kan frigive blåsyre.",
+      "kilder": [
+        {
+          "navn": "Lex – Vrietorn",
+          "url": "https://lex.dk/vrietorn"
+        },
+        {
+          "navn": "Wikipedia – Vrietorn",
+          "url": "https://da.wikipedia.org/wiki/Vrietorn"
+        },
+        {
+          "navn": "Wikipedia – Slåen",
+          "url": "https://da.wikipedia.org/wiki/Slåen"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner, kirsebærsteiner og morellsteiner",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Frederik 2. fik brygget vin af slåen – så slåen har været kongelig drik i over 400 år.",
+      "kilde": {
+        "navn": "Wikipedia – Slåen",
+        "url": "https://da.wikipedia.org/wiki/Slåen"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/slaaen.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:PRUNUS_SPINOSA_-_EMPALOUS_-_IB-490_(Aranyoner).JPG",
+      "forfatter": "Isidre blanc",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Slåen",
+        "url": "https://lex.dk/slåen"
+      },
+      {
+        "navn": "Wikipedia – Slåen",
+        "url": "https://da.wikipedia.org/wiki/Slåen"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "Netnatur – Slåen: både til fugle og til snaps",
+        "url": "https://netnatur.dk/slaen-bade-til-fugle-og-til-snaps/"
+      },
+      {
+        "navn": "Netnatur – Slåen: nyd den som nordiske oliven",
+        "url": "https://www.netnatur.dk/slaaen-nyd-den-som-nordiske-oliven/"
+      },
+      {
+        "navn": "t-online – Schlehen ernten",
+        "url": "https://www.t-online.de/leben/essen-und-trinken/id_74093438/schlehen-ernten-darauf-sollten-sie-achten.html"
+      }
+    ]
+  },
+  {
+    "id": "hyben",
+    "navn": "Hyben",
+    "latin": "Rosa",
+    "familie": "Rosaceae",
+    "inatTaxonId": 53438,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "hyben",
+        "maaneder": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "brug": "Modne, røde hyben – skåret over og renset for kerner og hår"
+      }
+    ],
+    "levesteder": [
+      "strand og klitter",
+      "krat og hegn",
+      "skovbryn og vejkanter"
+    ],
+    "jordOgLys": "Skal have lys, men er ellers nøjsom og tåler salt, tørke, hård frost og salt vind.",
+    "udbredelse": "Rynket rose er plantet og forvildet over hele landet, især på strandvolde og i sommerhusområder. Hunderose er meget almindelig på øerne og i Østjylland.",
+    "kendetegn": "Tornede rosenbuske. Rynket rose har groft rynkede, mørkegrønne blade, store blomster på 8–10 cm og runde til fladtrykte, røde hyben. Hunderose bliver 1–2 m, har tilbagekrummede torne og mere aflange, skarlagenrøde hyben.",
+    "kendetegnKort": "røde hyben på tornet rosenbusk",
+    "jaegertips": "Rynket rose er en invasiv art, der bekæmpes – så her kan du plukke løs med god samvittighed. Hybenene tåler lidt nattefrost, men jo senere på sæsonen, jo større chance for orm.",
+    "pasPaa": {
+      "tekst": "Kernerne inde i hybenet er dækket af små hår, der kan give kløe på huden. Skrab dem grundigt ud, og brug gerne tynde handsker. Du kan godt forveksle de vilde roser med hinanden, men ifølge Vildmad er der ingen risiko for at forveksle dem med noget giftigt, og Giftinformasjonen regner roseslægten som lidet farlig at smage på.",
+      "kilder": [
+        {
+          "navn": "Vildmad – Hybenrose",
+          "url": "https://vildmad.dk/dk/ravarer/rynket-rose"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Roser",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/roser/"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Hyben er ikke én plante, men en fællesbetegnelse for ti slags vilde roser med spiselige frugter – og de er proppet med C-vitamin.",
+      "kilde": {
+        "navn": "Vildmad – Hybenrose",
+        "url": "https://vildmad.dk/dk/ravarer/rynket-rose"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/hyben.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Rosa_canina_(da_Silvio_Rossi).jpg",
+      "forfatter": "Silvio Rossi",
+      "licens": "CC BY 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Hybenrose",
+        "url": "https://vildmad.dk/dk/ravarer/rynket-rose"
+      },
+      {
+        "navn": "Lex – Hyben",
+        "url": "https://lex.dk/hyben"
+      },
+      {
+        "navn": "Lex – Rynket rose",
+        "url": "https://lex.dk/rynket_rose"
+      },
+      {
+        "navn": "Lex – Hunderose",
+        "url": "https://lex.dk/hunderose"
+      },
+      {
+        "navn": "Netnatur – Der er masser af vilde bær lige nu (30.09.2023)",
+        "url": "https://netnatur.dk/der-er-masser-af-vilde-baer-lige-nu/"
+      }
+    ]
+  },
+  {
+    "id": "enebaer",
+    "navn": "Enebær",
+    "latin": "Juniperus communis",
+    "familie": "Cupressaceae",
+    "inatTaxonId": 58725,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "brug": "Kun de modne, mørkeblå til sorte bær med blålig dug – de grønne er ikke modne"
+      }
+    ],
+    "levesteder": [
+      "heder",
+      "overdrev",
+      "sandede kyster"
+    ],
+    "jordOgLys": "Klarer næsten alle jordbundsforhold og behøver ikke meget næring – men den skal have masser af lys.",
+    "udbredelse": "Især almindelig i Jylland og på Bornholm, men findes på heder og græssede overdrev i hele landet. Den bliver sjældnere.",
+    "kendetegn": "Stedsegrøn busk eller lille træ med meget varierende form – fra krybende til søjleformet. De sylespidse, blågrønne nåle sidder tre og tre i kranse. Kun hunplanterne har bær. Bærrene er små kødede kogler, der modner over to år fra grønne til sorte med blålig dug.",
+    "kendetegnKort": "blå bær, stikkende nåle i kranse af tre",
+    "jaegertips": "Enebær kan plukkes hele året – også en grå januardag. Pluk med hånden, for på samme gren sidder blomster, grønne og modne bær side om side.",
+    "pasPaa": {
+      "tekst": "Forveksl ikke ene med sevenbom (sabina-ene), som plantes i haver, parker og på kirkegårde. Sevenbom er stærkt giftig i alle dele, og dens bær er også blåsorte med dug. Forskellen: Ene har stive, stikkende nåle, der sidder tre og tre i kranse. Sevenbom har på ældre grene små skælformede blade, der sidder parvis over kors, og de lugter meget ubehageligt, når du gnider dem. Thuja har også skælformede blade uden stikkende nåle og indeholder giftstoffet thujon. Sidder nålene ikke tre og tre i kranse, eller lugter grenen ubehageligt, så lad den stå. EU's lægemiddelagentur fraråder enebær som lægemiddel til gravide og ammende og ved alvorlig nyresygdom.",
+      "kilder": [
+        {
+          "navn": "Museum für Naturkunde Berlin (Naturblick) – Sadebaum",
+          "url": "https://naturblick.museumfuernaturkunde.berlin/species/portrait/7534?lang=de"
+        },
+        {
+          "navn": "Lex – Ene",
+          "url": "https://lex.dk/ene"
+        },
+        {
+          "navn": "Vildmad – Ene",
+          "url": "https://vildmad.dk/dk/ravarer/ene"
+        },
+        {
+          "navn": "Wikipedia – Ene (plante)",
+          "url": "https://da.wikipedia.org/wiki/Ene_(plante)"
+        },
+        {
+          "navn": "EMA – EU herbal monograph on Juniperus communis L., galbulus",
+          "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-juniperus-communis-l-pseudo-fructus-galbulus-revision-1_en.pdf"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Ene kan blive meget gammel: I Finland er der fundet buske, der er over 1.000 år.",
+      "kilde": {
+        "navn": "Wikipedia – Ene (plante)",
+        "url": "https://da.wikipedia.org/wiki/Ene_(plante)"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/enebaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Common_juniper_berries_(Mica_B).JPG",
+      "forfatter": "Fungus Guy",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Ene",
+        "url": "https://vildmad.dk/dk/ravarer/ene"
+      },
+      {
+        "navn": "Wikipedia – Ene (plante)",
+        "url": "https://da.wikipedia.org/wiki/Ene_(plante)"
+      },
+      {
+        "navn": "Lex – Ene",
+        "url": "https://lex.dk/ene"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      }
+    ]
+  },
+  {
+    "id": "havtorn",
+    "navn": "Havtorn",
+    "latin": "Hippophae rhamnoides",
+    "familie": "Elaeagnaceae",
+    "inatTaxonId": 163812,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          8,
+          9,
+          10
+        ],
+        "brug": "Modne, orange bær – gerne plukket frosne fra en afklippet gren"
+      }
+    ],
+    "levesteder": [
+      "klitter og strande",
+      "kystskrænter",
+      "gamle grusgrave"
+    ],
+    "jordOgLys": "Kræver fuld sol. Meget nøjsom og trives på sandet, kalkrig jord i hård, salt vind.",
+    "udbredelse": "Vokser vildt i klitter og på skrænter, især langs kysterne, hvor den ofte danner tætte krat.",
+    "kendetegn": "Tornet busk eller lille træ på op til 6 m med mange grentorne. Bladene er smalle og lancetformede, grågrønne foroven og sølvhvide på undersiden. Om efteråret sidder de gule til orange bær så tæt langs grenene, at de ligner små majskolber.",
+    "kendetegnKort": "orange bær tæt på sølvgrå grene",
+    "jaegertips": "Bærrene smatter let – læg et klæde under busken og ryst, eller klip et kort grenstykke (med lov!) og pluk bærrene, når de er frosne. Tag handsker på, tornene er skarpe.",
+    "pasPaa": {
+      "tekst": "Havtorn kan forveksles med prydbusken ildtorn, der har røde, meget bitre bær. Ildtorn er ikke umiddelbart giftig, men den er ikke egnet som mad. Havtorn har smalle, aflange blade med fine hår og sølvhvid underside. Ildtornens blade er glatte og bredere.",
+      "kilder": [
+        {
+          "navn": "Vildmad – Havtorn",
+          "url": "https://vildmad.dk/dk/ravarer/havtorn"
+        },
+        {
+          "navn": "Wikipedia – Havtorn (art)",
+          "url": "https://da.wikipedia.org/wiki/Havtorn_(art)"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Havtorn bliver kaldt Nordens citron – den er markant syrlig, men ikke besk.",
+      "kilde": {
+        "navn": "Vildmad – Havtorn",
+        "url": "https://vildmad.dk/dk/ravarer/havtorn"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/havtorn.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20140907Hippophae_rhamnoides2.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Havtorn",
+        "url": "https://vildmad.dk/dk/ravarer/havtorn"
+      },
+      {
+        "navn": "Lex – Havtorn",
+        "url": "https://lex.dk/havtorn"
+      },
+      {
+        "navn": "Wikipedia – Havtorn (art)",
+        "url": "https://da.wikipedia.org/wiki/Havtorn_(art)"
+      }
+    ]
+  },
+  {
+    "id": "roen",
+    "navn": "Røn",
+    "latin": "Sorbus aucuparia",
+    "familie": "Rosaceae",
+    "inatTaxonId": 56063,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          8,
+          9
+        ],
+        "brug": "Modne, orangerøde bær – frosset eller varmebehandlet før brug"
+      }
+    ],
+    "levesteder": [
+      "hegn",
+      "lysåbne skove",
+      "krat og parker"
+    ],
+    "jordOgLys": "Gror på næsten alle jordtyper, fra våd og sur jord til mager sand. Lyskrævende og tåler vind.",
+    "udbredelse": "Almindelig i hele landet i skove, krat og hegn.",
+    "kendetegn": "Busk eller træ på op til 15 m. Bladene er finnede med mange smalle, savtakkede småblade, og knopperne sidder spredt. Små flødehvide blomster i halvskærme sidst i maj. Om efteråret store klaser af kuglerunde, orangerøde bær på 8–10 mm.",
+    "kendetegnKort": "orange bærklaser, mange smalle småblade",
+    "jaegertips": "Rønnebær til snaps er bedst, når de har fået frost – læg dem i fryseren et døgn eller mere, hvis vinteren ikke vil hjælpe. Pluk jævnt rundt på træet, så grenene ikke bliver for tunge.",
+    "pasPaa": {
+      "tekst": "Rå rønnebær indeholder parasorbinsyre, der kan give mavepine og i værste fald skade nyrerne. Frys eller varmebehandl bærrene, før du bruger dem – begge dele fjerner risikoen. Brug kun bærrene: DTU Fødevareinstituttet ved ikke, om bladene er uskadelige, og de kan indeholde blåsyreholdige stoffer. Forveksl ikke røn med kvalkved, hvis røde bær er giftige. Kvalkved har 3–5-lappede blade og modsatte knopper. Pas også på druehyld, der har finnede blade ligesom røn og røde, mildt giftige bær. Druehyld har dog modsatte knopper, brun marv i grenene og bærrene i en kegleformet klase. Røn har spredte knopper og mange smalle småblade.",
+      "kilder": [
+        {
+          "navn": "Wikipedia – Rønnebær",
+          "url": "https://da.wikipedia.org/wiki/Rønnebær"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Rogn",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/rogn/"
+        },
+        {
+          "navn": "Vildmad – Røn",
+          "url": "https://vildmad.dk/dk/ravarer/ron"
+        },
+        {
+          "navn": "DTU Fødevareinstituttet – Det naturlige er ikke altid ufarligt (2013)",
+          "url": "https://backend.orbit.dtu.dk/ws/files/84063057/Det_naturlige_er_ikke_altid_ufarligt_Naturlige_giftstoffer_i_dyrkede_og_indsamlede_vilde_planter.pdf"
+        },
+        {
+          "navn": "Lex – Kvalkved",
+          "url": "https://lex.dk/kvalkved"
+        },
+        {
+          "navn": "Wikipedia – Almindelig kvalkved",
+          "url": "https://da.wikipedia.org/wiki/Almindelig_kvalkved"
+        },
+        {
+          "navn": "Wikipedia – Drue-hyld",
+          "url": "https://da.wikipedia.org/wiki/Drue-hyld"
+        },
+        {
+          "navn": "Wikipedia – Almindelig røn",
+          "url": "https://da.wikipedia.org/wiki/Almindelig_røn"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Rønnebær er med i Gammel Dansk – bitteren, der kom på markedet i 1964.",
+      "kilde": {
+        "navn": "Lex – Rønnebær",
+        "url": "https://lex.dk/rønnebær"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/roen.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20130921Sorbus_aucuparia1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Røn",
+        "url": "https://vildmad.dk/dk/ravarer/ron"
+      },
+      {
+        "navn": "Lex – Røn",
+        "url": "https://lex.dk/røn"
+      },
+      {
+        "navn": "Wikipedia – Almindelig røn",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_røn"
+      },
+      {
+        "navn": "Wikipedia – Rønnebær",
+        "url": "https://da.wikipedia.org/wiki/Rønnebær"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      }
+    ]
+  },
+  {
+    "id": "tyttebaer",
+    "navn": "Tyttebær",
+    "latin": "Vaccinium vitis-idaea",
+    "familie": "Ericaceae",
+    "inatTaxonId": 56312,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          8,
+          9
+        ],
+        "brug": "Helt modne, røde bær"
+      }
+    ],
+    "levesteder": [
+      "heder og klitheder",
+      "nåle- og birkeskov",
+      "mager skovbund"
+    ],
+    "jordOgLys": "Tør, sur og næringsfattig jord. Tåler nogen skygge.",
+    "udbredelse": "Mest almindelig i Vest-, Midt- og Nordjylland. Sjælden i resten af landet.",
+    "kendetegn": "Stedsegrøn dværgbusk på 5–30 cm. Bladene er blanke og mørkegrønne med let indrullet rand og mørke prikker på undersiden. Hvide til lyserøde klokkeblomster omkring midsommer. Om efteråret koralrøde bær på 5–10 mm.",
+    "kendetegnKort": "røde bær, blade med sorte prikker under",
+    "jaegertips": "Tyttebær gror ofte samme sted som hugormen sover til middag – tag støvler og lange bukser på, og tramp lidt ekstra, når du går. Bærrene holder sig længe, fordi de selv indeholder benzoesyre.",
+    "pasPaa": {
+      "tekst": "Tyttebær kan minde meget om hedemelbærris, der også vokser på de jyske heder og har røde bær. Melbærrisens bær er melede og næsten uden smag, og bladene er en gammel lægeplante med arbutin. Vend bladet: Tyttebær har sorte prikker på undersiden, mens melbærris har et fint net af mørke linjer. Pas også på liljekonval og majblomst, der kan vokse i samme skovbund og har røde bær. Liljekonval er meget giftig i alle dele. Den er en urt med et par ovale blade op ad stænglen, og de orangerøde bær modner først, når bladene er visnet. Majblomst er en lille urt på 10–15 cm med to hjerteformede blade og små røde bær, der først er rødprikkede, og den har irriterende plantesaft. Tyttebær er en stedsegrøn dværgbusk med træagtige skud og mange små, blanke blade.",
+      "kilder": [
+        {
+          "navn": "Lex – Melbærris",
+          "url": "https://lex.dk/melbærris"
+        },
+        {
+          "navn": "Lex – Lyng",
+          "url": "https://lex.dk/lyng"
+        },
+        {
+          "navn": "Wikipedia – Tyttebær",
+          "url": "https://da.wikipedia.org/wiki/Tyttebær"
+        },
+        {
+          "navn": "Wikipedia – Liljekonval",
+          "url": "https://da.wikipedia.org/wiki/Liljekonval"
+        },
+        {
+          "navn": "Lex – Liljekonval",
+          "url": "https://lex.dk/liljekonval"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Liljekonvall",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/liljekonvall/"
+        },
+        {
+          "navn": "Wikipedia – Majblomst (art)",
+          "url": "https://da.wikipedia.org/wiki/Majblomst_(art)"
+        },
+        {
+          "navn": "Lex – Majblomst",
+          "url": "https://lex.dk/majblomst"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Maiblom",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/maiblom/"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Da man åbnede Egtvedpigens grav fra bronzealderen, fandt man rester af tyttebærvin.",
+      "kilde": {
+        "navn": "Wikipedia – Tyttebær",
+        "url": "https://da.wikipedia.org/wiki/Tyttebær"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/tyttebaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Cowberries_(6100998084).jpg",
+      "forfatter": "Randi Hausken",
+      "licens": "CC BY-SA 2.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Tyttebær",
+        "url": "https://lex.dk/tyttebær"
+      },
+      {
+        "navn": "Wikipedia – Tyttebær",
+        "url": "https://da.wikipedia.org/wiki/Tyttebær"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "Netnatur – Der er masser af vilde bær lige nu (30.09.2023)",
+        "url": "https://netnatur.dk/der-er-masser-af-vilde-baer-lige-nu/"
+      },
+      {
+        "navn": "Naturvernforbundet – Bærtur",
+        "url": "https://naturvernforbundet.no/content/uploads/2023/07/Baertur.pdf"
+      }
+    ]
+  },
+  {
+    "id": "humle",
+    "navn": "Humle",
+    "latin": "Humulus lupulus",
+    "familie": "Cannabaceae",
+    "inatTaxonId": 53779,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "humlekopper",
+        "maaneder": [
+          9
+        ],
+        "brug": "Hunplantens lysegrønne, kogleagtige humlekopper"
+      }
+    ],
+    "levesteder": [
+      "skovbryn og hegn",
+      "ellesumpe",
+      "byer og havneområder"
+    ],
+    "jordOgLys": "Fugtig, kvælstofrig jord. Trives både i fuld sol og i halvskygge.",
+    "udbredelse": "Forvildet hist og her i hele landet – i skovbryn, lysninger og ellesumpe og ofte også i byer og havneområder.",
+    "kendetegn": "Slyngplante med op til 6 m lange, ru stængler, der altid snor sig højre om. Bladene er håndlappede og ru. Hunplanten får lysegrønne, kogleagtige humlekopper, der er fulde af gule, duftende kirtler.",
+    "kendetegnKort": "lysegrønne humlekopper på slyngplante",
+    "jaegertips": "Kig efter en grøn slyngplante, der kravler op i buske og træer. Pluk humlekopperne i september, når de dufter af øl – og lad gerne nogle blive siddende til næste år.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Humlen slynger sig altid højre om, når den klatrer op ad træer og pæle.",
+      "kilde": {
+        "navn": "Vildmad – Humle",
+        "url": "https://vildmad.dk/dk/ravarer/humle"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/humle.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20160907Humulus_lupulus1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Humle",
+        "url": "https://vildmad.dk/dk/ravarer/humle"
+      },
+      {
+        "navn": "Lex – Humle",
+        "url": "https://lex.dk/humle"
+      },
+      {
+        "navn": "Wikipedia – Humle (plante)",
+        "url": "https://da.wikipedia.org/wiki/Humle_(plante)"
+      }
+    ]
+  },
+  {
+    "id": "kommen",
+    "navn": "Kommen",
+    "latin": "Carum carvi",
+    "familie": "Apiaceae",
+    "inatTaxonId": null,
+    "kunKoebDyrk": true,
+    "dele": [
+      {
+        "del": "frø",
+        "maaneder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "brug": "Købte eller hjemmedyrkede kommenfrø (delfrugter)"
+      }
+    ],
+    "levesteder": [
+      "køkkenhaven",
+      "krydderihylden"
+    ],
+    "jordOgLys": "Vokser vildt på lysåbne steder som vejkanter, overdrev og enge – men her bruger vi kun købt eller dyrket kommen.",
+    "udbredelse": "Temmelig almindelig som vildtvoksende i Danmark og dyrkes som krydderurt over store dele af verden.",
+    "kendetegn": "Toårig urt på 25–60 cm med 2–3 gange fjersnitdelte blade med linjeformede afsnit. Hvide eller rødlige blomster i dobbeltskærme. Frugterne er brune, krumme delfrugter med fem lyse ribber, der dufter kraftigt, når de knuses.",
+    "kendetegnKort": "brune, krumme frø med lyse ribber",
+    "jaegertips": "Jagten foregår i krydderihylden eller i køkkenhaven. Knus frøene let lige før brug, så duften kommer frem.",
+    "pasPaa": {
+      "tekst": "Kommen er en skærmplante, og vilde skærmplanter kan forveksles med skarntyde, der er stærkt giftig og vokser de samme steder, fx langs veje. Skarntyde har rødplettet stængel, fintfligede blade og dobbeltskærme – men skærmplanterne ligner hinanden så meget, at appen kun bruger købt eller dyrket kommen. Pluk aldrig vilde skærmplanter til snaps.",
+      "kilder": [
+        {
+          "navn": "Lex – Skarntyde",
+          "url": "https://lex.dk/skarntyde"
+        },
+        {
+          "navn": "Wikipedia – Kommen",
+          "url": "https://da.wikipedia.org/wiki/Kommen"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "I Norden er kommen det vigtigste snapsekrydderi af dem alle.",
+      "kilde": {
+        "navn": "Lex – Kommen",
+        "url": "https://lex.dk/kommen"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/kommen.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BCmmelsamen_f%C3%BCr_WP.jpg",
+      "forfatter": "Oliver s.",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Kommen",
+        "url": "https://lex.dk/kommen"
+      },
+      {
+        "navn": "Wikipedia – Kommen",
+        "url": "https://da.wikipedia.org/wiki/Kommen"
+      }
+    ]
+  },
+  {
+    "id": "kvan",
+    "navn": "Kvan",
+    "latin": "Angelica archangelica",
+    "familie": "Apiaceae",
+    "inatTaxonId": null,
+    "kunKoebDyrk": true,
+    "dele": [
+      {
+        "del": "unge skud og stængler",
+        "maaneder": [
+          3,
+          4,
+          5
+        ],
+        "brug": "Unge skud og stængler fra dyrket kvan"
+      }
+    ],
+    "levesteder": [
+      "køkkenhaven",
+      "urtehaven"
+    ],
+    "jordOgLys": "Fugtig jord. Vild strandkvan vokser på fugtige strandenge, i rørsumpe og ved kystnære vandløb – men her bruger vi kun dyrket kvan.",
+    "udbredelse": "Strandkvan er naturligt hjemmehørende, men ret sjælden og mest i de østlige egne. Fjeldkvan dyrkes som køkkenurt og findes af og til forvildet.",
+    "kendetegn": "Kraftig urt på 1,2–2,3 m med hule, rillede stængler, der kan være rødlige eller lilla. Bladene er 2–3 gange fjersnitdelte med ægformede, groft takkede småblade. Blomsterne er grønlige og sidder i store, halvkugleformede skærme i juni–juli.",
+    "kendetegnKort": "hule stængler, kuglerunde grønne skærme",
+    "jaegertips": "Køb en plante i planteskolen, og giv den en fugtig plads i haven. Brug handsker, når du høster – saften kan give udslæt i sollys.",
+    "pasPaa": {
+      "tekst": "Kvan er en skærmplante, og vilde skærmplanter kan forveksles med skarntyde og andre meget giftige arter som gifttyde og giftklaseskærm – og med bjørneklo. Derfor bruger appen kun dyrket kvan. Saften kan give udslæt, hvis huden bagefter får sol, så brug handsker. Rod og især frø indeholder meget furokumarin, så spis ikke frøene, og brug kun roden i meget små mængder.",
+      "kilder": [
+        {
+          "navn": "Vildmad – Kvan",
+          "url": "https://vildmad.dk/dk/ravarer/kvan"
+        },
+        {
+          "navn": "Lex – Skarntyde",
+          "url": "https://lex.dk/skarntyde"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "I middelalderen blev kvanens tørrede rødder regnet for det bedste middel mod pest.",
+      "kilde": {
+        "navn": "Wikipedia – Kvan",
+        "url": "https://da.wikipedia.org/wiki/Kvan"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/kvan.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Angelica_archangelica_in_a_garden_(Belgium)_-_G.jpg",
+      "forfatter": "Wouter Hagens",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Kvan",
+        "url": "https://vildmad.dk/dk/ravarer/kvan"
+      },
+      {
+        "navn": "Wikipedia – Kvan",
+        "url": "https://da.wikipedia.org/wiki/Kvan"
+      },
+      {
+        "navn": "Lex – Angelik",
+        "url": "https://lex.dk/angelik"
+      }
+    ]
+  },
+  {
+    "id": "brombaer",
+    "navn": "Brombær",
+    "latin": "Rubus fruticosus agg.",
+    "familie": "Rosaceae",
+    "inatTaxonId": 1449268,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          8,
+          9,
+          10
+        ],
+        "brug": "Helt modne, sorte bær – plukket i tørvejr"
+      }
+    ],
+    "levesteder": [
+      "skovbryn og krat",
+      "hegn",
+      "overdrev og grøftekanter"
+    ],
+    "jordOgLys": "Trives på mange slags jord – nogle typer foretrækker fugtig, mager bund, andre tørre og solrige steder.",
+    "udbredelse": "Almindelig, især i Østjylland og på øerne.",
+    "kendetegn": "Halvbusk med lange, buede ranker, der er skarpt tornede med krumme torne. Bladene er oftest femdelte med takkede småblade og gråhvid underside. Hvide til rosa blomster på 1,5–2 cm. Bærrene er først grønne, så røde og til sidst sorte og saftige.",
+    "kendetegnKort": "sorte bær på krumtornede ranker",
+    "jaegertips": "Tag handsker og lange ærmer på – tornene er ikke til at spøge med. Sæsonens første bær er som regel de største og sødeste, og bær fra forskellige buske smager forskelligt, så smag dig frem.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Der findes omkring 90 forskellige småarter af brombær i Danmark – de fleste sætter frugt uden at være bestøvet.",
+      "kilde": {
+        "navn": "Lex – Brombær",
+        "url": "https://lex.dk/brombær"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/brombaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Brombeeren_IMG_7779.JPG",
+      "forfatter": "Hedwig Storch",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Brombær",
+        "url": "https://vildmad.dk/dk/ravarer/brombaer"
+      },
+      {
+        "navn": "Lex – Brombær",
+        "url": "https://lex.dk/brombær"
+      },
+      {
+        "navn": "Wikipedia – Almindelig brombær",
+        "url": "https://da.wikipedia.org/wiki/Almindelig_brombær"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "DTU Fødevareinstituttet – Det naturlige er ikke altid ufarligt (2013)",
+        "url": "https://backend.orbit.dtu.dk/ws/files/84063057/Det_naturlige_er_ikke_altid_ufarligt_Naturlige_giftstoffer_i_dyrkede_og_indsamlede_vilde_planter.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hindbaer",
+    "navn": "Hindbær",
+    "latin": "Rubus idaeus",
+    "familie": "Rosaceae",
+    "inatTaxonId": 54436,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          7,
+          8
+        ],
+        "brug": "Modne, røde bær"
+      }
+    ],
+    "levesteder": [
+      "skovrydninger",
+      "lysninger og stier",
+      "krat og hegn"
+    ],
+    "jordOgLys": "Bedst på fugtig, næringsrig jord, men klarer også tør og fattig jord. Skal have lys.",
+    "udbredelse": "Almindelig i det meste af landet, men sjælden i Vestjylland.",
+    "kendetegn": "Halvbusk med 1–1,5 m høje, oprette skud med fine torne eller stive hår. Bladene er sammensatte med savtakkede småblade, der er hvidfiltede på undersiden. Hvide blomster. De røde bær løsner sig fra frugtbunden, når du plukker dem.",
+    "kendetegnKort": "røde bær, blade hvidfiltede under",
+    "jaegertips": "Kig langs stier og i skovrydninger, hvor der er lys. Tag to bøtter med – én til de faste bær og én til de bløde, der er perfekte til saft.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Helt frem til anden halvdel af 1800-tallet var vilde hindbær vigtigere end dyrkede i Danmark.",
+      "kilde": {
+        "navn": "Lex – Hindbær",
+        "url": "https://lex.dk/hindbær"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/hindbaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Framboises_sauvages.JPG",
+      "forfatter": "historicair",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Hindbær",
+        "url": "https://vildmad.dk/dk/ravarer/hindbaer"
+      },
+      {
+        "navn": "Lex – Hindbær",
+        "url": "https://lex.dk/hindbær"
+      },
+      {
+        "navn": "Wikipedia – Hindbær",
+        "url": "https://da.wikipedia.org/wiki/Hindbær"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "DTU Fødevareinstituttet – Det naturlige er ikke altid ufarligt (2013)",
+        "url": "https://backend.orbit.dtu.dk/ws/files/84063057/Det_naturlige_er_ikke_altid_ufarligt_Naturlige_giftstoffer_i_dyrkede_og_indsamlede_vilde_planter.pdf"
+      }
+    ]
+  },
+  {
+    "id": "korbaer",
+    "navn": "Korbær",
+    "latin": "Rubus caesius",
+    "familie": "Rosaceae",
+    "inatTaxonId": 64546,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          7,
+          8,
+          9
+        ],
+        "brug": "Modne, sorte bær med blålig dug"
+      }
+    ],
+    "levesteder": [
+      "skovkanter og hegn",
+      "grøfter og vandløb",
+      "markskel og kyst"
+    ],
+    "jordOgLys": "Næringsrig og gerne lidt fugtig jord.",
+    "udbredelse": "Almindelig, især på morænejorderne i Østdanmark. Sjældnere på de sandede jorder i vest.",
+    "kendetegn": "Lav halvbusk med op til 2 m lange, buede skud. Stænglerne er spinkle, svagt tornede og blåduggede. Bladene er tredelte og groft takkede. Bærrene er sorte med blålig dug og består af få, ret store delfrugter.",
+    "kendetegnKort": "blåduggede bær med få store korn",
+    "jaegertips": "Korbær ligner en lillebror til brombær og gror tit lavt ved grøfter og vandløb. De bedste bær kommer først på sæsonen – de senere er gode i syltekrukken.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "På Gotland hører korbærsyltetøj til specialiteten safranspandekager.",
+      "kilde": {
+        "navn": "Lex – Korbær",
+        "url": "https://lex.dk/korbær"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/korbaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Rubus_caesius_RF.jpg",
+      "forfatter": "Robert Flogaus-Faust",
+      "licens": "CC BY 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Korbær",
+        "url": "https://vildmad.dk/dk/ravarer/korbaer"
+      },
+      {
+        "navn": "Lex – Korbær",
+        "url": "https://lex.dk/korbær"
+      },
+      {
+        "navn": "Wikipedia – Korbær",
+        "url": "https://da.wikipedia.org/wiki/Korbær"
+      }
+    ]
+  },
+  {
+    "id": "hassel",
+    "navn": "Hassel",
+    "latin": "Corylus avellana",
+    "familie": "Betulaceae",
+    "inatTaxonId": 54491,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "nødder",
+        "maaneder": [
+          9,
+          10
+        ],
+        "brug": "Nødder plukket direkte fra busken – umodne i september, modne i oktober"
+      }
+    ],
+    "levesteder": [
+      "krat og skovbryn",
+      "hegn",
+      "lys løvskov"
+    ],
+    "jordOgLys": "Foretrækker fugtig, næringsrig jord. Klarer sig i sol og halvskygge, men ikke i den dybe skygge under bøg.",
+    "udbredelse": "Meget almindelig i hele landet – i krat, skovbryn og hegn og ofte i og nær byer.",
+    "kendetegn": "Mangestammet busk på 3–5 m. Bladene er runde til omvendt ægformede, takkede og bløde af hår. Hanraklerne hænger på busken hele vinteren. Nødderne sidder op til fire sammen, hver i sit grønne, flossede hylster (en \"has\").",
+    "kendetegnKort": "nødder i grønne, flossede hylstre",
+    "jaegertips": "Pluk nødderne direkte fra busken – dem på jorden bliver hurtigt ormstukne, og egernet er altid lige i hælene på dig. Ryst busken over en presenning, når nødderne er modne.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Hassel var så dominerende efter istiden, at en hel periode har fået navn efter den: hassel-fyrre-tiden.",
+      "kilde": {
+        "navn": "Lex – Hassel",
+        "url": "https://lex.dk/hassel"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/hassel.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Corylus_avellana_0005.JPG",
+      "forfatter": "H. Zell",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Hassel",
+        "url": "https://vildmad.dk/dk/ravarer/hassel"
+      },
+      {
+        "navn": "Lex – Hassel",
+        "url": "https://lex.dk/hassel"
+      },
+      {
+        "navn": "Wikipedia – Hassel (art)",
+        "url": "https://da.wikipedia.org/wiki/Hassel_(art)"
+      }
+    ]
+  },
+  {
+    "id": "vildaeble",
+    "navn": "Vildæble",
+    "latin": "Malus",
+    "familie": "Rosaceae",
+    "inatTaxonId": 54500,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "æbler",
+        "maaneder": [
+          9,
+          10
+        ],
+        "brug": "Modne æbler, der slipper grenen, når du trækker i dem"
+      }
+    ],
+    "levesteder": [
+      "lysåbne skove og skovbryn",
+      "hegn og krat",
+      "overdrev"
+    ],
+    "jordOgLys": "Trives bedst lyst – i lysåbne skove, skovbryn, hegn og på overdrev.",
+    "udbredelse": "Vokser på må og få rundt omkring i de danske skove og på overdrev.",
+    "kendetegn": "Buske eller små træer, der i maj–juni blomstrer med små hvide eller rosa blomster. Mange vilde æbler bliver ikke større end 3–4 cm i diameter. Smagen svinger fra surt og bittert til sødt.",
+    "kendetegnKort": "små vilde æbler på busk eller træ",
+    "jaegertips": "Træk let i æblet – slipper det ikke, så lad det hænge. Skær et æble over: Jo mørkere kernerne er, jo mere modent er det.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "To selvsåede æbletræer lige ved siden af hinanden kan smage helt forskelligt – selv hvis de er spiret af kerner fra det samme træ.",
+      "kilde": {
+        "navn": "Vildmad – Vildæble",
+        "url": "https://vildmad.dk/dk/ravarer/skovaeble"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/vildaeble.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_fruit,_Vosseslag.jpg",
+      "forfatter": "Hans Hillewaert",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Vildæble",
+        "url": "https://vildmad.dk/dk/ravarer/skovaeble"
+      }
+    ]
+  },
+  {
+    "id": "fuglekirsebaer",
+    "navn": "Fuglekirsebær",
+    "latin": "Prunus avium",
+    "familie": "Rosaceae",
+    "inatTaxonId": 61964,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          7,
+          8
+        ],
+        "brug": "Modne, mørkerøde til sorte bær"
+      }
+    ],
+    "levesteder": [
+      "skovbryn",
+      "løvskov",
+      "hegn"
+    ],
+    "jordOgLys": "Trives bedst på god, leret og lun jord og helst i læ – i vindudsatte hegn giver den færre bær.",
+    "udbredelse": "Mest i det sydøstlige Danmark og især på Bornholm. Sjældnere jo længere mod vest du kommer.",
+    "kendetegn": "Højt træ på op til 20 m med lige stamme og grene i etager. Barken er rødbrun med vandrette bånd af korkporer. Bladene er savtakkede, og stilken har røde nektarkirtler. Hvide, langstilkede blomster i maj. Bærrene er 9–12 mm, gule, røde eller sorte og sidder på lange stilke.",
+    "kendetegnKort": "kirsebær på lange stilke i højt træ",
+    "jaegertips": "Kig efter den rødbrune, båndede bark i skovbrynet. Smag på et par bær først – nogle træer giver søde bær, andre bitre.",
+    "pasPaa": {
+      "tekst": "Fuglekirsebær kan forveksles med surkirsebær, der ikke er farlig. Surkirsebær er et lavere træ, og bladene har få, store takker, mens fuglekirsebærrets blade er finere takket. Pas til gengæld på to giftige planter med sorte bær. Laurbærkirsebær er en stedsegrøn busk, der dyrkes meget i haver og parker, og hele planten er giftig. Den har læderagtige, blanke blade med hel rand, og de små, sorte, beske \"kirsebær\" kommer fra oprette blomsterklaser ved bladhjørnerne. Galnebær er en meget giftig urt på 50–150 cm, der vokser i strandkrat, grusgrave og nær bebyggelse. Den har et enkelt glinsende sort bær på 1,5–2 cm, der sidder på en grøn, femfliget, stjerneformet \"fod\". Fuglekirsebær er et højt løvtræ med rødbrun, båndet bark og savtakkede blade, der fældes om vinteren, og bærrene hænger på lange stilke. Hele sten er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre. Lad stenene være hele.",
+      "kilder": [
+        {
+          "navn": "Vildmad – Fuglekirsebær",
+          "url": "https://vildmad.dk/dk/ravarer/fuglekirsebaer"
+        },
+        {
+          "navn": "Wikipedia – Laurbær-kirsebær",
+          "url": "https://da.wikipedia.org/wiki/Laurbær-kirsebær"
+        },
+        {
+          "navn": "Lex – Kirsebær",
+          "url": "https://lex.dk/kirsebær"
+        },
+        {
+          "navn": "Wikipedia – Galnebær",
+          "url": "https://da.wikipedia.org/wiki/Galnebær"
+        },
+        {
+          "navn": "Lex – Galnebær",
+          "url": "https://lex.dk/galnebær"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Belladonnaurt",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/belladonnaurt/"
+        },
+        {
+          "navn": "Wikipedia – Fuglekirsebær",
+          "url": "https://da.wikipedia.org/wiki/Fuglekirsebær"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner, kirsebærsteiner og morellsteiner",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Veddet fra fuglekirsebær minder om mahogni og er eftertragtet til møbler.",
+      "kilde": {
+        "navn": "Vildmad – Fuglekirsebær",
+        "url": "https://vildmad.dk/dk/ravarer/fuglekirsebaer"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/fuglekirsebaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Cerises_%C3%A0_cueillir.jpg",
+      "forfatter": "Dinkum",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Fuglekirsebær",
+        "url": "https://vildmad.dk/dk/ravarer/fuglekirsebaer"
+      },
+      {
+        "navn": "Lex – Fuglekirsebær",
+        "url": "https://lex.dk/fuglekirsebær"
+      },
+      {
+        "navn": "Wikipedia – Fuglekirsebær",
+        "url": "https://da.wikipedia.org/wiki/Fuglekirsebær"
+      }
+    ]
+  },
+  {
+    "id": "mirabel",
+    "navn": "Mirabel",
+    "latin": "Prunus cerasifera",
+    "familie": "Rosaceae",
+    "inatTaxonId": 55837,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "frugter",
+        "maaneder": [
+          8,
+          9,
+          10
+        ],
+        "brug": "Modne røde eller gule frugter"
+      }
+    ],
+    "levesteder": [
+      "læhegn",
+      "hegn og vildtplantninger"
+    ],
+    "jordOgLys": "Nøjsom – gror selv på meget dårlig sandjord, men ikke på meget våd jord. Tåler nogen skygge og en del vind.",
+    "udbredelse": "Findes både dyrket og forvildet i Danmark og er meget brugt i læplantninger.",
+    "kendetegn": "Høj busk eller træ på op til 8 m med spredte grentorne. Blomstrer hvidt i april–maj samtidig med løvspring. Frugterne er røde eller gule, 2–3 cm store og bløde og saftige, og frugtkødet slipper stenen, når de er modne.",
+    "kendetegnKort": "røde eller gule blommer, 2–3 cm",
+    "jaegertips": "Mirabel kaldes også kirsebærblomme og står i masser af læhegn. Ryst forsigtigt i grenene – de modne frugter falder selv.",
+    "pasPaa": {
+      "tekst": "Mirabel kan ligne slåen, som også er spiselig. Slåen er en lavere busk med matte blade og oftest hårede grentorne, og dens blåsorte frugter er kun 10–15 mm og sidder opret. Mirabels frugter er røde eller gule, 2–3 cm store og hængende. Hele sten er ufarlige, men knuste eller tyggede kerner kan frigive blåsyre. Lad stenene være hele.",
+      "kilder": [
+        {
+          "navn": "Wikipedia – Slåen",
+          "url": "https://da.wikipedia.org/wiki/Slåen"
+        },
+        {
+          "navn": "Wikipedia – Mirabel",
+          "url": "https://da.wikipedia.org/wiki/Mirabel"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Plommesteiner, kirsebærsteiner og morellsteiner",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/plommesteiner-kirsebarsteiner-og-morellsteiner/"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Mirabel bruges som grundstamme, når gartnere poder blommetræer.",
+      "kilde": {
+        "navn": "Lex – Kirsebærblomme",
+        "url": "https://lex.dk/kirsebærblomme"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/mirabel.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Rote_Kirschpflaumen_01.jpg",
+      "forfatter": "Dellex",
+      "licens": "CC BY-SA 4.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Kirsebærblomme",
+        "url": "https://lex.dk/kirsebærblomme"
+      },
+      {
+        "navn": "Wikipedia – Mirabel",
+        "url": "https://da.wikipedia.org/wiki/Mirabel"
+      }
+    ]
+  },
+  {
+    "id": "peberrod",
+    "navn": "Peberrod",
+    "latin": "Armoracia rusticana",
+    "familie": "Brassicaceae",
+    "inatTaxonId": 75566,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "rod",
+        "maaneder": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "brug": "Et stykke af roden – gravet, mens planten har blade"
+      }
+    ],
+    "levesteder": [
+      "vejkanter",
+      "krat og græsarealer",
+      "græsområder ved kysten"
+    ],
+    "jordOgLys": "Bedst i fugtig, næringsrig jord, men klarer sig også i dårlig jord. Gerne i let skygge.",
+    "udbredelse": "Findes vildt over hele landet.",
+    "kendetegn": "Op til 1 m høj med store, lange, ovale blade, der vokser fra roden. Bladene er mørkegrønne, skinnende og læderagtige med takket kant, der ofte snor sig. Små hvide blomster på høje stilke. Roden er hvid og cylindrisk med brunlig bark.",
+    "kendetegnKort": "store, lange blade med snoet kant",
+    "jaegertips": "Find planten om sommeren, mens bladene står som en grøn fontæne. Du må ikke bare grave planter op i naturen – grav kun med lodsejerens tilladelse, tag et stykke rod, og sæt resten tilbage i jorden.",
+    "pasPaa": {
+      "tekst": "Roden af stormhat kan forveksles med peberrod. Stormhat er en af de giftigste planter, vi har – især roden. Den vokser mest i haver og har dybt håndfligede blade, blå hjelmformede blomster i juni–august og en mørk rodknold. Peberrod har store, hele, aflange blade med takket kant og en hvid, cylindrisk rod. Grav kun, hvor du tydeligt kan se peberrodens blade – aldrig en rod uden blade.",
+      "kilder": [
+        {
+          "navn": "IPCS INCHEM (WHO) – Aconitum spp.",
+          "url": "https://www.inchem.org/documents/pims/plant/aconitum.htm"
+        },
+        {
+          "navn": "BfR – Blauer Eisenhut",
+          "url": "https://www.bfr.bund.de/bfr-giftgarten/blauer-eisenhut/"
+        },
+        {
+          "navn": "DocCheck Flexikon – Blauer Eisenhut",
+          "url": "https://flexikon.doccheck.com/de/Blauer_Eisenhut"
+        },
+        {
+          "navn": "Vildmad – Peberrod",
+          "url": "https://vildmad.dk/dk/ravarer/peberrod"
+        },
+        {
+          "navn": "Lex – Peberrod",
+          "url": "https://lex.dk/peberrod"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Peberrod indeholder cirka tre gange så meget C-vitamin som citroner.",
+      "kilde": {
+        "navn": "Wikipedia – Peberrod",
+        "url": "https://da.wikipedia.org/wiki/Peberrod"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/peberrod.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20150722Armoracia_rusticana1.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Peberrod",
+        "url": "https://vildmad.dk/dk/ravarer/peberrod"
+      },
+      {
+        "navn": "Lex – Peberrod",
+        "url": "https://lex.dk/peberrod"
+      },
+      {
+        "navn": "Wikipedia – Peberrod",
+        "url": "https://da.wikipedia.org/wiki/Peberrod"
+      },
+      {
+        "navn": "Miljøstyrelsen – … du sanker i naturen",
+        "url": "https://edit.mst.dk/media/bp3nj4g5/sanker-i-naturen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "skovfyr",
+    "navn": "Skovfyr",
+    "latin": "Pinus sylvestris",
+    "familie": "Pinaceae",
+    "inatTaxonId": 58722,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "nåle",
+        "maaneder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "brug": "Friske nåle – de nyeste er de mest aromatiske"
+      },
+      {
+        "del": "blomsterstande",
+        "maaneder": [
+          5,
+          6
+        ],
+        "brug": "Små, røde, kogleformede blomsterstande i skudspidserne"
+      }
+    ],
+    "levesteder": [
+      "nåleskov og plantager",
+      "sandede heder",
+      "klitplantager"
+    ],
+    "jordOgLys": "Nøjsom: klarer sig på tør, sandet, stenet og næringsfattig jord. Kræver masser af lys.",
+    "udbredelse": "Findes spredt over det meste af landet, plantet eller forvildet.",
+    "kendetegn": "Nåletræ på op til 30 m med rødbrun, furet bark, der bliver rødgul til orange øverst på stammen. Nålene er stive, stikkende og grågrønne og sidder to og to. Små røde blomsterstande på størrelse med en ært i skudspidserne i maj–juni.",
+    "kendetegnKort": "nåle to og to, orange bark foroven",
+    "jaegertips": "Fyrrenåle kan plukkes hele året, også midt i vinteren – men tag fra flere træer og kun lidt fra hver gren. Kig efter den orange bark højt oppe på stammen.",
+    "pasPaa": {
+      "tekst": "Forveksl aldrig fyr med taks, der er meget giftig – nålene, barken og frøet inde i den røde frøkappe indeholder giftstoffet taxin. Taks har bløde, flade nåle, der sidder enkeltvis og er mørkegrønne og blanke foroven. Den har ingen træagtige kogler, men røde, bærlignende frøkapper, og den er meget almindelig i haver, parker og på kirkegårde. Skovfyr har stive, stikkende nåle, der altid sidder to og to, og den har brune kogler.",
+      "kilder": [
+        {
+          "navn": "Lex – Taks",
+          "url": "https://lex.dk/taks"
+        },
+        {
+          "navn": "Wikipedia – Almindelig taks",
+          "url": "https://da.wikipedia.org/wiki/Almindelig_taks"
+        },
+        {
+          "navn": "Netnatur – Kend dine vildtplanter: Taks",
+          "url": "https://netnatur.dk/kend-dine-vildtplanter-taks/"
+        },
+        {
+          "navn": "Vildmad – Skovfyr",
+          "url": "https://vildmad.dk/dk/ravarer/skovfyr"
+        },
+        {
+          "navn": "Wikipedia – Skovfyr",
+          "url": "https://da.wikipedia.org/wiki/Skovfyr"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Ifølge overleveringen står der på Læsø et eneste levende eksemplar tilbage af den oprindelige danske skovfyr.",
+      "kilde": {
+        "navn": "Vildmad – Skovfyr",
+        "url": "https://vildmad.dk/dk/ravarer/skovfyr"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/skovfyr.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:20160819Pinus_sylvestris.jpg",
+      "forfatter": "AnRo0002",
+      "licens": "CC0",
+      "licensUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Skovfyr",
+        "url": "https://vildmad.dk/dk/ravarer/skovfyr"
+      },
+      {
+        "navn": "Wikipedia – Skovfyr",
+        "url": "https://da.wikipedia.org/wiki/Skovfyr"
+      }
+    ]
+  },
+  {
+    "id": "skovjordbaer",
+    "navn": "Skovjordbær",
+    "latin": "Fragaria vesca",
+    "familie": "Rosaceae",
+    "inatTaxonId": 50298,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          6,
+          7,
+          8
+        ],
+        "brug": "Små, helt røde bær"
+      }
+    ],
+    "levesteder": [
+      "skovlysninger",
+      "skrænter og vejkanter",
+      "skovbryn og hegn"
+    ],
+    "jordOgLys": "Lyse steder: skovlysninger, lyse skove, overdrev og vejskråninger.",
+    "udbredelse": "Almindelig i det meste af landet, men ikke i Vestjylland.",
+    "kendetegn": "Lille urt på 5–15 cm med lange, rodslående udløbere. Bladene er trekoblede med groft takkede småblade. Hvide, femtallige blomster i maj–juni. De små røde bær er runde og fulde af små nødder på overfladen.",
+    "kendetegnKort": "små røde bær, trekoblede blade",
+    "jaegertips": "Gå langsomt og kig lavt – skovjordbær gemmer sig under knæhøjde på skrænter og i lysninger. Spis de første på stedet; resten kan blive til en lille, duftende snaps.",
+    "pasPaa": null,
+    "funFact": {
+      "tekst": "Skovjordbær er mere sprøde og koncentrerede i smagen end almindelige havejordbær.",
+      "kilde": {
+        "navn": "Vildmad – Skovjordbær",
+        "url": "https://vildmad.dk/dk/ravarer/skovjordbaer"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/skovjordbaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:3_wild_strawberries_close_up_UK_2006.JPG",
+      "forfatter": "James McNally",
+      "licens": "CC BY-SA 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Skovjordbær",
+        "url": "https://vildmad.dk/dk/ravarer/skovjordbaer"
+      },
+      {
+        "navn": "Wikipedia – Skovjordbær",
+        "url": "https://da.wikipedia.org/wiki/Skovjordbær"
+      },
+      {
+        "navn": "DTU Fødevareinstituttet – Det naturlige er ikke altid ufarligt (2013)",
+        "url": "https://backend.orbit.dtu.dk/ws/files/84063057/Det_naturlige_er_ikke_altid_ufarligt_Naturlige_giftstoffer_i_dyrkede_og_indsamlede_vilde_planter.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hedelyng",
+    "navn": "Hedelyng",
+    "latin": "Calluna vulgaris",
+    "familie": "Ericaceae",
+    "inatTaxonId": 119450,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "blomster",
+        "maaneder": [
+          8,
+          9
+        ],
+        "brug": "Nyudsprungne blomster, trukket af kvistene"
+      }
+    ],
+    "levesteder": [
+      "heder",
+      "klitter",
+      "højmoser og overdrev"
+    ],
+    "jordOgLys": "Åbne steder i fuld sol, gerne på sur og lidt udpint jord.",
+    "udbredelse": "Almindelig på heder og i klitter og især udbredt på de jyske heder.",
+    "kendetegn": "Stedsegrøn dværgbusk på 15–75 cm. Bladene er meget små, nåleformede og sidder tæt som tagsten. Blomsterne sidder i lange aks langs skuddene og er små og violetrøde – bægeret er dybt fliget og længere end kronen. Duften er fin og krydret.",
+    "kendetegnKort": "violette blomsteraks på lav lyng",
+    "jaegertips": "Når heden står lilla i august, er det tid. De helt nyudsprungne blomster kan trækkes af kvisten med en finger – lyngbjesk er en klassiker.",
+    "pasPaa": {
+      "tekst": "Pluk ikke klokkelyng ved en fejl. Den vokser i de fugtige dele af heden og har lyserøde, krukkeformede, nikkende blomster samlet i en tæt klynge i grenspidsen og grålige, kirtelhårede blade. Hedelyng har mindre, violette blomster i lange aks langs skuddet.",
+      "kilder": [
+        {
+          "navn": "Lex – Klokkelyng",
+          "url": "https://lex.dk/klokkelyng"
+        },
+        {
+          "navn": "Lex – Lyng",
+          "url": "https://lex.dk/lyng"
+        },
+        {
+          "navn": "Wikipedia – Hedelyng",
+          "url": "https://da.wikipedia.org/wiki/Hedelyng"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "H.C. Andersen skrev om lyngen som et pragtfuldt tæppe, der myldrer milevidt – og frygtede, at heden snart ville blive til kornmark.",
+      "kilde": {
+        "navn": "Vildmad – Hedelyng",
+        "url": "https://vildmad.dk/dk/ravarer/hedelyng"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/hedelyng.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Heather_(Highlands).jpg",
+      "forfatter": "Foxypar4",
+      "licens": "CC BY 2.0",
+      "licensUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Vildmad – Hedelyng",
+        "url": "https://vildmad.dk/dk/ravarer/hedelyng"
+      },
+      {
+        "navn": "Wikipedia – Hedelyng",
+        "url": "https://da.wikipedia.org/wiki/Hedelyng"
+      },
+      {
+        "navn": "Lex – Lyng",
+        "url": "https://lex.dk/lyng"
+      }
+    ]
+  },
+  {
+    "id": "blaabaer",
+    "navn": "Blåbær",
+    "latin": "Vaccinium myrtillus",
+    "familie": "Ericaceae",
+    "inatTaxonId": 127029,
+    "kunKoebDyrk": false,
+    "dele": [
+      {
+        "del": "bær",
+        "maaneder": [
+          8,
+          9
+        ],
+        "brug": "Helt modne, blå bær"
+      }
+    ],
+    "levesteder": [
+      "nåleskov",
+      "heder",
+      "højmoser"
+    ],
+    "jordOgLys": "Sur og næringsfattig jord i fuld sol eller let skygge.",
+    "udbredelse": "Almindelig på Bornholm og i Vest- og Nordjylland. Sjælden i resten af landet.",
+    "kendetegn": "Løvfældende dværgbusk på 15–45 cm med lysegrønne, kantede grene. Bladene er ægformede, savtakkede og lysegrønne på begge sider. Små, krukkeformede blomster i maj–juni. Bærrene er blåsorte med blålig dug og har violet frugtkød.",
+    "kendetegnKort": "blå bær på grønne, kantede grene",
+    "jaegertips": "Kig i de jyske nåleskove og heder i sensommeren. Blåbær farver – så tag tøj på, du ikke er bange for at få lilla pletter på.",
+    "pasPaa": {
+      "tekst": "Forveksl ikke blåbær med firblad, der har ét enkelt, giftigt, blåsort bær. Firblad er en urt med fire store blade i krans øverst på stænglen og bærret i midten. Den vokser i fugtige bøge- og askeskove på næringsrig muld. Blåbær er en busk med mange bær på grønne, kantede grene. Mosebølle ligner også blåbær, men den er ikke giftig. Den har blågrønne blade med hel rand, og bærrene er lysere, mere aflange og har hvidt frugtkød.",
+      "kilder": [
+        {
+          "navn": "Lex – Firblad",
+          "url": "https://lex.dk/firblad"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Firblad",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/firblad/"
+        },
+        {
+          "navn": "Giftinformasjonen (helsenorge.no) – Blokkebær",
+          "url": "https://www.helsenorge.no/giftinformasjon/planter-og-bar-a-a/blokkebar/"
+        },
+        {
+          "navn": "Wikipedia – Blåbær (plante)",
+          "url": "https://da.wikipedia.org/wiki/Blåbær_(plante)"
+        }
+      ]
+    },
+    "funFact": {
+      "tekst": "Blåbærbuskens stængler og blade kan farve garn gult, mens bærrene giver violette farver.",
+      "kilde": {
+        "navn": "Netnatur – Nu kan der plukkes blåbær",
+        "url": "https://netnatur.dk/nu-kan-der-plukkes-blaabaer/"
+      }
+    },
+    "foto": {
+      "fil": "img/planter/blaabaer.webp",
+      "kildeUrl": "https://commons.wikimedia.org/wiki/File:Bilberry.JPG",
+      "forfatter": "Szabi237",
+      "licens": "CC BY 3.0",
+      "licensUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "kilder": [
+      {
+        "navn": "Lex – Blåbær",
+        "url": "https://lex.dk/blåbær"
+      },
+      {
+        "navn": "Wikipedia – Blåbær (plante)",
+        "url": "https://da.wikipedia.org/wiki/Blåbær_(plante)"
+      },
+      {
+        "navn": "Netnatur – Nu kan der plukkes blåbær",
+        "url": "https://netnatur.dk/nu-kan-der-plukkes-blaabaer/"
+      },
+      {
+        "navn": "Netnatur – Der er masser af vilde bær lige nu (30.09.2023)",
+        "url": "https://netnatur.dk/der-er-masser-af-vilde-baer-lige-nu/"
+      },
+      {
+        "navn": "Lex – Kryddersnaps",
+        "url": "https://lex.dk/kryddersnaps"
+      },
+      {
+        "navn": "Naturvernforbundet – Bærtur",
+        "url": "https://naturvernforbundet.no/content/uploads/2023/07/Baertur.pdf"
+      }
+    ]
+  }
+]

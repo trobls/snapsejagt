@@ -1,0 +1,17 @@
+{
+  "name": "snapsejagt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "node scripts/serve.mjs 5180",
+    "data:finds": "node scripts/fetch-finds.mjs",
+    "data:photos": "node scripts/fetch-photos.mjs",
+    "data:towns": "node scripts/build-towns.mjs",
+    "icons": "node scripts/build-icons.mjs",
+    "precache": "node scripts/build-precache.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}
