@@ -28,7 +28,7 @@
 | Sted | Tekst |
 |---|---|
 | Faner | `Nær mig` · `Mine fund` · `Opskrifter` · `Viser` · `Facts` |
-| Viser | Sektionerne `Nye snapseviser` og `Klassikerne`, linjen `Melodi: {melodi}` og linket `Find teksten` (klassikere) |
+| Viser | Sektionerne `Klassikerne` (først) og `Vores egne viser`, linjen `Melodi: {melodi}` og linket `Find teksten` (klassikere) |
 | Vise-link | `Syng: {titel}` (ved opskrift og på planteside) |
 | Forside, top | `{by} · {ugedag}`. Uden by inden for 25 km: `Ude i naturen · {ugedag}` |
 | Forside, stort tal | `{n}.` og under det `snapse i sæson lige nu` |
@@ -502,7 +502,7 @@ Indholdskrav:
   - `#/opskrifter/{plantId}` viser kun den plantes opskrifter.
   - `#/opskrift/{id}` viser alle felterne, `advarsel` som en Pas på-boks og kildelinjen (`Egen opskrift` / `Kilde: {navn}`).
 - [ ] **Trin 2: Implementér `songs.js`.**
-  - `#/viser` har to sektioner: `Nye snapseviser` og `Klassikerne`.
+  - `#/viser` har to sektioner: først `Klassikerne`, derefter `Vores egne viser`.
   - `#/vise/{id}` for en ny vise viser titel og `Melodi: {melodi}` og versene i stor, læsevenlig skrift (vers adskilt af luft og linjeskift bevaret), så den kan synges fra telefonen ved bordet.
   - En klassiker viser melodi, historie, hvornår og linket `Find teksten`, der åbner i en ny fane. Har klassikeren `vers` (indsat af ejeren), vises versene som ved en ny vise.
   - Opskriftsiden og plantesiden (opgave 10) viser `Syng: {titel}` → `#/vise/{id}`, når en ny vise peger på opskriften eller planten.

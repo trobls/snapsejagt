@@ -4,8 +4,8 @@
     "melodiNote": "Traditionel skotsk folkemelodi; ingen kendt komponist, standardmelodien blev trykt første gang i 1799 (kilde: https://en.wikipedia.org/wiki/Auld_Lang_Syne)",
     "vers": [
       "Den flaske, som vi satte hen,\nda rim lå over krat,\nden henter vi til bords igen\nsom juleaftens skat.\n\nSå skål for slåen, mørk og sød,\nog skål for alle mand!\nDen smager bedst til sild og brød –\nså syng, så godt du kan!",
-      "Hæld op, og se, hvor dyb og rød\nden er imod et lys:\nder skinner høstens sidste glød\nog vinterns første frys.\n\nSå skål for slåen, mørk og sød,\nog skål for alle mand!\nDen smager bedst til sild og brød –\nså syng, så godt du kan!",
-      "Den lå i mørket længe, men\nblev bedre for hver dag,\nog den er hjemmelavet, ven,\nmed rund og fyldig smag.\n\nSå skål for slåen, mørk og sød,\nog skål for alle mand!\nDen smager bedst til sild og brød –\nså syng, så godt du kan!"
+      "Hæld op, og se, hvor dyb og rød\nden er imod et lys:\nder skinner høstens sidste glød\nog vinterns første gys.\n\nSå skål for slåen, mørk og sød,\nog skål for alle mand!\nDen smager bedst til sild og brød –\nså syng, så godt du kan!",
+      "Den stod i mørket år og dag\nog modned' stille hen;\nnu har den rund og fyldig smag\nog er vor egen, ven!\n\nSå skål for slåen, mørk og sød,\nog skål for alle mand!\nDen smager bedst til sild og brød –\nså syng, så godt du kan!"
     ],
     "plante": "slaaen", "opskrift": "slaaen-klassisk"
   },
@@ -13,7 +13,7 @@
     "id": "granskudsvisen", "type": "ny", "titel": "Granskudsvisen", "melodi": "Kom maj, du søde milde",
     "melodiNote": "W.A. Mozart: »Sehnsucht nach dem Frühling«, KV 596, komponeret 1791; Mozart døde 5. december 1791 (kilder: https://imslp.org/wiki/Sehnsucht_nach_dem_Frühling,_K.596_(Mozart,_Wolfgang_Amadeus) og https://da.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart)",
     "vers": [
-      "Nu står den lysegrønne\npå bordet, kold og klar,\nden friske og den skønne,\nden grønneste vi har!\nI maj blev skuddet plukket\nog sat på snaps med flid,\nog flasken stod tillukket\ntil denne frokosttid.",
+      "Nu står den lysegrønne\npå bordet, kold og klar,\nden friske og den skønne,\nden grønneste vi har!\nI maj blev skuddet plukket\nog sat på snaps med flid,\nog stod i kælder'n, lukket,\ntil denne frokosttid.",
       "Den smager lidt af nåle\nog syrlig som citron,\nnu er det tid at skåle\ni glad og munter ton'.\nSå skål for den, der plukked'\nde lyse skud i maj,\nog skål for den, der lukked'\nog gemte den til dig!"
     ],
     "plante": "gran", "opskrift": "gran-skud"
@@ -23,7 +23,7 @@
     "melodiNote": "Tysk folkemelodi; komponisten er ukendt, og melodien blev sunget allerede i 1700-tallet (kilde: https://de.wikipedia.org/wiki/Alle_Vögel_sind_schon_da)",
     "vers": [
       "Kom og smag en porsedram,\nbitter, brun og ægte,\nmosens gamle krydderi\nblandet op i snaps, og vi\nløfter glas i harmoni –\nskål for gamle slægter!",
-      "Kun en stænk og ikke mer'\ndryppes i den klare,\nså får snapsen gyldent skær,\nhver og én ved bordet ser\nfarven, smiler, nikker, ler –\nbrug den lidt, den varer!"
+      "Kun en stænk og ikke mer'\ndryppes i den klare,\nså får snapsen gyldent skær,\nhver og én ved bordet ser\nfarven, smiler, nikker, ler –\nskål med hele skaren!"
     ],
     "plante": "porse", "opskrift": "porse-rakler"
   },
@@ -31,7 +31,7 @@
     "id": "perikonvisen", "type": "ny", "titel": "Perikonvisen", "melodi": "Jeg ved en lærkerede",
     "melodiNote": "Carl Nielsen, udgivet 1924; Nielsen døde 3. oktober 1931 (kilder: https://da.wikipedia.org/wiki/Jeg_ved_en_lærkerede og https://da.wikipedia.org/wiki/Carl_Nielsen)",
     "vers": [
-      "Nu kommer der en rød en\ntil sennep og til sild;\nden er ej sur, ej sød, men\nlidt krydret, tør og mild.",
+      "Nu kommer der en rød en\ntil sennep og til sild;\nden er ej sur, ej sød, men\nså krydret, som vi vil.",
       "Vi plukked' gule knopper\nen sommer, lys og lang,\nog hældte snaps til toppen\ni flasken med en sang.",
       "Så løft den lille røde\nog hils på hver en ven,\nfor det er godt at møde\nhinanden her igen!"
     ],
@@ -70,8 +70,8 @@
     "id": "hybenvisen", "type": "ny", "titel": "Hybenvisen", "melodi": "Blinke, blinke, lille stjerne",
     "melodiNote": "Anonym fransk melodi (»Ah! vous dirai-je, maman«) fra omkring 1740, trykt første gang i 1761 (kilde: https://en.wikipedia.org/wiki/Ah!_vous_dirai-je,_maman)",
     "vers": [
-      "Hybensnaps i glasset står,\ngylden som et efterår;\nskænk den op til fisk og kød,\nfrugtig, syrlig, mild og sød.\nHybensnaps i glasset står,\ngylden som et efterår!",
-      "Hyben fra et hegn i fjor\nblev til snaps på vores bord;\nløft den lidt, og se på mig:\njeg vil gerne skål' med dig!\nHybensnaps i glasset står,\ngylden som et efterår!"
+      "Hybensnaps i glasset står,\ngylden som et efterår;\nskænk den op til fisk og kød,\nfrugtig, syrlig, rund og sød.\nHybensnaps i glasset står,\ngylden som et efterår!",
+      "Hyben fra et hegn i fjor\nblev til snaps på vores bord;\nløft den lidt, og se på mig:\njeg vil skåle her med dig!\nHybensnaps i glasset står,\ngylden som et efterår!"
     ],
     "plante": "hyben", "opskrift": "hyben-toerret"
   },
@@ -79,8 +79,8 @@
     "id": "havtornvisen", "type": "ny", "titel": "Havtornvisen", "melodi": "Hänschen klein",
     "melodiNote": "Tysk folke- og børnemelodi uden kendt komponist; et tidligt belæg er et dansemanuskript fra 1784 (kilde: https://de.wikipedia.org/wiki/Hänschen_klein)",
     "vers": [
-      "Glas på bord,\nfar og mor,\nonkel, tante, søster, bror;\nsolgul, klar,\nfrisk og rar –\nbedste snaps vi har!\nHavtorn fra den vestre strand\ngav en snaps fra kyst og sand.\nSkål med mig,\nskål med dig,\nskål for sol og leg!",
-      "Først lidt sur,\nså en tur\nsom en dag i ren natur;\nlidt til sild,\nkold og mild,\nlys som sommerild.\nVi har selv sat den på glas,\nog den kom til bords med stads.\nSkål med mig,\nskål med dig,\nskål for sol og leg!"
+      "Glas på bord,\ngode ord,\nvenner ind fra syd og nord;\ngul som sol\nved hver stol –\nsommerens symbol!\nHavtorn fra den vestre strand\ngav den smag af hav og sand.\nSkål med mig,\nskål med dig,\nskål for sol og leg!",
+      "Første smag:\nsur – men tag\nnæste nip med fuldt behag;\nsildefad,\nglas på rad,\nalle smiler glad.\nVi har selv sat den på glas,\nog den kom til bords med stads.\nSkål med mig,\nskål med dig,\nskål for sol og leg!"
     ],
     "plante": "havtorn", "opskrift": "havtorn-snaps"
   },
@@ -88,9 +88,9 @@
     "id": "mjoedurtvisen", "type": "ny", "titel": "Mjødurtvisen", "melodi": "I østen stiger solen op",
     "melodiNote": "C.E.F. Weyse, 1837; Weyse døde 8. oktober 1842 (kilder: https://da.wikipedia.org/wiki/I_østen_stiger_solen_op og https://da.wikipedia.org/wiki/C.E.F._Weyse)",
     "vers": [
-      "Her er en snaps, så gul og blød,\nsom sommer sat på glas;\nden passer godt til ost og brød,\nså giv den bordets plads.",
+      "Her er en snaps, så gul og blød,\nsom sommer sat på glas;\nden passer godt til ost og brød,\nså giv den hædersplads.",
       "Den dufter som en sommerdag\nved engen og ved å,\nog bag den søde honningsmag\ner marcipan at få.",
-      "Så skål for engen, våd og grøn,\nog skål for sommerluft!\nVi synger denne sang så skøn\nmed glæde og fornuft."
+      "Så skål for juni, lun og lang,\nog skål for sommerluft!\nEt glas, et smil, en fælles sang\nmed glæde og fornuft."
     ],
     "plante": "mjoedurt", "opskrift": "mjoedurt-snaps"
   },
@@ -98,8 +98,8 @@
     "id": "kommenvisen", "type": "ny", "titel": "Kommenvisen", "melodi": "O Tannenbaum",
     "melodiNote": "Traditionel tysk folkemelodi; melodierne blev først skrevet ned i 1700- og 1800-tallet, men en linje med en af dem citeres allerede i 1605 (kilde: https://en.wikipedia.org/wiki/O_Tannenbaum)",
     "vers": [
-      "Fra fryseren den kommer frem\nmed rim på flaskens side,\nvor egen snaps fra eget hjem –\nnu er det frokosttide!\nDet tog en uge, ikke mer',\nat blive det, du her nu ser:\nfra fryseren den kommer frem –\nnu er det frokosttide!",
-      "Så skænk den op i glas med fod,\nog løft den højt mod lyset!\nDen er til sild og rugbrød god,\nså kold, som var den fryset.\nSå skål for værten, skål for sild,\nog skål for kokken, glad og mild!\nSå skænk den op i glas med fod,\nså kold, som var den fryset!"
+      "Fra fryser'n kommer flasken frem\nmed rim på hver en side,\nvor egen snaps fra eget hjem –\nnu er det frokosttide!\nDet tog en uge, ikke mer',\nat blive det, du her nu ser:\nfra fryser'n kommer flasken frem –\nnu er det frokosttide!",
+      "Så skænk den op i glas med fod,\nog hils med glasset, kære:\ntil sild og rugbrød er den god,\nsom skik og brug skal være.\nSå skål for værten, skål for mad,\nog skål for kokken, rød og glad!\nSå skænk den op i glas med fod,\nsom skik og brug skal være!"
     ],
     "plante": "kommen", "opskrift": "kommen-klassisk"
   },

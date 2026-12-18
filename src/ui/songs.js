@@ -55,6 +55,15 @@ export function renderSong(state, id) {
   const plante = s.plante ? plants.find((p) => p.id === s.plante) : null;
   const opskrift = s.opskrift ? recipes.find((r) => r.id === s.opskrift) : null;
   const historie = (navn, tekst) => (tekst ? `<div class="felt"><dt>${navn}</dt><dd>${esc(tekst)}</dd></div>` : '');
+  // Har opskriften eller planten en advarsel, peges der på den, før man smager.
+  // Opskriftssiden viser både opskriftens og plantens Pas på, så den foretrækkes.
+  const harPlantePasPaa = Boolean(plante?.pasPaa?.tekst);
+  const pasPaaMaal = opskrift && (opskrift.advarsel?.tekst || harPlantePasPaa)
+    ? { href: `#/opskrift/${encodeURIComponent(opskrift.id)}`, navn: opskrift.navn }
+    : harPlantePasPaa ? { href: `#/plante/${encodeURIComponent(plante.id)}`, navn: plante.navn } : null;
+  const pasPaa = pasPaaMaal
+    ? `<p class="vise-pas-paa delt-advarsel">Læs »Pas på«, før du smager: <a href="${esc(pasPaaMaal.href)}">${esc(pasPaaMaal.navn)}</a></p>`
+    : '';
   return `
     <main class="side vise">
       <a class="tilbage" href="#/viser">‹ Viser</a>
@@ -64,6 +73,7 @@ export function renderSong(state, id) {
       ${s.type === 'klassiker'
         ? `<dl class="felter">${historie('Historie', s.historie)}${historie('Hvornår', s.hvornaar)}</dl>${tekstLink(s.tekstLink)}`
         : ''}
+      ${pasPaa}
       ${plante || opskrift
         ? `<p class="vise-links">${opskrift ? `<a href="#/opskrift/${encodeURIComponent(opskrift.id)}">${esc(opskrift.navn)}</a>` : ''}${opskrift && plante ? ' · ' : ''}${plante ? `<a href="#/plante/${encodeURIComponent(plante.id)}">${esc(plante.navn)}</a>` : ''}</p>`
         : ''}
