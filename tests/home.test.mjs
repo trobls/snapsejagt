@@ -222,3 +222,28 @@ test('Forsiden: fjendtlige tekster fra data vises kun escapet', () => {
   assert.ok(html.includes('Sæt over i dag'));
   assert.ok(html.includes('Snart i sæson'));
 });
+
+// Hovedkortet tager den øverste plante, så n + 1 planter giver n kort i "Også i sæson".
+const medAntal = (n, over = {}) => {
+  const state = lavState(over);
+  state.data.plants = Array.from({ length: n + 1 }, (_, i) => ({ ...enebaer, id: `p${i}`, navn: `Plante ${i}` }));
+  return renderHome(state);
+};
+const antalKort = (html) => html.split('class="lille-kort"').length - 1;
+
+test('Også i sæson: op til fire kort vises uden knap', () => {
+  for (const n of [1, 2, 3, 4]) {
+    const html = medAntal(n);
+    assert.equal(antalKort(html), n);
+    assert.ok(!html.includes('data-action="vis-alle"'));
+  }
+});
+
+test('Også i sæson: flere end fire foldes sammen bag "Vis alle" og kan foldes ud', () => {
+  const foldet = medAntal(17);
+  assert.equal(antalKort(foldet), 4);
+  assert.match(foldet, /data-action="vis-alle" aria-expanded="false">Vis alle 17</);
+  const ude = medAntal(17, { visAlle: true });
+  assert.equal(antalKort(ude), 17);
+  assert.match(ude, /data-action="vis-alle" aria-expanded="true">Vis færre</);
+});

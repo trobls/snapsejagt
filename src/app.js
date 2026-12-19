@@ -46,6 +46,7 @@ const state = {
   lagerFejl: false,
   // Den fact, forsiden viser; sættes tilfældigt ved opstart og tælles op af "Ny fact".
   factIndeks: 0,
+  visAlle: false, // "Også i sæson" foldet ud
 };
 
 const GUIDE_RUTER = new Set(['guide', 'guide-mine', 'guide-delt']);
@@ -112,13 +113,7 @@ function render({ forfra = false } = {}) {
   }
   unmountMap();
   unmountGuide();
-  // Forsiden tegnes om ved nye positioner; den vandrette rulle beholder sin plads.
-  const rulle = route.name === 'forside' ? app.querySelector('.forside .rulle')?.scrollLeft : 0;
   app.innerHTML = visning() + renderNav(route);
-  if (rulle) {
-    const ny = app.querySelector('.forside .rulle');
-    if (ny) ny.scrollLeft = rulle;
-  }
   if (route.name === 'kort') mountMap(state, route.params.id, route.query);
   if (GUIDE_RUTER.has(route.name)) mountGuide(state, route);
 }
@@ -154,6 +149,20 @@ function begyndPlacering() {
   });
 }
 
+// Fokus følger med: ud på det første nye kort, og tilbage til knappen, når listen foldes sammen.
+function skiftVisAlle() {
+  const foer = app.querySelectorAll('.gitter .lille-link').length;
+  state.visAlle = !state.visAlle;
+  render();
+  if (state.visAlle) {
+    app.querySelectorAll('.gitter .lille-link')[foer]?.focus({ preventScroll: true });
+  } else {
+    const knap = app.querySelector('[data-action="vis-alle"]');
+    knap?.focus({ preventScroll: true });
+    knap?.scrollIntoView({ block: 'center' });
+  }
+}
+
 const handlingCtx = { state, tegnForfra: () => render({ forfra: true }) };
 
 document.addEventListener('click', (e) => {
@@ -161,6 +170,7 @@ document.addEventListener('click', (e) => {
   if (!knap) return;
   if (state.data && (haandterMineFund(knap, handlingCtx) || haandterDelt(knap, handlingCtx))) return;
   if (knap.dataset.action === 'ny-fact' && state.data) naesteFact(state);
+  if (knap.dataset.action === 'vis-alle' && state.data) skiftVisAlle();
   if (knap.dataset.action === 'brug-placering') {
     lukArk();
     begyndPlacering();

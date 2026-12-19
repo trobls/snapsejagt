@@ -3,7 +3,7 @@
 //
 // VERSION skrives af `npm run precache` (scripts/build-precache.mjs). En ny version ændrer sw.js,
 // så browseren installerer den nye service worker og cacher filerne fra precache.json forfra.
-const VERSION = '973d48e9b34d';
+const VERSION = 'c6f9b9f7b8a4';
 const PREFIX = 'snapsejagt-';
 const CACHE = PREFIX + VERSION;
 // Lokalt opdaterede fund (src/data/load.js). Skal overleve nye versioner.

@@ -164,12 +164,22 @@ function lilleKort({ plant, status, nearest }, visFund) {
     </li>`;
 }
 
-function ogsaaISaeson(raekker, visFund) {
+// Alt holdes på skærmens bredde i to kolonner. Er der mange (op mod 17 om sommeren), vises de
+// vigtigste først, og resten foldes ud med "Vis alle".
+const ANTAL_FOLDET = 4;
+
+function ogsaaISaeson(raekker, visFund, visAlle) {
   if (!raekker.length) return '';
+  const kanFoldes = raekker.length > ANTAL_FOLDET;
+  const viste = kanFoldes && !visAlle ? raekker.slice(0, ANTAL_FOLDET) : raekker;
+  const knap = kanFoldes
+    ? `<button type="button" class="knap vis-alle" data-action="vis-alle" aria-expanded="${Boolean(visAlle)}">${visAlle ? 'Vis færre' : `Vis alle ${raekker.length}`}</button>`
+    : '';
   return `
     <section class="sektion" aria-labelledby="sektion-ogsaa">
       <div class="sektion-top"><h2 id="sektion-ogsaa">Også i sæson</h2></div>
-      <ul class="rulle">${raekker.map((r) => lilleKort(r, visFund)).join('')}</ul>
+      <ul class="gitter">${viste.map((r) => lilleKort(r, visFund)).join('')}</ul>
+      ${knap}
     </section>`;
 }
 
@@ -241,22 +251,27 @@ export function naesteFact(state) {
   factTimer = setTimeout(vis, 180);
 }
 
-function saetOver(opskrift, plants) {
-  if (!opskrift) return '';
-  const plant = plants.find((p) => p.id === opskrift.plante);
+// Et kort, der fører direkte til opskriften. Bruges på forsiden (med foto) og på plantesiden (uden).
+export function opskriftKort(opskrift, foto = null) {
   const meta = [opskrift.maengde, opskrift.traekketid].filter(Boolean).join(' · ');
   return `
-    <section class="sektion" aria-labelledby="sektion-saet-over">
-      <div class="sektion-top"><h2 id="sektion-saet-over">Sæt over i dag</h2><a href="#/opskrifter">Alle opskrifter</a></div>
       <a class="dagens" href="#/opskrift/${encodeURIComponent(opskrift.id)}">
-        <img class="dagens-foto" src="${esc(plant?.foto?.fil ?? '')}" alt="" width="74" height="74" loading="lazy" decoding="async">
+        ${foto ? `<img class="dagens-foto" src="${esc(foto)}" alt="" width="74" height="74" loading="lazy" decoding="async">` : ''}
         <span class="dagens-tekst">
           <span class="dagens-navn">${esc(opskrift.navn)}</span>
           ${opskrift.smag ? `<span class="dagens-smag">${esc(opskrift.smag)}</span>` : ''}
           ${meta ? `<span class="dagens-meta">${esc(meta)}</span>` : ''}
         </span>
         ${ikon(IKON.chevron, 'dagens-pil')}
-      </a>
+      </a>`;
+}
+
+function saetOver(opskrift, plants) {
+  if (!opskrift) return '';
+  const plant = plants.find((p) => p.id === opskrift.plante);
+  return `
+    <section class="sektion" aria-labelledby="sektion-saet-over">
+      <div class="sektion-top"><h2 id="sektion-saet-over">Sæt over i dag</h2><a href="#/opskrifter">Alle opskrifter</a></div>${opskriftKort(opskrift, plant?.foto?.fil)}
     </section>`;
 }
 
@@ -317,7 +332,7 @@ export function renderHome(state) {
       ${under ? `<p class="hilsen-under">${esc(under)}</p>` : ''}
       ${top ? heltKort(state, top, pos, planter[top.plant.id] ?? []) : ''}
       ${ingenPlacering ? placeringsBesked() : ''}
-      ${ogsaaISaeson(resten, Boolean(pos))}
+      ${ogsaaISaeson(resten, Boolean(pos), state.visAlle)}
       ${vidsteDu(data.facts, state.factIndeks)}
       ${saetOver(dagensOpskrift(data.recipes, data.plants, raekker, now), data.plants)}
       ${snartSektion(data.plants, now)}

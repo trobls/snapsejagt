@@ -177,32 +177,29 @@ p { margin: 0; }
   text-decoration: none;
 }
 
-/* Også i sæson: vandret rulle af fotokort */
-.rulle {
-  display: flex;
+/* Også i sæson: fotokort i to kolonner */
+.gitter {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  margin: 0 -22px;
-  padding: 0 22px 4px;
+  margin: 0;
+  padding: 0;
   list-style: none;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding: 0 22px;
-  scrollbar-width: none;
 }
-.rulle::-webkit-scrollbar { display: none; }
+/* Ved et ulige antal fylder det sidste kort hele bredden, så der ikke er et hul. */
+.gitter .lille-kort:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.gitter .lille-kort:last-child:nth-child(odd) .lille-foto { aspect-ratio: 2 / 1; }
+.vis-alle { display: block; width: 100%; min-height: 44px; margin-top: 12px; }
 .lille-kort {
   position: relative;
-  flex: 0 0 62%;
-  max-width: 260px;
   overflow: hidden;
-  scroll-snap-align: start;
   border-radius: var(--radius-lg);
   background: var(--surface);
 }
 .lille-link { display: block; height: 100%; text-decoration: none; }
 .lille-foto { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--bg-dyb); }
 .lille-tekst { display: block; padding: 12px 14px 14px; }
-.lille-navn { display: block; font-size: 17px; font-weight: 600; }
+.lille-navn { display: block; font-size: 16px; font-weight: 600; line-height: 1.25; overflow-wrap: break-word; }
 .lille-linje, .lille-fund { display: block; margin-top: 2px; font-size: 13px; color: var(--text-dim); }
 .lille-fund { color: var(--text); }
 .lille-fund--ingen { color: var(--text-faint); }
@@ -287,6 +284,12 @@ p { margin: 0; }
 .dagens-smag { display: block; margin-top: 2px; font-size: 13px; color: var(--text-dim); }
 .dagens-meta { display: block; margin-top: 6px; font-size: 12px; color: var(--accent); }
 .dagens-pil { flex: none; width: 18px; height: 18px; stroke: var(--text-faint); }
+
+/* Plantesidens links til opskrifterne */
+.opskrift-kort { display: grid; gap: 10px; }
+.opskrift-kort .dagens { min-height: 44px; padding: 14px 16px; }
+.opskrift-kort .dagens-navn { color: var(--accent); }
+.opskrift-kort .dagens-meta { color: var(--text-dim); }
 
 /* Snart i sæson */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }

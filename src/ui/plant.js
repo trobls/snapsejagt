@@ -1,10 +1,11 @@
-// Plantesiden i prioriteret rækkefølge: sæson, sådan finder du den selv, og her er den set.
+// Plantesiden i prioriteret rækkefølge: sæson, links til opskrifterne, sådan finder du den selv,
+// og her er den set.
 import { plantStatus, STATUS_LABEL, MAANED_KORT } from '../core/season.js';
 import { nearestFinds } from '../core/finds.js';
 import { formatDistance, distanceM, bearingDeg, compass8 } from '../core/geo.js';
 import { mapsUrl } from '../core/mapsUrl.js';
 import { escapeHtml as esc, datoTekst, sortNewestFirst } from '../core/myFinds.js';
-import { MAERKE_KLASSE, sikkerUrl, factBoks } from './home.js';
+import { MAERKE_KLASSE, sikkerUrl, factBoks, opskriftKort } from './home.js';
 
 const ANTAL_FUND = 5;
 const MAANED_BOGSTAV = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
@@ -189,11 +190,11 @@ function opskrifterOgVise(plant, data) {
   const opskrifter = (data.recipes ?? []).filter((r) => r.plante === plant.id);
   const vise = (data.songs ?? []).find((s) => s.type === 'ny' && s.plante === plant.id);
   if (!opskrifter.length && !vise) return '';
-  const knapper = opskrifter.map((r) => `<a class="knap knap--lille" href="#/opskrift/${encodeURIComponent(r.id)}">${esc(r.navn)}</a>`).join('');
+  const titel = opskrifter.length ? `Opskrifter med ${plant.navn.toLocaleLowerCase('da')}` : 'Vise';
   return `
     <section class="plante-sektion" aria-labelledby="sektion-opskrifter">
-      <h2 class="sektion-titel" id="sektion-opskrifter">Opskrifter</h2>
-      ${knapper ? `<div class="knap-raekke">${knapper}</div>` : ''}
+      <h2 class="sektion-titel" id="sektion-opskrifter">${esc(titel)}</h2>
+      ${opskrifter.length ? `<div class="opskrift-kort">${opskrifter.map((r) => opskriftKort(r)).join('')}</div>` : ''}
       ${vise ? `<p class="vise-link"><a href="#/vise/${encodeURIComponent(vise.id)}">Syng: ${esc(vise.titel)}</a></p>` : ''}
     </section>`;
 }
@@ -231,9 +232,9 @@ export function renderPlant(state, id) {
   return `
     <main class="side plante">
       ${saesonSektion(plant, now)}
+      ${opskrifterOgVise(plant, data)}
       ${findSelvSektion(plant)}
       ${plant.kunKoebDyrk ? koebDyrkSektion() : setSektion(plant, alle, mine, pos)}
-      ${opskrifterOgVise(plant, data)}
       ${plant.funFact?.tekst ? factBoks(plant.funFact) : ''}
       ${fotoKredit(plant.foto)}
       ${kilder(plant)}
